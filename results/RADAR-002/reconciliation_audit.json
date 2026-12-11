@@ -1,0 +1,235 @@
+{
+  "campaign": "RADAR-002",
+  "reconciled_at": "2026-12-11T12:40:00Z",
+  "preserved_radar001_commit": "12a2832c3d1c6bde4c8ff969f5170be245320dbb",
+  "deduplication": {
+    "before_rows": 9945,
+    "after_unique_rows": 9917,
+    "duplicate_clusters_merged": 27,
+    "redundant_rows_removed": 28,
+    "fk_check_errors": 0,
+    "clusters": [
+      {
+        "title": "A Scalable Multi-Task Model for Virtual Sensors",
+        "canonical_winner": "openreview:mxCxGqU9Yz",
+        "merged_losers": [
+          "openreview:Bfw4jQtaPq"
+        ]
+      },
+      {
+        "title": "AgentAbstain: Do LLM Agents Know When Not to Act?",
+        "canonical_winner": "openreview:Iee7eL6QV0",
+        "merged_losers": [
+          "title:83ecd6a90b07"
+        ]
+      },
+      {
+        "title": "Asymptotically Log-Optimal Bayes-Assisted Confidence Sequences for Bounded Means",
+        "canonical_winner": "openreview:I6z9IukSBB",
+        "merged_losers": [
+          "openreview:8pUYGsDAUk",
+          "title:adecef933f32"
+        ]
+      },
+      {
+        "title": "Auditing and Enforcing Calendar-Shift Invariance in Clinical Prediction Models",
+        "canonical_winner": "openreview:eyJxhgCwt1",
+        "merged_losers": [
+          "openreview:kdsohtPZ7O"
+        ]
+      },
+      {
+        "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+        "canonical_winner": "openreview:zAejOPjT6L",
+        "merged_losers": [
+          "title:8112a5e2949a"
+        ]
+      },
+      {
+        "title": "BodyBench: Evaluating Adversarial Image Defenses Against AI Nudification Inpainting",
+        "canonical_winner": "openreview:0xZQKeFDC4",
+        "merged_losers": [
+          "openreview:BQGCgTjvdo"
+        ]
+      },
+      {
+        "title": "Can We Trust Evaluations of AI Weather Forecasts for Extremes? How Evaluation Protocols Shape Model Rankings",
+        "canonical_winner": "arxiv:2610.31237",
+        "merged_losers": [
+          "openreview:t3mlqVY2dn"
+        ]
+      },
+      {
+        "title": "CELEUS: Certifiable and Efficient LLM Evaluation via E-Processes",
+        "canonical_winner": "openreview:z1gbJ1JWes",
+        "merged_losers": [
+          "title:02ded9152a8e"
+        ]
+      },
+      {
+        "title": "Conditional Evaluation of Language Models with Cheap Auxiliary Signals",
+        "canonical_winner": "openreview:H1oCdymbyt",
+        "merged_losers": [
+          "openreview:iUZ2Xx7N81"
+        ]
+      },
+      {
+        "title": "DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining",
+        "canonical_winner": "openreview:VdEgoeQ82B",
+        "merged_losers": [
+          "openreview:QzihIS4YrN"
+        ]
+      },
+      {
+        "title": "Defining Operational Conditions for Safety-Critical AI-Based Systems from Data",
+        "canonical_winner": "openreview:caIKT2YrhB",
+        "merged_losers": [
+          "openreview:IRq8Xi80WW"
+        ]
+      },
+      {
+        "title": "Drop the Act: Probe-Filtered RL for Faithful Chain-of-Thought Reasoning",
+        "canonical_winner": "openreview:foCdNdyfAu",
+        "merged_losers": [
+          "title:d1ab82725661"
+        ]
+      },
+      {
+        "title": "Dutch Books for Language Models",
+        "canonical_winner": "openreview:nWs4C1sDfO",
+        "merged_losers": [
+          "openreview:rCe5K7AKeE"
+        ]
+      },
+      {
+        "title": "Information-Geometric Blind Spots of Conformal Test Martingales",
+        "canonical_winner": "arxiv:2610.23131",
+        "merged_losers": [
+          "title:c0e8e1501538"
+        ]
+      },
+      {
+        "title": "Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces",
+        "canonical_winner": "openreview:DT4P4Xo3iP",
+        "merged_losers": [
+          "title:de53345f6f20"
+        ]
+      },
+      {
+        "title": "Partition, Prompt, Aggregate: Statistical Self-Consistency in Language Models",
+        "canonical_winner": "openreview:nEOU6btAob",
+        "merged_losers": [
+          "openreview:sqlduWygpb"
+        ]
+      },
+      {
+        "title": "Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values",
+        "canonical_winner": "arxiv:2612.14449",
+        "merged_losers": [
+          "title:d026c1ef233c"
+        ]
+      },
+      {
+        "title": "Shortcut Sensitivity in Agent-Safety Evaluations",
+        "canonical_winner": "openreview:IDTgteFueV",
+        "merged_losers": [
+          "title:516575a73a83"
+        ]
+      },
+      {
+        "title": "SIR: Self-improving Red-teaming for Compute Use Agents",
+        "canonical_winner": "openreview:CFEXHnbu82",
+        "merged_losers": [
+          "title:8a8c9fe2dd72"
+        ]
+      },
+      {
+        "title": "Swap-Consistency Does Not Certify a Code Judge: Separating Calibrated Abstention from Position-Locking with an Execution Oracle",
+        "canonical_winner": "openreview:8WCklLWbgg",
+        "merged_losers": [
+          "title:2fd2fc1266cd"
+        ]
+      },
+      {
+        "title": "The Curvature of Regret in Contextual Linear Optimization",
+        "canonical_winner": "arxiv:2610.01980",
+        "merged_losers": [
+          "openreview:3AiCdyIUeR"
+        ]
+      },
+      {
+        "title": "The Reward Horizon Problem: Learning From Delayed Feedback",
+        "canonical_winner": "openreview:jeHKaPnYPZ",
+        "merged_losers": [
+          "openreview:LpA2jRqlnQ"
+        ]
+      },
+      {
+        "title": "Trajectory-Adaptive Stopping Rules for SGD under Strong Convexity",
+        "canonical_winner": "openreview:mUxbnRWmWe",
+        "merged_losers": [
+          "title:688961d36f7c"
+        ]
+      },
+      {
+        "title": "TriBet: Relative E-values for Online Machine-generated Text Detection",
+        "canonical_winner": "openreview:5EAbPi7rdn",
+        "merged_losers": [
+          "title:3b1e5c82bedc"
+        ]
+      },
+      {
+        "title": "Valid Early Detection of Memorization in Diffusion Models",
+        "canonical_winner": "arxiv:2610.34617",
+        "merged_losers": [
+          "title:d47c36fd3a7f"
+        ]
+      },
+      {
+        "title": "Visual Fairness Misalignment: AI Models Prefer People Based on How They Look",
+        "canonical_winner": "openreview:8FVZVYg5nD",
+        "merged_losers": [
+          "title:77e4cfcc508f"
+        ]
+      },
+      {
+        "title": "Your Benchmark Is an Empirical Measure Over Difficulty",
+        "canonical_winner": "openreview:fCQ7KtG95S",
+        "merged_losers": [
+          "openreview:wstbv0YWGz"
+        ]
+      }
+    ]
+  },
+  "priority_papers_deep_read": 13,
+  "opp009_authors_restored": [
+    "Sebastien Kawada",
+    "Manolis Kellis"
+  ],
+  "post_reconciliation_stats": {
+    "total_unique_papers_in_sqlite": 9917,
+    "papers_evidence_levels": {
+      "abstract_inspected": 307,
+      "full_paper_inspected": 13,
+      "intro_and_methodology_inspected": 5,
+      "title_and_metadata_only": 9592
+    },
+    "representations_evidence_levels": {
+      "abstract_inspected": 34,
+      "full_paper_inspected": 13,
+      "intro_and_methodology_inspected": 5
+    },
+    "total_paper_events": 391,
+    "papers_with_code_url": 1756,
+    "total_opportunity_cards": 52,
+    "opportunity_cards_with_code": 11
+  },
+  "distractor_heuristic_audit": {
+    "function": "src/research_radar/qualification.py::assess_distractor_risk",
+    "findings": [
+      "Dead-code bug: medium branch was mathematically unreachable because buzzword_only required `not has_method`, which already returned `high`.",
+      "Self-grading circularity: checked character lengths of agent-written card prose (>=30 and >=40 chars), rating 52/52 RADAR-001 cards 'low'.",
+      "Action taken: fixed dead code, renamed core function to check_card_completeness with explicit disclaimer that it is an UNVALIDATED schema completeness check, not a validated Dr-CiK scientific relevance classifier."
+    ]
+  }
+}

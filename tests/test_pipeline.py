@@ -99,8 +99,22 @@ class TestResearchRadarCore(unittest.TestCase):
         self.assertIn("p2", frontier)
         self.assertNotIn("p3", frontier)
 
-        risk, _ = assess_distractor_risk("Test", "Abs", "short", "short")
-        self.assertEqual(risk, "high")
+        risk_hi, _ = assess_distractor_risk("Test", "Abs", "short", "short")
+        self.assertEqual(risk_hi, "high")
+        risk_med, _ = assess_distractor_risk(
+            "A Survey of Safety Benchmarks",
+            "Overview of existing evaluation tasks.",
+            "Concrete comparative taxonomy of safety measurement failure modes.",
+            "Maps directly to EPISTEMIC measurement validity evaluation protocols.",
+        )
+        self.assertEqual(risk_med, "medium")
+        risk_lo, _ = assess_distractor_risk(
+            "Sharp Tail Bounds",
+            "Selective label bounds.",
+            "Cross-fitted Neyman-orthogonal sharp CVaR partial identification estimator.",
+            "Transfers to EPISTEMIC veto-censored tail-risk evaluation under explicit Gamma.",
+        )
+        self.assertEqual(risk_lo, "low")
 
         proj = compute_view_projection(
             [
