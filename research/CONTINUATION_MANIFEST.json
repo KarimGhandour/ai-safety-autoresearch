@@ -4,8 +4,8 @@
   "status": "completed",
   "updated_at": "2026-12-11T10:07:00Z",
   "repository_url": "https://github.com/KarimGhandour/ai-safety-autoresearch",
-  "git_branch": "main",
-  "git_revision": "PENDING_COMMIT",
+  "git_branch": "radar-001",
+  "git_revision": "b62e501c39bd693a1d8e2d3072933fb82cf863e6",
   "completed_stages": [
     "phase_0_inspirations_and_icml_deadlines_verified",
     "phase_1_core_package_sqlite_graph_and_tests",
