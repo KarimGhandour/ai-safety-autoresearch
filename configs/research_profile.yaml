@@ -1,0 +1,78 @@
+profile_version: "1.0"
+updated_at: "2026-12-11"
+principal_investigator: "Karim Ghandour"
+motivating_direction: "Scientist AI / non-agentic predictive intelligence vs. direct reward optimization, probabilistic oversight, measurement validity, and epistemic limits"
+intellectual_stance:
+  assume_hypothesis_correct: false
+  actively_seek_contradictions: true
+  prefer_structural_similarity_over_keywords: true
+  preserve_serendipity_allocation: true
+
+icml_2027_support:
+  verified_dates_source: "https://icml.cc/Conferences/2027/Dates"
+  openreview_account_suggested: "2026-12-31"
+  submission_opens: "2027-01-08"
+  abstract_deadline_aoe: "2027-01-14"
+  full_paper_deadline_aoe: "2027-01-22"
+  first_stage_rejection_notification: "2027-02-23"
+  final_notification: "2027-05-03"
+  conference_dates: "2027-07-31 to 2027-08-06 (Rio de Janeiro)"
+  tracks:
+    track_a: "Manuscript-critical research (related work, stronger baselines, theorems, novelty conflicts, evaluation protocols, negative results)"
+    track_b: "Long-term cross-domain discovery (unconventional methods preserved for future campaigns)"
+
+themes:
+  - id: "A"
+    name: "Measurement Validity"
+    description: "Imperfect detectors/judges vs. true latent safety violations; latent-variable models, correlated measurement error, weak supervision, independent audits, identifiability."
+    keywords: ["latent variable", "noisy labels", "measurement error", "judge reliability", "weak supervision", "identifiability", "correlated errors", "audit", "dawid-skene", "label noise"]
+  - id: "B"
+    name: "Scarcity of Reliable Safety Data"
+    description: "Combining abundant noisy observations with scarce verified safety outcomes; synthetic environments, active measurement, prediction-powered inference, informative experimental design."
+    keywords: ["prediction-powered inference", "semi-supervised", "active measurement", "scarce labels", "surrogate outcomes", "experimental design", "active testing", "label efficiency"]
+  - id: "C"
+    name: "Probabilistic and Compositional Prediction"
+    description: "Learning elementary probabilities and composing them via structured inference, world models, probabilistic circuits, GFlowNets, System 2 reasoning, out-of-combination generalization."
+    keywords: ["probabilistic circuit", "compositional generalization", "world model", "bayesian posterior", "structured inference", "gflownet", "probabilistic programming", "self-consistency"]
+  - id: "D"
+    name: "Predictive Learning vs. Reward Optimization"
+    description: "Comparing direct policy/RL optimization against consequence prediction + separate decision-making under matched supervision, compute, information, and utility; decision-focused learning vs. predict-then-optimize."
+    keywords: ["predict-then-optimize", "decision-focused learning", "scientist ai", "disinterested predictor", "model-based rl", "reward hacking", "policy optimization", "consequence prediction"]
+  - id: "E"
+    name: "Operational Safety"
+    description: "Approve/veto/inspect/abstain decisions, safety-utility Pareto frontiers, unnecessary conservatism, sequential risk accumulation, decision-relevant information, optimization-induced error."
+    keywords: ["selective prediction", "abstention", "conformal risk control", "safety-utility", "veto", "e-values", "anytime-valid", "epistemic arbitration", "decision-relevant"]
+  - id: "F"
+    name: "Epistemic Limits"
+    description: "Model inadequacy, misspecification, observational equivalence, partial identification, distribution shift, aleatoric vs. epistemic uncertainty decomposition, unknown failure modes."
+    keywords: ["partial identification", "epistemic uncertainty", "model misspecification", "observational equivalence", "distribution shift", "proper scoring", "calibration", "uncertainty decomposition"]
+  - id: "G"
+    name: "Endogenous Experience"
+    description: "Performative prediction, selective labels (veto-induced censoring), online learning under feedback loops, exploration vs. safety, continual epistemic reliability."
+    keywords: ["performative prediction", "selective labels", "endogenous", "feedback loop", "censored feedback", "dynamic alignment", "bandit feedback", "counterfactual"]
+  - id: "H"
+    name: "AI Evaluation and Measurement Science"
+    description: "Forecasting AI performance from sequential evidence, psychometric/IRT evaluation, probabilistic calibration, retrieval-augmented evaluation, benchmark validity and auditing."
+    keywords: ["ai evaluation", "psychometrics", "item response theory", "benchmark validity", "calibration", "forecasting", "context-aided forecasting", "leaderboard", "measurement science"]
+
+cross_domain_targets:
+  - "medical_diagnostics_and_biostatistics"
+  - "econometrics_and_partial_identification"
+  - "operations_research_and_decision_focused_learning"
+  - "sequential_statistics_and_e_values"
+  - "robotics_world_models_and_safe_control"
+  - "extreme_weather_and_rare_event_simulation"
+  - "mechanistic_interpretability_and_representations"
+  - "autonomous_agents_and_trajectory_oversight"
+
+collaboration_watchlist:
+  - researcher: "Yoshua Bengio & LawZero"
+    intersections: ["Scientist AI disinterested predictors", "Bayesian posterior safety arguments", "PyINE oversight", "probabilistic self-consistency"]
+  - researcher: "Gauthier Gidel"
+    intersections: ["Performative prediction", "game-theoretic optimization", "safety evaluation under distribution feedback"]
+  - researcher: "José Hernández-Orallo"
+    intersections: ["AI measurement science", "predictive evaluation", "psychometric capability surfaces", "NeurIPS 2026 invited talk"]
+  - researcher: "Sanmi Koyejo"
+    intersections: ["Trustworthy AI", "evaluation validity", "calibration", "measurement under uncertainty"]
+  - researcher: "Andrew Williams, Valentina Zantedeschi, Gaurav Sahu, Chris Pal"
+    intersections: ["Ecosystem-wide scholarly event pipelines", "Dr-CiK foresight-driven research agents", "context-aided forecasting"]

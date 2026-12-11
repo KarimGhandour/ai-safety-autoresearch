@@ -1,0 +1,62 @@
+{
+  "campaign": "RADAR-001",
+  "updated_at": "2026-12-11T10:05:00Z",
+  "frontier_branches": [
+    {
+      "branch_id": "FR-001",
+      "priority": "urgent_track_a",
+      "domain": "Statistical Safety Certification & Correlated Judge Measurement",
+      "description": "Full-paper methodology audit of Feng et al. (ICLR 2026, arXiv:2601.20913), Chen & Lu (arXiv:2601.05420), Farahi & Vashistha (NeurIPS 2026), Kohli (arXiv:2605.29800), and Sunkavalli (arXiv:2609.08826) to map exact novelty boundaries and baselines before ICML 2027 abstract deadline (Jan 14, 2027).",
+      "expected_value": "Prevents novelty collision at ICML 2027 and supplies ready-made statistical baselines.",
+      "seed_ids": ["arxiv:2601.20913", "arxiv:2601.05420", "openreview:MCFiU6DNGg", "arxiv:2605.29800", "arxiv:2609.08826"]
+    },
+    {
+      "branch_id": "FR-002",
+      "priority": "high_cross_domain",
+      "domain": "Operations Research — Predict-Then-Optimize vs. Decision-Focused Learning",
+      "description": "Deep-read Lee et al. (AAAI 2027 CPR), Zhang et al. (NeurIPS 2026 RCIFs), Ahmed & Gupta (MLxOR 2026 Best Paper 'Hindsight Is 20/20'), and Mandi & Berden (CVaR-DFL); trace references back to Elmachtoub & Grigas (2022) and test-time utility shift theory.",
+      "expected_value": "Provides formal geometric foundations for EPISTEMIC Theme D (predictive learning vs. reward optimization).",
+      "seed_ids": ["arxiv:2612.10859", "openreview:CiBySOXzK9", "arxiv:2611.19575", "arxiv:1710.08005"]
+    },
+    {
+      "branch_id": "FR-003",
+      "priority": "high_workshop",
+      "domain": "AIWILD Hall 5 & TAE NeurIPS 2026 Workshop Abstract Harvest",
+      "description": "Resolve arXiv/OpenReview abstracts for 30 high-priority workshop posters identified by title in RADAR-001 (e.g., 'MDI: Minimum Detectable Improvement of an LLM Judge', 'Ranking Under Biased Missingness', 'LLMs Learn to Evade Latent Monitors from Prior Feedback Alone', 'Swap-Consistency Does Not Certify a Code Judge', 'A False Average: Pooled CoT-Monitor Accuracy').",
+      "expected_value": "Captures cutting-edge non-archival Dec 2026 safety/evaluation findings invisible to main-track conference maps.",
+      "seed_ids": ["WS-NEURIPS2026-AIWILD", "WS-NEURIPS2026-TAE", "WS-NEURIPS2026-MLXOR"]
+    },
+    {
+      "branch_id": "FR-004",
+      "priority": "high_endogenous",
+      "domain": "Endogenous Tail-Risk & Post-Bandit Inference",
+      "description": "Deep-read Mansouri (Hidden Tails), Valdrighi et al. (Performative Prediction with Selective Labels), Qiao et al. (Counterfactual Online Conformal Prediction), and MLxOR's 'Sharp Characterization of Bias in Post-Bandit Inference' (Wang, Chen, Lu).",
+      "expected_value": "Unifies selective-label partial identification with adaptive safety auditing under endogenous feedback (Theme G).",
+      "seed_ids": ["openreview:FnMwOr3VoG", "openreview:4KuDZUSGv3", "openreview:kcz4dJYi4k"]
+    },
+    {
+      "branch_id": "FR-005",
+      "priority": "medium_cross_domain",
+      "domain": "Rare-Event Simulation, Multilevel Monte Carlo & Formal Runtime Verification",
+      "description": "Explore Operations Research / Applied Probability rare-event importance sampling and formal temporal logic shielding (e.g. AIWILD's 'Runtime Verification of LLM Agents Under Temporal Input/Output Logic' and 'NOMOS') for sub-1% catastrophic failure estimation.",
+      "expected_value": "Opens underexplored mathematical tools for rare-event catastrophic risk estimation.",
+      "seed_ids": ["arxiv:2610.31237", "openreview:hB8HKO6xwv"]
+    },
+    {
+      "branch_id": "FR-006",
+      "priority": "medium_biostatistics",
+      "domain": "Biostatistics Diagnostic Measurement & Clinical Deferred Triage",
+      "description": "Expand forward citations of Dendukuri & Schiller (2026), Cerullo & Pinkney (2025, arXiv:2509.18489), and Strong et al. (2026 Hierarchical L2D) once OpenAlex API key is configured.",
+      "expected_value": "Transfers decades of gold-standard-free diagnostic accuracy modeling to multi-detector AI oversight.",
+      "seed_ids": ["arxiv:2607.14473", "arxiv:2509.18489", "openreview:pH5jlmaXga"]
+    },
+    {
+      "branch_id": "FR-007",
+      "priority": "medium_meta_eval",
+      "domain": "Dr-CiK-Inspired Blind Evaluation of Research Radar",
+      "description": "Design a lightweight 30-paper blind PI preference test comparing Research Radar multi-view Pareto retrieval against keyword search and abstract nearest neighbors, incorporating confounder distractors.",
+      "expected_value": "Measures actual realized research usefulness without conflating retrieval metrics with scientific value.",
+      "seed_ids": ["arxiv:2605.27904", "openreview:Vh8UNbs0cB", "openreview:UepmNYnfUe"]
+    }
+  ]
+}

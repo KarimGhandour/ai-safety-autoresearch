@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Raw external caches & large intermediate downloads (re-fetchable)
+data/cache/
+data/embeddings/*.npy
+
+# Credentials & secrets (never commit)
+.env
+*.key
+*.pem
+secrets.*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

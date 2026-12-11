@@ -1,0 +1,92 @@
+registry_version: "1.0"
+verified_date: "2026-12-11"
+sources:
+  - id: "neurips_2026_official_json"
+    name: "NeurIPS 2026 Official Virtual Orals & Posters Feed"
+    role: "primary_conference_bulk"
+    url: "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
+    access_method: "bulk_json"
+    status: "active"
+    rate_limit_rps: 1.0
+    license_notes: "Public conference program metadata from neurips.cc; abstracts fetched selectively from virtual poster pages."
+
+  - id: "neurips_2026_workshops"
+    name: "NeurIPS 2026 Workshop Programs (Sydney, Paris, Atlanta)"
+    role: "workshop_discovery"
+    url: "https://neurips.cc/virtual/2026/loc/sydney/events/workshop"
+    access_method: "html_and_workshop_sites"
+    status: "active"
+    rate_limit_rps: 1.0
+    license_notes: "Public schedules and accepted paper lists from neurips.cc and official workshop GitHub pages (AIWILD, EvoRobust, BiAlign, FMTS, TAE, E-Values, MLxOR, JUDGe)."
+
+  - id: "openalex_api"
+    name: "OpenAlex REST API"
+    role: "historical_cross_domain_and_citations"
+    url: "https://api.openalex.org/works"
+    access_method: "rest_api"
+    status: "active"
+    rate_limit_rps: 5.0
+    license_notes: "CC0 bibliographic metadata; supports full-text abstract inverted index, citation links, concepts, venues, and author programs."
+
+  - id: "arxiv_api"
+    name: "arXiv Atom API"
+    role: "preprints_and_recent_versions"
+    url: "https://export.arxiv.org/api/query"
+    access_method: "atom_xml_api"
+    status: "active"
+    rate_limit_rps: 0.33
+    license_notes: "Public arXiv metadata & abstracts; respects 3-second polite delay."
+
+  - id: "crossref_api"
+    name: "Crossref REST API"
+    role: "doi_resolution_and_verification"
+    url: "https://api.crossref.org/works"
+    access_method: "rest_api"
+    status: "active"
+    rate_limit_rps: 2.0
+    license_notes: "Public DOI metadata for cross-domain journals (biostatistics, econometrics, operations research, statistics)."
+
+  - id: "jalammar_neurips_2026"
+    name: "Jay Alammar — What is NeurIPS 2026 asking?"
+    role: "architectural_reference_only"
+    url: "https://jalammar.github.io/neurips_2026/"
+    access_method: "reference_inspection"
+    status: "reference_only_unlicensed"
+    rate_limit_rps: 0.5
+    license_notes: "data/README.md states 'No licence has been set yet: ask before reusing the files' and omits original abstracts. Used strictly for architectural inspiration and public taxonomy study; not redistributed."
+
+  - id: "openreview_api2"
+    name: "OpenReview API v2"
+    role: "reviews_and_workshop_proceedings"
+    url: "https://api2.openreview.net"
+    access_method: "rest_api"
+    status: "blocked_403_from_vm"
+    rate_limit_rps: 0.5
+    license_notes: "Direct unauthenticated VM requests return HTTP 403; forum URLs linked via neurips.cc and search indexes are preserved as provenance."
+
+  - id: "semantic_scholar_api"
+    name: "Semantic Scholar Academic Graph API"
+    role: "citation_graph_backup"
+    url: "https://api.semanticscholar.org/graph/v1"
+    access_method: "rest_api"
+    status: "rate_limited_429_without_key"
+    rate_limit_rps: 0.2
+    license_notes: "Unauthenticated VM pool receives HTTP 429; OpenAlex + Crossref serve as primary citation & bibliographic providers."
+
+  - id: "williams_article_impact_repo"
+    name: "Andrew Williams et al. — article-impact-data"
+    role: "architectural_reference"
+    url: "https://github.com/ai-for-peer-review/article-impact-data"
+    access_method: "github"
+    status: "unavailable_404_as_of_2026_12_11"
+    rate_limit_rps: 0.5
+    license_notes: "Linked from NeurIPS 2026 poster page 175081 (FMTS 2026), currently returns HTTP 404 (likely private or pre-release)."
+
+  - id: "dr_cik_github_hf"
+    name: "ServiceNow Dr-CiK Benchmark"
+    role: "evaluation_methodology_reference"
+    url: "https://github.com/ServiceNow/Dr-CiK"
+    access_method: "github_and_huggingface"
+    status: "active"
+    rate_limit_rps: 1.0
+    license_notes: "CC BY 4.0 license; 279 tasks, 10,342 documents (5 structured distractor subtypes)."

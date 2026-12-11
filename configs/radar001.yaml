@@ -1,0 +1,36 @@
+campaign_id: "RADAR-001"
+date: "2026-12-11"
+database_path: "data/indexes/research_radar.sqlite"
+results_dir: "results/RADAR-001"
+research_dir: "research"
+
+exploration_budget:
+  direct_safety_and_predictive: 0.25
+  adjacent_ml_methodologies: 0.30
+  cross_domain_transfer: 0.20
+  workshops_and_emerging: 0.15
+  contradictory_and_foundational: 0.10
+
+provisional_targets:
+  neurips_2026_metadata_bulk: 9274
+  abstracts_screened_min: 150
+  abstracts_screened_max: 350
+  opportunity_cards_target: 48
+  priority_deep_reading_target: 14
+  cross_domain_bridges_target: 12
+  multi_paper_syntheses_target: 5
+  experimental_transfers_target: 5
+
+embeddings:
+  method: "tfidf_svd_multiview"
+  n_components: 64
+  views:
+    - "full_scientific"
+    - "research_question"
+    - "methodology"
+    - "measurement"
+    - "failure_mechanism"
+  projection: "tsne_cosine_or_svd"
+  clustering: "ward_hierarchical_and_kmeans"
+  n_clusters: 10
+  random_state: 42

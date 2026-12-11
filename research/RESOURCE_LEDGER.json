@@ -1,0 +1,56 @@
+{
+  "campaign_id": "RADAR-001",
+  "recorded_at": "2026-12-11T10:05:00Z",
+  "compute_profile": {
+    "hardware": "CPU-only Linux VM (zero GPU/accelerator consumption)",
+    "gpu_hours_used": 0.0,
+    "external_paid_api_cost_usd": 0.0,
+    "llm_extraction_method": "Interactive scientific qualification by Gemini Neon (no external batch LLM API calls billed)"
+  },
+  "sources_accounting": {
+    "sources_audited": 10,
+    "sources_active_and_queried": 5,
+    "sources_reference_only_unlicensed": 1,
+    "sources_blocked_or_rate_limited": 4,
+    "active_source_list": [
+      "neurips_2026_official_json",
+      "neurips_2026_workshops",
+      "arxiv_api",
+      "crossref_api",
+      "dr_cik_github_hf"
+    ]
+  },
+  "corpus_accounting": {
+    "raw_neurips_2026_records_downloaded": 9274,
+    "neurips_2026_duplicates_merged": 163,
+    "unique_neurips_2026_main_eval_pos_journal": 9111,
+    "workshop_papers_indexed": 754,
+    "arxiv_and_crossref_unique_papers_added": 80,
+    "rejected_off_topic_candidates_quarantined": 6,
+    "total_unique_papers_in_sqlite": 9945,
+    "papers_with_inspected_abstracts": 324,
+    "papers_with_intro_or_methodology_inspected": 5,
+    "papers_with_full_paper_or_reproduction": 0,
+    "papers_with_code_url_in_corpus": 1752,
+    "qualified_opportunity_cards": 52,
+    "opportunity_cards_with_code": 7,
+    "cross_domain_bridges": 14,
+    "multi_paper_syntheses": 5,
+    "workshops_documented": 12,
+    "timestamped_paper_events": 378
+  },
+  "embeddings_and_storage": {
+    "embedding_model": "Local scikit-learn TF-IDF (1-2 gram, sublinear) + TruncatedSVD (up to 24 dims per view) + Cosine t-SNE + Ward hierarchical clustering",
+    "semantic_views_computed": [
+      "research_question",
+      "methodology",
+      "failure_mechanism",
+      "measurement",
+      "full_scientific",
+      "domain_relevance"
+    ],
+    "sqlite_db_size_mb": 12.45,
+    "results_dir_size_mb": 2.39,
+    "gitignored_raw_cache_mb": 22.0
+  }
+}
