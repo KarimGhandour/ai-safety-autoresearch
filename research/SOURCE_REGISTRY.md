@@ -1,37 +1,42 @@
 # Research Radar — Verified Source Registry
 
-**Verified Date:** December 11, 2026 (Updated in RADAR-002)  
+**Verified Date:** December 11, 2026 (Updated in RADAR-003)  
 **Machine-Readable Config:** [`configs/sources.yaml`](../configs/sources.yaml)
 
-## Active Primary Sources Used in RADAR-001 & RADAR-002
+## Active Primary Sources Used Across RADAR-001, RADAR-002 & RADAR-003
 
 | Source ID | Role | URL / Endpoint | Status | Licensing & Access Notes |
 |---|---|---|---|---|
-| `arxiv_primary_pdf_html` | **RADAR-002 primary full-text reading** (13/13 priority papers PDF + lossless HTML/MathML-LaTeX) | `https://arxiv.org/pdf/{id}`, `https://arxiv.org/html/{id}`, `https://export.arxiv.org/api/query` | **Active (HTTP 200)** | All 13 RADAR-002 priority papers acquired in full and cached locally under gitignored `data/cache/radar002_papers/` (41 MB; never committed to Git). Exact arXiv versions, author lists, venues, theorem/equation references, and 5 public GitHub repos verified directly from primary text. |
-| `neurips_2026_official_json` | Primary conference bulk metadata (9,274 records $\to$ 9,111 unique) + poster page verification | `https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json`, `https://neurips.cc/virtual/2026/{id}` | **Active (HTTP 200)** | Official public NeurIPS 2026 feed. In RADAR-002, also verified `OPP-009` (`neurips.cc/virtual/2026/161270`) authors: Sebastien Kawada, Manolis Kellis. |
-| `neurips_2026_workshops` | Workshop intelligence & accepted papers (12 workshops, 754 papers) | `https://neurips.cc/virtual/2026/loc/{sydney,paris,atlanta}/events/workshop` + official GitHub Pages | **Active (HTTP 200)** | Verified official workshop websites: AIWILD (172), TAE (221), FMTS (153), E-Values (63), MLxOR (145); plus EvoRobust, BiAlign, JUDGe, Interpretability as a Science, ICBINB Biology, Sim2Science. |
-| `crossref_api` | DOI resolution & citation counts for classic journals | `https://api.crossref.org/works/{doi}` | **Active (HTTP 200)** | Verified foundational biostatistics, econometrics, and *Nature* DOIs (Dawid & Skene 1979, Qu et al. 1996, Dendukuri & Joseph 2001, Lakkaraju et al. 2017, Zhou/Hernández-Orallo 2024). |
-| `dr_cik_github_hf` | Research-agent evaluation methodology reference | `https://github.com/ServiceNow/Dr-CiK` & HF `ServiceNow/Dr-CiK` | **Active (CC BY 4.0)** | Inspected repo, schema, 279 tasks, 10,342 documents, 5 distractor subtypes. *(RADAR-002 audit note: Research Radar's local `assess_distractor_risk` was confirmed to be an unvalidated schema-completeness check, NOT a validated Dr-CiK detector; fixed and relabeled `check_card_completeness`.)* |
+| `arxiv_primary_pdf_html` | **RADAR-002 (13) + RADAR-003 (+23 = 36 total full texts)** via direct HTML/PDF with preserved MathML-LaTeX | `https://arxiv.org/pdf/{id}`, `https://arxiv.org/html/{id}` | **Active (HTTP 200)** | All RADAR-003 full texts cached locally in gitignored `data/cache/radar003_papers/` (25/25 clean parses + 6 Track C texts; never committed). Note: `export.arxiv.org/api/query` returned HTTP 429 rate-limit from shared VM IP during RADAR-003; bypassed politely via direct HTML/PDF retrieval with 0.8–1.2s delays. |
+| `pmlr_primary_pdf` | Official PMLR proceedings full-text inspection (`bengio25a` v286; `schwinn26a` v306) | `https://proceedings.mlr.press/v286/bengio25a.html`, `https://proceedings.mlr.press/v306/schwinn26a.html` | **Active (HTTP 200)** | Open-access PMLR full texts inspected directly (note `bengio25a` PDF footer prints `PMLR 244:257-270`). |
+| `github_repo_metadata_api` | Safe metadata/license/README verification of public benchmark & code repos (ZERO code executed; ZERO attack scripts downloaded) | `https://api.github.com/repos/{owner}/{repo}` | **Active (HTTP 200)** | Verified licenses, update timestamps, and file manifests for 8 RADAR-003 repos (`SchwinnL/LLMJudgeReliability` MIT, `Linusaronsson/AFA-Benchmark` MIT, `testbed-benchmark/testbed` Apache-2.0, `google-research/ljer` Apache-2.0, `AntiQuality/agentabstain` MIT, `UKGovernmentBEIS/control-arena` MIT, `fredcallaway/Mouselab-MDP` MIT, `ScalerLab/JudgeBench` NO LICENSE). |
+| `neurips_2026_official_json` | Primary conference bulk metadata (9,111 unique) + poster page verification | `https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json`, `https://neurips.cc/virtual/2026/{id}` | **Active (HTTP 200)** | Official public NeurIPS 2026 feed. |
+| `neurips_2026_workshops` | Workshop intelligence & accepted papers (**14 tracked workshops** in RADAR-003) | `https://neurips.cc/virtual/2026/workshops.html` + official workshop websites (`ai4sciencecommunity.github.io/neurips26`, etc.) | **Active (HTTP 200)** | Added 2 newly discovered NeurIPS 2026 workshops (*Verification in the Age of AI Scientists*, *World Models in Physical AI*). Quarantined 1 noisy RADAR-001 scraped header artifact (`title:dbc789c928f7`). |
+| `crossref_api` | DOI bibliographic resolution | `https://api.crossref.org/works/{doi}` | **Active (HTTP 200)** | Verified Wiley `doi:10.1002/aaai.70117` (Oct 22, 2026) and foundational economics/biostatistics DOIs (`10.1016/j.jet.2017.07.001`). |
+| `dr_cik_github_hf` | Research-agent evaluation methodology reference | `https://github.com/ServiceNow/Dr-CiK` | **Active (CC BY 4.0)** | Reference methodology for blinded evaluation protocol (`results/RADAR-003/exploration_audit.json`). |
 
-## Public Research Code Repositories Verified in RADAR-002 Primary Texts (Metadata Only — Not Executed)
+## Public Repositories Verified in RADAR-002 & RADAR-003 (Metadata Only — Not Cloned or Executed)
 
-| OPP ID | Paper | Verified GitHub Repository | License / Status |
+| ID | Resource / Paper | Verified GitHub Repository | Verified License / Status |
 |---|---|---|---|
-| `OPP-029` | Reduced Cost Influence Functions (`arXiv:2611.02086v1`) | `https://github.com/william-zhang64/Reduced-Cost-Influence-Functions` | Linked in paper; not cloned/executed |
-| `OPP-021` | Performative Prediction with Selective Labels (`arXiv:2610.08272v2`) | `https://github.com/recod-ai/perf_selective` | Linked in Sec. 1; not cloned/executed |
-| `OPP-022` | Hidden Tails (`arXiv:2611.12713v1`) | `https://github.com/E-zClap/hidden-tails` | Linked in App. D.7 with repro manifest; not cloned/executed |
-| `OPP-019` | Prediction-Powered Active Testing (`arXiv:2607.08347v2`) | `https://github.com/kiaashour/PPAT` | Linked in Sec. 5; not cloned/executed |
-| `OPP-046` | Simple Features Beat Most AI Control Monitors (`arXiv:2610.41713v1`) | `https://github.com/ShubsDS/authorship-not-sabotage` | MIT license (rebuilt pairs + 32 scripts + 258 validators); not cloned/executed |
+| `D-01` / `OPP-073` | *A Coin Flip for Safety* (`2603.06594v2`) | `https://github.com/SchwinnL/LLMJudgeReliability` | **MIT** (3 CSVs + PDF only; NO attack code; updated `2026-11-10`) |
+| `D-02` / `OPP-071` | `AFABench` (`2508.14734v3`) | `https://github.com/Linusaronsson/AFA-Benchmark` | **MIT** (8 datasets incl. `CUBE-NM`, `PhysioNet 2012`) |
+| `D-03` / `OPP-072` | `TestBED` (`2611.06633v1`, Oxford) | `https://github.com/testbed-benchmark/testbed` | **Apache-2.0** (updated `2026-12-11`; hosts Action-BED) |
+| `D-04` / `OPP-031` | `ljer` / VerifyBench (`2510.23874v5`) | `https://github.com/google-research/ljer` | **Apache-2.0** (52,500 correlated ratings + BB-LCM) |
+| `D-05` / `OPP-083` | `AgentAbstain` (`2607.10059`, NeurIPS 2026 Oral) | `https://github.com/AntiQuality/agentabstain` | **MIT** (8 abstention categories, paired tasks) |
+| `D-06` | `ControlArena` (UK AISI) | `https://github.com/UKGovernmentBEIS/control-arena` | **MIT** (agentic AI-control settings & audit protocols) |
+| `D-08` / `OPP-080` | Composo Judge UQ (`2609.06444v3`) | `https://github.com/composo-ai/judge-uncertainty-decomposition` | Public GitHub (ChaosNLI epistemic vs. aleatoric) |
+| `D-11` | `JudgeBench` (ICLR 2025) | `https://github.com/ScalerLab/JudgeBench` | **NO LICENSE FILE** (redistribution caveat logged) |
+| `D-12` / `OPP-061` | `Mouselab-MDP` (`1711.06892`) | `https://github.com/fredcallaway/Mouselab-MDP` | **MIT** (BMPS rational metareasoning suite) |
+| `OPP-029` / `021` / `022` / `019` / `046` | RADAR-002 Verified Repos | `william-zhang64/Reduced-Cost-Influence-Functions`, `recod-ai/perf_selective`, `E-zClap/hidden-tails`, `kiaashour/PPAT`, `ShubsDS/authorship-not-sabotage` | Preserved from RADAR-002 audit; not cloned/executed |
 
-*(The other 8 RADAR-002 priority papers had no public GitHub URL in their primary arXiv text as of Dec 11, 2026: `OPP-027` code promised upon AAAI 2027 acceptance; `OPP-028`, `OPP-023`, `OPP-050`, `OPP-030`, `OPP-017` no URL in preprint; `OPP-016` anonymous ICLR supplementary archive only; `OPP-047` pure theory with no experiments.)*
-
-## Reference-Only, Rate-Limited, or Unavailable Sources (Honest Audit)
+## Reference-Only, Paywalled, Rate-Limited, or Blocked Sources (Honest Audit)
 
 | Source ID | URL | Verified Status (Dec 11, 2026) | Policy / Limitation Recorded |
 |---|---|---|---|
-| `jalammar_neurips_2026` | `https://jalammar.github.io/neurips_2026/` | **Reference-only (unlicensed data)** | `data/README.md` specifies no redistribution license; kept strictly reference-only. |
-| `williams_article_impact_repo` | `https://github.com/ai-for-peer-review/article-impact-data` | **Unavailable (HTTP 404)** | Linked on FMTS poster page `175081` (`Vh8UNbs0cB`); returns HTTP 404 as of Dec 11, 2026. |
-| `openalex_api` | `https://api.openalex.org/works` | **Rate-limited (HTTP 429 on `search=`)** | Unauthenticated shared VM IP daily budget exhausted; requires personal `OPENALEX_API_KEY` for future multi-hop citation expansion. |
-| `openreview_api2` | `https://api2.openreview.net/notes` | **Blocked (HTTP 403 from VM)** | Direct unauthenticated VM calls blocked; bypassed cleanly for RADAR-002 via exact arXiv preprints/camera-readies (13/13 full texts verified). |
-| `semantic_scholar_api` | `https://api.semanticscholar.org/graph/v1` | **Rate-limited (HTTP 429 without key)** | Shared unauthenticated burst cap triggered. |
-| `bialign_accepted_papers` | `https://bialign.org/` | **JS SPA (partial access)** | Organizers, speakers, and panels verified; full accepted list requires JS interaction or OpenReview access. |
+| `wiley_aaai_70117` | `https://doi.org/10.1002/aaai.70117` | **Paywalled publisher PDF** | Verified metadata via Crossref; supplemented with open-access `arXiv:2502.15657v2` without bypassing paywall. |
+| `openreview_api2` | `https://api2.openreview.net/notes`, `openreview.net/pdf` | **Blocked (HTTP 403 from VM IP)** | Prevented direct PDF download of TAE/TMLR papers (`uChoQnR1tj`, `4iEUFDVg1I`, `J2Yg9vJcYb`); exact titles and findings verified via SQLite index, `neurips.cc/virtual/2026`, and web summaries. |
+| `arxiv_search_api` | `https://export.arxiv.org/api/query` | **Rate-limited (HTTP 429)** | Resolved via direct `arxiv.org/html` and `arxiv.org/pdf` fetches with polite delays. |
+| `openalex_api` & `semantic_scholar_api` | `api.openalex.org`, `api.semanticscholar.org` | **Rate-limited (HTTP 429 unauthenticated)** | Configure personal API keys for future automated multi-hop citation crawling. |
+| `jalammar_neurips_2026` | `https://jalammar.github.io/neurips_2026/` | **Reference-only (unlicensed data)** | Kept strictly reference-only. |
+| `williams_article_impact_repo` | `https://github.com/ai-for-peer-review/article-impact-data` | **Unavailable (HTTP 404)** | Remains HTTP 404 as of Dec 11, 2026. |

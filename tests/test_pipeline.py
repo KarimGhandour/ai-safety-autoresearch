@@ -131,6 +131,66 @@ class TestResearchRadarCore(unittest.TestCase):
         self.assertEqual(len(proj["coords"]), 6)
         self.assertEqual(len(proj["clusters"]), 6)
 
+    def test_radar003_map_renderer_and_artifact_schemas(self) -> None:
+        import json
+        from research_radar.reporting import RADAR003_THEMATIC_VIEWS, render_radar003_research_map_html
+
+        self.assertEqual(len(RADAR003_THEMATIC_VIEWS), 9)
+        sample_payload = {
+            "meta": {"campaign": "RADAR-003", "total_indexed_corpus": 9947, "generated_at": "2026-12-11T14:00:00Z"},
+            "papers": [
+                {
+                    "paper_id": "arxiv:2612.11038",
+                    "opportunity_id": "OPP-053",
+                    "title": "Robust Experimental Design Should Target Actions, Not Uncertainty",
+                    "authors": ["Gavin Kerrigan", "Zhuoyue Huang", "Tom Rainforth"],
+                    "venue": "arXiv",
+                    "year": 2026,
+                    "discovery_category": "contradictory_and_foundational",
+                    "evidence_level": "full_paper_inspected",
+                    "radar003_views": ["theoretical_foundations", "robust_experimental_design", "novelty_threats"],
+                    "scores": {"relevance": 4, "transferability": 4},
+                    "coords": {"research_question": [0.1, 0.2]},
+                    "clusters": {"research_question": 0},
+                }
+            ],
+            "bridges": [{"bridge_id": "BRG-015", "source_paper_id": "arxiv:2108.05091", "target_paper_id": "arxiv:2612.11038", "provenance": "agent_inferred_conceptual"}],
+            "verified_edges": [{"edge_id": "VER-001", "source_paper_id": "arxiv:2612.11038", "target_paper_id": "arxiv:2606.23662", "provenance": "verified_citation"}],
+            "workshops": [],
+            "syntheses": [],
+            "view_clusters": {},
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            out_html = render_radar003_research_map_html(sample_payload, Path(tmp) / "radar003_map.html")
+            html_str = out_html.read_text(encoding="utf-8")
+            for view_key, _ in RADAR003_THEMATIC_VIEWS:
+                self.assertIn(view_key, html_str)
+            self.assertIn("Verified Citations: ON", html_str)
+            self.assertIn("Speculative Bridges: ON", html_str)
+
+        # Validate live RADAR-003 machine-readable files if present in repo
+        r3_dir = Path(__file__).resolve().parent.parent / "results" / "RADAR-003"
+        if r3_dir.exists():
+            expected_files = [
+                "candidate_inventory.jsonl",
+                "opportunity_cards.jsonl",
+                "scientific_bridges.jsonl",
+                "multi_paper_syntheses.jsonl",
+                "dataset_registry.jsonl",
+                "theorem_assumption_matrix.jsonl",
+                "novelty_threats.jsonl",
+                "workshop_inventory.jsonl",
+                "exploration_audit.json",
+                "research_map.html",
+            ]
+            for fn in expected_files:
+                self.assertTrue((r3_dir / fn).exists(), f"Missing RADAR-003 artifact: {fn}")
+            audit = json.loads((r3_dir / "exploration_audit.json").read_text(encoding="utf-8"))
+            self.assertEqual(audit["database_totals_verified"]["foreign_key_errors"], 0)
+            self.assertEqual(audit["database_totals_verified"]["duplicate_norm_titles"], 0)
+            self.assertEqual(audit["database_totals_verified"]["feedback_events"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()
+

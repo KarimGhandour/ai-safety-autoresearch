@@ -1,60 +1,54 @@
 {
-  "campaign_id": "RADAR-002",
-  "recorded_at": "2026-12-11T12:40:00Z",
+  "campaign_id": "RADAR-003",
+  "recorded_at": "2026-12-11T14:15:00Z",
   "preserved_radar001_commit": "12a2832c3d1c6bde4c8ff969f5170be245320dbb",
+  "preserved_radar002_commit": "c4be6ac01f57a264795090e2b2177fa09528c486",
+  "cpu_budget_policy": "Artificial cumulative CPU-core-hour ceiling removed by PI; resource accounting retained strictly for reproducibility and efficiency analysis.",
   "compute_profile": {
     "hardware": "CPU-only Linux VM (zero GPU/accelerator consumption)",
     "gpu_hours_used": 0.0,
     "external_paid_api_cost_usd": 0.0,
-    "llm_extraction_method": "Full-text primary scientific deep reading by Gemini Neon (no external batch LLM API calls billed; zero external research code executed)"
+    "llm_extraction_method": "Direct primary-text scientific deep reading by Gemini Neon (30 cached papers/texts parsed via stdlib HTML/PDF extractors; zero paid API calls; zero external research code or attack scripts executed)"
+  },
+  "attention_allocation": {
+    "track_a_theoretical_foundations": "34%",
+    "track_b_cross_domain_incl_serendipity": "38% (~13% dedicated Serendipity B8)",
+    "track_c_scientist_ai_and_workshops": "15%",
+    "track_d_external_validation_and_red_team": "13%"
   },
   "sources_accounting": {
-    "sources_audited": 11,
-    "sources_active_and_queried": 6,
-    "sources_reference_only_unlicensed": 1,
-    "sources_blocked_or_rate_limited": 4,
-    "active_source_list": [
-      "arxiv_primary_pdf_html",
-      "neurips_2026_official_json",
-      "neurips_2026_workshops",
-      "arxiv_api",
-      "crossref_api",
-      "dr_cik_github_hf"
+    "primary_texts_cached_locally_gitignored": 31,
+    "github_repos_metadata_verified": 8,
+    "new_papers_inserted": 30,
+    "existing_papers_upgraded": 6,
+    "new_opportunity_cards_created": 32,
+    "new_speculative_bridges_created": 12,
+    "new_verified_citation_authorship_edges": 18,
+    "new_multi_paper_syntheses_created": 5,
+    "new_workshops_added": 2,
+    "datasets_and_environments_qualified": 12,
+    "access_limitations_logged": [
+      "api2.openreview.net HTTP 403",
+      "export.arxiv.org/api/query HTTP 429",
+      "doi:10.1002/aaai.70117 Wiley paywall",
+      "github.com/ai-for-peer-review/article-impact-data HTTP 404"
     ]
   },
-  "corpus_accounting_reconciled": {
-    "radar001_raw_sqlite_rows": 9945,
-    "radar001_source_breakdown_note": "RADAR-001 sum 9111 (NeurIPS main/E&D/pos/journal) + 754 (workshops) + 80 (arXiv/Crossref after excluding 6 quarantined off-topic candidates) = 9945 rows; 6 quarantined items were already excluded prior to counting 80.",
-    "radar002_cross_id_duplicate_clusters_merged": 27,
-    "radar002_redundant_rows_removed": 28,
-    "total_unique_papers_in_sqlite": 9917,
-    "rejected_off_topic_candidates_quarantined": 6,
-    "papers_by_evidence_level": {
-      "full_paper_inspected": 13,
-      "intro_and_methodology_inspected": 5,
-      "abstract_inspected": 307,
-      "title_and_metadata_only": 9592
-    },
-    "representations_by_evidence_level": {
-      "full_paper_inspected": 13,
-      "intro_and_methodology_inspected": 5,
-      "abstract_inspected": 34
-    },
-    "papers_with_independent_reproduction": 0,
-    "papers_with_code_url_in_corpus": 1756,
-    "qualified_opportunity_cards": 52,
-    "radar002_verified_priority_cards": 13,
-    "opportunity_cards_with_code": 11,
-    "priority_13_with_verified_public_code": 5,
-    "cross_domain_bridges": 14,
-    "multi_paper_syntheses": 5,
-    "workshops_documented": 12,
-    "timestamped_paper_events": 391
-  },
-  "storage": {
-    "sqlite_db_size_mb": 13.0,
-    "results_radar001_preserved_untouched_mb": 2.39,
-    "results_radar002_size_mb": 0.25,
-    "gitignored_radar002_pdf_html_cache_mb": 41.0
+  "database_verified_totals": {
+    "papers": 9947,
+    "full_paper_inspected": 36,
+    "intro_and_methodology_inspected": 13,
+    "abstract_inspected": 308,
+    "title_and_metadata_only": 9590,
+    "paper_events": 468,
+    "workshops": 14,
+    "opportunities": 84,
+    "syntheses": 10,
+    "graph_nodes": 96,
+    "graph_edges": 943,
+    "cross_domain_bridges": 26,
+    "verified_citation_authorship_edges": 18,
+    "feedback_events": 0,
+    "rejected_candidates": 7
   }
 }

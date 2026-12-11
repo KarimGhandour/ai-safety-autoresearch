@@ -1,59 +1,64 @@
 {
   "project": "Research Radar",
-  "campaign": "RADAR-002",
+  "campaign": "RADAR-003",
   "status": "completed",
-  "updated_at": "2026-12-11T12:40:00Z",
+  "updated_at": "2026-12-11T14:15:00Z",
   "repository_url": "https://github.com/KarimGhandour/ai-safety-autoresearch",
-  "git_branch": "radar-002",
+  "git_branch": "radar-003",
   "preserved_radar001_branch": "radar-001",
   "preserved_radar001_commit": "12a2832c3d1c6bde4c8ff969f5170be245320dbb",
+  "preserved_radar002_branch": "radar-002",
+  "preserved_radar002_commit": "c4be6ac01f57a264795090e2b2177fa09528c486",
   "completed_stages": [
-    "radar001_preserved_untouched_at_12a2832",
-    "radar002_acquired_13_of_13_primary_pdfs_and_lossless_arxiv_html_latex",
-    "radar002_group_a_decision_geometry_full_deep_read_4_papers",
-    "radar002_group_b_epistemic_limits_full_deep_read_4_papers",
-    "radar002_group_c_measurement_evaluation_full_deep_read_5_papers",
-    "radar002_six_mandatory_scientific_corrections_verified",
-    "radar002_equivalence_synthesis_hypothesis_and_breakdowns_analyzed",
-    "radar002_forensic_reconciliation_27_duplicate_clusters_and_distractor_heuristic_fixed",
-    "radar002_four_reports_and_verified_cards_exported"
+    "radar001_and_radar002_preserved_untouched",
+    "radar003_track_a_foundations_and_counterexamples_ce1_ce2_verified",
+    "radar003_track_b_cross_domain_and_serendipity_38pct_completed",
+    "radar003_track_c_scientist_ai_primary_audit_and_opp018_opp031_reconciled",
+    "radar003_track_c6_neurips2026_workshops_14_tracked_and_noisy_row_quarantined",
+    "radar003_track_d_coin_flip_forensics_and_12_external_dataset_cards_completed",
+    "radar003_icml2027_red_team_ared_collision_and_3_manuscript_options_completed",
+    "radar003_11_markdown_reports_9_machine_readable_files_and_interactive_map_exported",
+    "radar003_sqlite_9947_papers_84_opps_10_syntheses_verified_0_fk_0_dup_titles"
   ],
   "pending_stages": [
-    "pi_review_of_radar002_icml_novelty_audit_and_top_5_transfer_brief",
-    "radar003_full_text_deep_read_wave_2_opp001_opp031_and_aiwild_tae_posters",
-    "radar004_rare_event_simulation_and_formal_runtime_verification",
-    "radar005_blind_pi_evaluation_panel_and_openalex_citation_expansion"
+    "pi_and_scientific_director_selection_between_icml_option1_and_option2_post_ea007d",
+    "pi_authorized_external_validation_commission_on_testbed_afabench_or_ljer",
+    "radar004_full_pdf_verification_of_tae_and_tmlr_papers_when_arxiv_or_openreview_accessible",
+    "blinded_24_card_human_review_panel_execution"
   ],
   "important_artifact_paths": {
-    "radar002_deep_reading_report": "results/RADAR-002/RADAR002_DEEP_READING_REPORT.md",
-    "radar002_theorem_matrix": "results/RADAR-002/RADAR002_THEOREM_AND_ASSUMPTION_MATRIX.md",
-    "radar002_icml_novelty_audit": "results/RADAR-002/RADAR002_ICML_NOVELTY_AUDIT.md",
-    "radar002_epistemic_transfer_brief": "results/RADAR-002/RADAR002_EPISTEMIC_TRANSFER_BRIEF.md",
-    "radar002_verified_opportunity_cards": "results/RADAR-002/verified_opportunity_cards.jsonl",
-    "radar002_reconciliation_audit": "results/RADAR-002/reconciliation_audit.json",
-    "radar002_reconciliation_script": "scripts/run_radar002_reconciliation.py",
-    "radar001_preserved_report": "results/RADAR-001/DISCOVERY_REPORT.md",
-    "radar001_preserved_map": "results/RADAR-001/research_map.html",
+    "radar003_discovery_report": "results/RADAR-003/RADAR003_DISCOVERY_REPORT.md",
+    "radar003_theoretical_foundations": "results/RADAR-003/RADAR003_THEORETICAL_FOUNDATIONS.md",
+    "radar003_closest_methods_matrix": "results/RADAR-003/RADAR003_CLOSEST_METHODS_MATRIX.md",
+    "radar003_cross_domain_discoveries": "results/RADAR-003/RADAR003_CROSS_DOMAIN_DISCOVERIES.md",
+    "radar003_scientist_ai_foundations": "results/RADAR-003/RADAR003_SCIENTIST_AI_FOUNDATIONS.md",
+    "radar003_workshop_intelligence": "results/RADAR-003/RADAR003_WORKSHOP_INTELLIGENCE.md",
+    "radar003_external_validation_registry": "results/RADAR-003/RADAR003_EXTERNAL_VALIDATION_REGISTRY.md",
+    "radar003_icml_red_team_review": "results/RADAR-003/RADAR003_ICML_RED_TEAM_REVIEW.md",
+    "radar003_manuscript_options": "results/RADAR-003/RADAR003_MANUSCRIPT_OPTIONS.md",
+    "radar003_scientific_meditations": "results/RADAR-003/RADAR003_SCIENTIFIC_MEDITATIONS.md",
+    "radar003_epistemic_transfer_brief": "results/RADAR-003/RADAR003_EPISTEMIC_TRANSFER_BRIEF.md",
+    "radar003_research_map": "results/RADAR-003/research_map.html",
+    "radar003_ingest_script": "scripts/run_radar003_ingest_and_export.py",
+    "radar002_preserved_dir": "results/RADAR-002/",
+    "radar001_preserved_dir": "results/RADAR-001/",
     "sqlite_database": "data/indexes/research_radar.sqlite",
-    "research_opportunities": "research/RESEARCH_OPPORTUNITIES.jsonl",
-    "research_state": "research/RESEARCH_STATE.md",
-    "source_registry": "research/SOURCE_REGISTRY.md",
-    "resource_ledger": "research/RESOURCE_LEDGER.json",
-    "discovery_log": "research/DISCOVERY_LOG.jsonl",
-    "decision_log": "research/DECISION_LOG.jsonl"
+    "research_opportunities": "research/RESEARCH_OPPORTUNITIES.jsonl"
   },
   "known_blockers": [
-    "8 of 13 RADAR-002 priority papers do not include a public GitHub URL in their arXiv text (OPP-027 promised upon AAAI 2027 acceptance; OPP-016 anonymous ICLR supp. only; OPP-047 pure theory; OPP-028/023/050/030/017 preprints without repo links).",
-    "OpenAlex unauthenticated search API returned HTTP 429 (configure personal OPENALEX_API_KEY for RADAR-003+).",
-    "OpenReview API v2 returned HTTP 403 from VM (resolved for all 13 RADAR-002 papers via exact arXiv preprints/camera-readies).",
-    "Andrew Williams et al. repository github.com/ai-for-peer-review/article-impact-data returned HTTP 404 as of 2026-12-11."
+    "OpenReview API v2 and openreview.net/pdf returned HTTP 403 from VM IP (mitigated via SQLite metadata, neurips.cc/virtual/2026, workshop websites, and arXiv preprints).",
+    "export.arxiv.org/api/query returned HTTP 429 rate-limit (mitigated via polite direct arxiv.org/html and arxiv.org/pdf retrieval).",
+    "Wiley AI Magazine article doi:10.1002/aaai.70117 is paywalled (verified via Crossref + open-access arXiv:2502.15657v2 without bypassing).",
+    "ScalerLab/JudgeBench GitHub repo lacks an explicit LICENSE file (logged as legal caveat in D-11).",
+    "Andrew Williams et al. repo github.com/ai-for-peer-review/article-impact-data remains HTTP 404."
   ],
   "resource_accounting_ref": "research/RESOURCE_LEDGER.json",
   "resume_commands": [
-    "git checkout radar-002",
+    "git checkout radar-003",
     "python3 -m unittest discover -s tests -v",
     "python3 -m research_radar status",
-    "git diff radar-001 -- results/RADAR-001/"
+    "git diff radar-001 -- results/RADAR-001/",
+    "git diff radar-002 -- results/RADAR-002/"
   ],
-  "recommended_next_action": "PI and Scientific Director review results/RADAR-002/RADAR002_EPISTEMIC_TRANSFER_BRIEF.md (Top 5 transfers) and results/RADAR-002/RADAR002_ICML_NOVELTY_AUDIT.md ahead of the January 14, 2027 AoE ICML 2027 abstract deadline; authorize any selected EPISTEMIC experiments via a separate commission."
+  "recommended_next_action": "PI and Scientific Director review results/RADAR-003/RADAR003_ICML_RED_TEAM_REVIEW.md (ARED 2612.11038 collision) and results/RADAR-003/RADAR003_MANUSCRIPT_OPTIONS.md to select Option 1 vs. Option 2 once Codex's parallel EA-007D results arrive, ahead of the Jan 14, 2027 AoE ICML abstract deadline."
 }

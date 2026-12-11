@@ -1,0 +1,174 @@
+{
+  "campaign": "RADAR-003",
+  "executed_at": "2026-12-11T13:30:00Z",
+  "git_base_commit": "c4be6ac01f57a264795090e2b2177fa09528c486",
+  "preserved_radar001_commit": "12a2832c3d1c6bde4c8ff969f5170be245320dbb",
+  "cpu_budget_policy": "Artificial cumulative CPU-core-hour ceiling removed by PI; resource accounting retained for reproducibility and efficiency.",
+  "attention_allocation_estimate": {
+    "track_a_theoretical_foundations": "34%",
+    "track_b_cross_domain_incl_serendipity": "38% (of which ~13% dedicated Serendipity B8: Rational Inattention & Credal Testing)",
+    "track_c_scientist_ai_and_workshops": "15%",
+    "track_d_external_datasets_and_red_team": "13%"
+  },
+  "query_families": [
+    {
+      "family_id": "QF-01",
+      "name": "Robust & Action-Targeted BED",
+      "track": "A1",
+      "yield": [
+        "arxiv:2612.11038",
+        "arxiv:2606.23662",
+        "arxiv:2603.14094",
+        "arxiv:2511.07671",
+        "arxiv:2611.06633"
+      ]
+    },
+    {
+      "family_id": "QF-02",
+      "name": "Robust, Ambiguous & Bayes-Adaptive POMDPs",
+      "track": "A2/B3",
+      "yield": [
+        "arxiv:2405.04941",
+        "arxiv:2609.12007",
+        "openreview:34zwwAq9bJ",
+        "openreview:uYhSEnNKIx"
+      ]
+    },
+    {
+      "family_id": "QF-03",
+      "name": "Partial Identification, Econometric MMR & Experiment Comparison",
+      "track": "A3/A4",
+      "yield": [
+        "arxiv:2312.17623",
+        "arxiv:2601.17648",
+        "arxiv:2111.04926",
+        "mdpi:2026:context_partial_order"
+      ]
+    },
+    {
+      "family_id": "QF-04",
+      "name": "Rational Metareasoning, Model Criticism & Credal Testing",
+      "track": "A5/A6/B8",
+      "yield": [
+        "arxiv:1711.06892",
+        "arxiv:2305.08429",
+        "arxiv:2503.12315",
+        "arxiv:2410.12921"
+      ]
+    },
+    {
+      "family_id": "QF-05",
+      "name": "Joint Selective Labels + Noisy Measurements / Verification Bias",
+      "track": "A7/B3",
+      "yield": [
+        "openreview:uChoQnR1tj",
+        "openreview:4iEUFDVg1I",
+        "openreview:J2Yg9vJcYb",
+        "arxiv:2012.11215",
+        "arxiv:2306.07566"
+      ]
+    },
+    {
+      "family_id": "QF-06",
+      "name": "Cross-Domain Active Fault Diagnosis, Autonomous Labs, Rare-Event & World Models",
+      "track": "B1/B2/B4/B5/B6",
+      "yield": [
+        "arxiv:2108.05091",
+        "arxiv:2609.18598",
+        "arxiv:2609.24749",
+        "arxiv:2611.05087",
+        "arxiv:2508.14734"
+      ]
+    },
+    {
+      "family_id": "QF-07",
+      "name": "LawZero Scientist AI Primary Audit & NeurIPS 2026 Workshops",
+      "track": "C1-C6",
+      "yield": [
+        "arxiv:2606.29657",
+        "arxiv:2612.04113",
+        "arxiv:2502.15657",
+        "pmlr:v286:bengio25a",
+        "arxiv:2609.08826",
+        "arxiv:2510.23874",
+        "WS-NEURIPS2026-VERIFY-AISCI",
+        "WS-NEURIPS2026-WORLDMODELS-PHYSAI"
+      ]
+    },
+    {
+      "family_id": "QF-08",
+      "name": "External Validation Datasets, Coin Flip Forensics & Serendipity",
+      "track": "D1-D4/B7/B8",
+      "yield": [
+        "arxiv:2603.06594",
+        "arxiv:2601.15703",
+        "arxiv:2609.06444",
+        "arxiv:2611.39000",
+        "arxiv:2607.10059",
+        "doi:10.1016/j.jet.2017.07.001"
+      ]
+    }
+  ],
+  "failed_or_restricted_queries": [
+    {
+      "source": "export.arxiv.org/api/query",
+      "error": "HTTP 429 rate-limit from shared VM IP",
+      "resolution": "Retrieved lossless arXiv HTML/PDF primary texts directly via arxiv.org/html and arxiv.org/pdf with polite 0.8-1.2s delays (25/25 succeeded)."
+    },
+    {
+      "source": "api2.openreview.net & openreview.net/pdf",
+      "error": "HTTP 403 Forbidden from VM IP",
+      "resolution": "Verified exact NeurIPS 2026 workshop titles and summaries via local SQLite index, neurips.cc/virtual/2026, workshop websites, and arXiv preprints; logged limitation honestly."
+    },
+    {
+      "source": "doi:10.1002/aaai.70117 (Wiley AI Magazine)",
+      "error": "Publisher paywall",
+      "resolution": "Verified bibliographic identity via Crossref and inspected open-access companion arXiv:2502.15657v2 without bypassing paywall."
+    },
+    {
+      "source": "RADAR-001 SQLite workshop row title:dbc789c928f7",
+      "error": "Noisy non-paper scraped header fragment",
+      "resolution": "Quarantined into rejected_candidates without deleting historical DB provenance."
+    }
+  ],
+  "database_totals_verified": {
+    "papers": 9947,
+    "paper_events": 468,
+    "workshops": 14,
+    "representations": 84,
+    "qualifications": 84,
+    "graph_nodes": 96,
+    "graph_edges": 943,
+    "opportunities": 84,
+    "syntheses": 10,
+    "feedback_events": 0,
+    "rejected_candidates": 7,
+    "evidence_level_breakdown": {
+      "abstract_inspected": 308,
+      "full_paper_inspected": 36,
+      "intro_and_methodology_inspected": 13,
+      "title_and_metadata_only": 9590
+    },
+    "cross_domain_bridges_total": 26,
+    "verified_citation_authorship_edges_total": 18,
+    "new_papers_inserted_radar003": 30,
+    "existing_papers_upgraded_radar003": 2,
+    "foreign_key_errors": 0,
+    "duplicate_norm_titles": 0
+  },
+  "blinded_human_review_panel_protocol": {
+    "status": "PROPOSED_UNEXECUTED_ZERO_SYNTHETIC_FEEDBACK",
+    "purpose": "Evaluate Research Radar's realized scientific usefulness against a simple keyword/embedding retrieval baseline without confirmation bias.",
+    "design": "Present 24 anonymized candidate cards (12 drawn from RADAR-003 Pareto/cross-domain discoveries + 12 drawn from a baseline BM25/arXiv keyword retriever, stripped of source tags and internal scores) in randomized order to the Principal Investigator and Scientific Director.",
+    "rating_rubric": [
+      "not_relevant",
+      "interesting_background",
+      "useful_experimental_methodology",
+      "useful_theoretical_connection",
+      "worth_deep_reading",
+      "worth_implementing",
+      "directly_changed_research_direction"
+    ],
+    "delayed_outcome_tracking": "Re-audit at +30 days (post-ICML submission) and +90 days to measure realized manuscript citations, implemented baselines, and revised hypotheses under strict Williams chronological admissibility."
+  }
+}
