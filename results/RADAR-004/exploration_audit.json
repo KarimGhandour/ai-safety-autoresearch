@@ -1,0 +1,78 @@
+{
+  "campaign": "RADAR-004",
+  "executed_at": "2026-12-11T21:55:00Z",
+  "git_base_commit": "22d7468e1ec61396f2327ac8f4993a7a499287fc",
+  "preserved_commits": {
+    "radar-001": "12a2832c3d1c6bde4c8ff969f5170be245320dbb",
+    "radar-002": "c4be6ac01f57a264795090e2b2177fa09528c486",
+    "radar-003": "22d7468e1ec61396f2327ac8f4993a7a499287fc"
+  },
+  "epistemic_evidence_milestone": "0b9473d015a7934738725c08e933afdd42fe896c",
+  "parallel_codex_commission": "EAR002-EA007E-001 (independent, non-duplicated, outcomes NOT assumed)",
+  "cpu_budget_policy": "Artificial cumulative CPU-core-hour ceiling removed by PI; actual resource accounting retained.",
+  "radar004_additions": {
+    "new_papers_ingested": 16,
+    "existing_papers_upgraded_to_full_text": 1,
+    "new_full_text_papers_inspected": 16,
+    "new_opportunity_cards": 15,
+    "new_cross_domain_bridges": 6,
+    "new_verified_edges": 12,
+    "new_syntheses": 4,
+    "theorem_matrix_entries": 18,
+    "dataset_cards_qualified": 7,
+    "novelty_threats_logged": 8,
+    "implementation_contracts": 5,
+    "theoretical_corrections_logged": 9
+  },
+  "database_totals_verified": {
+    "papers": 9963,
+    "full_paper_inspected": 52,
+    "opportunities": 99,
+    "qualifications": 99,
+    "representations": 99,
+    "syntheses": 14,
+    "workshops": 14,
+    "paper_events": 493,
+    "graph_nodes": 113,
+    "graph_edges": 961,
+    "cross_domain_bridges": 32,
+    "verified_citation_or_authorship_edges": 30,
+    "feedback_events": 0,
+    "rejected_candidates": 7,
+    "foreign_key_errors": 0,
+    "duplicate_norm_titles": 0
+  },
+  "verified_external_checksums": {
+    "a_coinflip_judge_data.csv": "9a14155ecca058264fbce0ec1b53277d46d6cc37578aac82796ba942a0c95aed",
+    "JudgeStressTest.csv": "a09b17d1aae29231bd41f4e7c8b9d083698443cc0c0cb4398409ced73c39c13b",
+    "ReliableBench.csv": "ae38017cf54ae637fcba6f85a4cdc36058807081083f0e6c7fadabdb7f25455c",
+    "SchwinnL_LLMJudgeReliability_commit": "ca08b287afc57381d657d649eff50273cf80bb10"
+  },
+  "deliverables_checklist": {
+    "markdown_reports": [
+      "RADAR004_DISCOVERY_REPORT.md",
+      "RADAR004_ARED_STRONGEST_COMPARATOR.md",
+      "RADAR004_OBJECTIVE_TRANSFER_FOUNDATIONS.md",
+      "RADAR004_MODULAR_INFERENCE_AND_STRUCTURAL_RELIABILITY.md",
+      "RADAR004_MODEL_CRITICISM_AND_FALSIFICATION.md",
+      "RADAR004_THEORETICAL_CORRECTION_AUDIT.md",
+      "RADAR004_EXTERNAL_MEASUREMENT_RECONCILIATION.md",
+      "RADAR004_BENCHMARK_IMPLEMENTATION_CARDS.md",
+      "RADAR004_JOINT_IDENTIFICATION_FRONTIER.md",
+      "RADAR004_ICML_ADVERSARIAL_REVIEW.md",
+      "RADAR004_SCIENTIFIC_MEDITATIONS.md",
+      "RADAR004_EPISTEMIC_TRANSFER_BRIEF.md"
+    ],
+    "machine_readable_files": [
+      "opportunity_cards.jsonl",
+      "scientific_bridges.jsonl",
+      "multi_paper_syntheses.jsonl",
+      "theorem_assumption_matrix.jsonl",
+      "dataset_registry.jsonl",
+      "novelty_threats.jsonl",
+      "method_implementation_contracts.jsonl",
+      "theoretical_corrections.jsonl",
+      "exploration_audit.json"
+    ]
+  }
+}

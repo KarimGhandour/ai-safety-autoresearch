@@ -190,6 +190,92 @@ class TestResearchRadarCore(unittest.TestCase):
             self.assertEqual(audit["database_totals_verified"]["duplicate_norm_titles"], 0)
             self.assertEqual(audit["database_totals_verified"]["feedback_events"], 0)
 
+    def test_radar004_deliverables_corrections_and_integrity(self):
+        import json
+
+        repo_root = Path(__file__).resolve().parent.parent
+        r4_dir = repo_root / "results" / "RADAR-004"
+        self.assertTrue(r4_dir.exists(), "Missing results/RADAR-004 directory")
+
+        expected_md = [
+            "RADAR004_DISCOVERY_REPORT.md",
+            "RADAR004_ARED_STRONGEST_COMPARATOR.md",
+            "RADAR004_OBJECTIVE_TRANSFER_FOUNDATIONS.md",
+            "RADAR004_MODULAR_INFERENCE_AND_STRUCTURAL_RELIABILITY.md",
+            "RADAR004_MODEL_CRITICISM_AND_FALSIFICATION.md",
+            "RADAR004_THEORETICAL_CORRECTION_AUDIT.md",
+            "RADAR004_EXTERNAL_MEASUREMENT_RECONCILIATION.md",
+            "RADAR004_BENCHMARK_IMPLEMENTATION_CARDS.md",
+            "RADAR004_JOINT_IDENTIFICATION_FRONTIER.md",
+            "RADAR004_ICML_ADVERSARIAL_REVIEW.md",
+            "RADAR004_SCIENTIFIC_MEDITATIONS.md",
+            "RADAR004_EPISTEMIC_TRANSFER_BRIEF.md",
+        ]
+        expected_data = [
+            "opportunity_cards.jsonl",
+            "scientific_bridges.jsonl",
+            "multi_paper_syntheses.jsonl",
+            "theorem_assumption_matrix.jsonl",
+            "dataset_registry.jsonl",
+            "novelty_threats.jsonl",
+            "method_implementation_contracts.jsonl",
+            "theoretical_corrections.jsonl",
+            "exploration_audit.json",
+        ]
+        for fn in expected_md + expected_data:
+            path = r4_dir / fn
+            self.assertTrue(path.exists(), f"Missing RADAR-004 deliverable: {fn}")
+            self.assertGreater(path.stat().st_size, 500, f"Suspiciously small RADAR-004 deliverable: {fn}")
+
+        # Verify every JSONL file parses cleanly
+        for fn in expected_data:
+            if fn.endswith(".jsonl"):
+                lines = (r4_dir / fn).read_text(encoding="utf-8").strip().splitlines()
+                self.assertGreater(len(lines), 0, f"Empty JSONL: {fn}")
+                for line in lines:
+                    self.assertIsInstance(json.loads(line), dict)
+
+        # Verify theoretical_corrections.jsonl preserves all required audit fields + key withdrawals/fixes
+        corrections = [
+            json.loads(line)
+            for line in (r4_dir / "theoretical_corrections.jsonl").read_text(encoding="utf-8").strip().splitlines()
+        ]
+        self.assertEqual(len(corrections), 9)
+        required_corr_keys = {
+            "correction_id",
+            "status",
+            "original_claim",
+            "corrected_interpretation",
+            "reason_for_correction",
+            "supporting_primary_source",
+            "campaign_revision",
+        }
+        by_id = {}
+        for c in corrections:
+            self.assertTrue(required_corr_keys.issubset(c.keys()), f"Missing keys in {c.get('correction_id')}")
+            by_id[c["correction_id"]] = c
+        self.assertEqual(by_id["TC-004"]["status"], "explicitly_withdrawn")
+        self.assertIn("5,205", by_id["TC-006"]["corrected_interpretation"])
+        self.assertIn("Valter Schutz", by_id["TC-007"]["corrected_interpretation"])
+
+        # Verify implementation contracts include ARED and intersection-union e-process
+        contracts = [
+            json.loads(line)
+            for line in (r4_dir / "method_implementation_contracts.jsonl").read_text(encoding="utf-8").strip().splitlines()
+        ]
+        self.assertEqual(len(contracts), 5)
+        self.assertEqual({c["contract_id"] for c in contracts}, {"MIC-01", "MIC-02", "MIC-03", "MIC-04", "MIC-05"})
+
+        # Verify exploration_audit.json DB integrity invariants
+        audit = json.loads((r4_dir / "exploration_audit.json").read_text(encoding="utf-8"))
+        db_totals = audit["database_totals_verified"]
+        self.assertEqual(db_totals["foreign_key_errors"], 0)
+        self.assertEqual(db_totals["duplicate_norm_titles"], 0)
+        self.assertEqual(db_totals["papers"], 9963)
+        self.assertEqual(db_totals["full_paper_inspected"], 52)
+        self.assertEqual(db_totals["opportunities"], 99)
+        self.assertEqual(db_totals["syntheses"], 14)
+
 
 if __name__ == "__main__":
     unittest.main()

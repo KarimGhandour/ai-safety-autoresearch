@@ -46,3 +46,14 @@ Key historical empirical anchors (Milestone `44e6e744`):
 - **Official Verified ICML 2027 Deadlines:** OpenReview account creation **Dec 31, 2026 (AoE)** | Site opens **Jan 8, 2027** | **Abstract: Jan 14, 2027 (AoE)** | **Full Paper: Jan 22, 2027 (AoE)** | First-Stage Reject Notification **Feb 23, 2027** | Final Decisions **May 3, 2027** | Conference **Jul 31 – Aug 6, 2027 (Rio de Janeiro)**.
 - **Track A (Manuscript-Critical):** Direct novelty collisions (`ARED 2612.11038`, `Montiel Olea/Qiu/Stoye`, `RPOMDP`, `AFD`, `Evaluation Gap`), formal propositions, and external validation benchmarks (`TestBED`, `AFABench`, `ljer`, `LLMJudgeReliability`).
 - **Track B (Long-Term Discovery & Serendipity 10–15%):** Post-ICML foundations including menu-level rational inattention, nonparametric credal $M$-open falsification, and composite e-process safety bounds.
+
+
+## RADAR-004 Orientation Update (EA-007D Evidence & Adversarial Posture, Dec 11, 2026)
+
+- **EA-007D Accepted Milestone (`0b9473d015a7934738725c08e933afdd42fe896c`):**
+  - **D1 (Model Uncertainty):** Bayesian investigation gained `+0.274` over nominal when the reversed sensor law was in-bank, **tied `Calibration-First`**, and **failed under $M$-open absence** where conservative fallback beat further investigation.
+  - **D2 (Tail Identification):** TIV gap reduction `.0398` vs `.0277` at `n=128`, lowest-propensity competitive, and relocated-tail plug-in coverage fell to **`59.4%`** (finite-sample estimation/support distortion, NOT a refutation of Hidden Tails `2611.12713`).
+  - **D3 (Operational Safety):** Primary matched-utility comparison against conservative `No-Probe` was **strictly inconclusive** (`−0.072 pp`, 95% CI `[−0.230, +0.080] pp`).
+  - **D4 (External Measurement Learning):** On `a_coinflip_judge_data.csv` (`386` human labels/draw, target `H >= 0.75`), the anchored latent model failed catastrophically (**Brier `.4023`**, NLL `1.9498`, ECE `.3563`) vs. judge-only ridge (`.2413`), metadata-only ridge (`.2343`), and metadata-assisted ridge (`.2269`).
+- **ICML 2027 Official Contribution Type Update:** Verified `icml.cc/Conferences/2027/CallForPapers` explicitly introduces a **`Negative Results`** Contribution Type alongside `General`, `Theory`, `Concept and Feasibility`, and `Datasets, Evaluations and Benchmarks`, with **Feb 23, 2027 Stage-1 AC+SAC triage** and **Jan 14, 2027 AoE author-list lock**.
+- **Strict Conceptual Guardrails Enforced (`TC-001`–`TC-009`):** Withdrew Qiu–Stoye `1.253 sigma` as a sequential audit gate (`TC-004`); corrected Action-BED Table 21 vs. Table 20 (`TC-005`); resolved Coin Flip `H >= 0.50` (`5,205` harmful, `78.36%`) vs. EA-007D4 `H >= 0.75` (`4,171`, `62.80%`) (`TC-006`); strictly separated Scientist AI disinterestedness from ordinary multi-utility reuse (`TC-009`).

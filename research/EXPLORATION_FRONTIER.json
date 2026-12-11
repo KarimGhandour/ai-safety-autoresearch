@@ -1,53 +1,47 @@
 {
-  "campaign": "RADAR-003",
-  "updated_at": "2026-12-11T14:15:00Z",
-  "completed_frontier_from_radar002": [
-    "Full-text audit of OPP-001 (2606.29657v2), 2612.04113v1, 2502.15657v2, and bengio25a",
-    "Canonical reconciliation of OPP-018 (2609.08826v1 Sunkavalli) vs. OPP-031 (2510.23874v5 Zhang & Martinez)",
-    "Joint selective-label + noisy-measurement literature break-open (uChoQnR1tj, 2012.11215, 4iEUFDVg1I, J2Yg9vJcYb, 2306.07566)",
-    "Rare-event reliability & Active Fault Diagnosis cross-domain discovery (2611.05087, 2108.05091)",
-    "Independent forensic audit of A Coin Flip for Safety (2603.06594v2) + 12-dataset External Validation Registry"
+  "campaign": "RADAR-004",
+  "updated_at": "2026-12-11T22:00:00Z",
+  "completed_frontier_from_radar003": [
+    "Full mathematical reconstruction of ARED (2612.11038 Props. 1-10, Thm. 3) + 5 adaptation contracts (A0-A4) + verified no official public ARED code repo",
+    "Forensic correction of Action-BED (2606.23662) Table 21 vs. Table 20 cross-loss transfer (TC-005)",
+    "Full primary-text audit of Successor Features (1606.05312), USFA (1812.07626), Soft FB (openreview:da88i4IpCj / 2602.06769), Universal Rep Limits (2602.11399), PPSL (2511.05815), and Preprints 202608.1994",
+    "Full primary-text audit of Bayesian Modular Inference (Frazier & Nott 2301.10911, 2202.09968; Carmona & Nicholls 2003.06804; Kock et al. 2603.11457), Yao Stacking (1704.02030), Wang Negative Transfer (1811.09751), and Mozannar & Sontag Learning to Defer (2006.01862)",
+    "Transfer audit of Credal KCD (2410.12921) uncovering convex-hull blind spot & optional-stopping invalidity + anytime-valid betting e-processes (2112.09162, 2302.03651, 2305.00143, 2209.04277) + AFD Thm. III.3 (2108.05091)",
+    "Byte-verified forensic reconciliation of A Coin Flip for Safety (2603.06594 / SchwinnL commit ca08b287), verification-bias estimand audit, ljer (2510.23874, 250 items / 52,500 ratings / Stan m1-m5), AFABench (Valter Schutz et al. KDD 2026), and TestBED APIs",
+    "Exact Python verifications and 9 formal self-corrections/withdrawals (TC-001 through TC-009, incl. Qiu-Stoye withdrawal)"
   ],
   "frontier_branches": [
     {
-      "branch_id": "FR-301",
-      "priority": "urgent_track_a_icml2027",
-      "domain": "Consequence-Invariant Investigation vs. ARED (2612.11038) on TestBED & AFABench",
-      "description": "Monitor any updates to ARED (2612.11038) and TestBED (2611.06633) prior to Jan 22, 2027, and track PI decision between ICML Option 1 (vs. ARED) and Option 2 (Joint Partial ID + Active Auditing).",
-      "expected_value": "Protects ICML 2027 main-track novelty against the Dec 7, 2026 Oxford ARED collision.",
-      "seed_ids": ["arxiv:2612.11038", "arxiv:2606.23662", "arxiv:2611.06633", "arxiv:2508.14734"]
+      "branch_id": "FR-401",
+      "priority": "urgent_icml_2027_strategy",
+      "domain": "ICML 2027 Jan 14 Author Lock & Option 3 (Negative Results) vs. Option 2/1 Elevation Gate",
+      "description": "Coordinate with PI and Scientific Director after Codex finishes EAR002-EA007E-001 to decide whether to submit under ICML 2027's official Negative Results Contribution Type (Option 3 default floor) or elevate to Option 2 / Option 1 if E1-E3 deliver decisive margins.",
+      "expected_value": "Protects against Feb 23, 2027 Stage-1 AC+SAC triage rejection.",
+      "seed_ids": ["arxiv:2612.11038", "arxiv:2603.06594", "arxiv:2510.23874", "arxiv:2508.14734"]
     },
     {
-      "branch_id": "FR-302",
-      "priority": "urgent_track_a_icml2027",
-      "domain": "Full-Text Inspection of TAE / TMLR Papers Once OpenReview Access or arXiv Preprints Appear",
-      "description": "Retrieve full PDFs for Richardson-Coston-Rambachan (uChoQnR1tj), Fisher-saturation label-free reliability (4iEUFDVg1I), and Agrahari-Joji (J2Yg9vJcYb) once arXiv versions appear or OpenReview HTTP 403 lifts.",
-      "expected_value": "Verifies exact proof constants in Prop. 4 joint bounds and PPI++ loop-correction variance guarantees.",
-      "seed_ids": ["openreview:uChoQnR1tj", "openreview:4iEUFDVg1I", "openreview:J2Yg9vJcYb", "openreview:k5GtuNv7Zo"]
+      "branch_id": "FR-402",
+      "priority": "high_post_ea007e",
+      "domain": "Joint Selective-Label and Correlated-Measurement Partial Identification LP With Valid Set CIs",
+      "description": "Unify uChoQnR1tj, Ziegler (2012.11215), Sunkavalli (2609.08826), and Hidden Tails (2611.12713) into a single joint LP targeting conditional safety feasibility and finite-sample valid set confidence intervals (fixing EA-007D2's 59.4% plug-in relocated-tail coverage).",
+      "expected_value": "High-impact post-ICML statistical contribution cleanly separated from static mean bounds.",
+      "seed_ids": ["openreview:uChoQnR1tj", "arxiv:2012.11215", "arxiv:2609.08826"]
     },
     {
-      "branch_id": "FR-303",
-      "priority": "track_b_post_icml",
-      "domain": "Composite E-Processes for Imprecise-Likelihood Bayesian Harm Prevention",
-      "description": "Investigate whether anytime-valid composite e-processes (NeurIPS 2026 E-Values workshop) can generalize bengio25a Lemma 4.1's supermartingale to imprecise/set-valued observation kernels Q_i and recording tampering.",
-      "expected_value": "High-upside post-ICML foundational theorem uniting LawZero safety bounds with imprecise probability.",
-      "seed_ids": ["pmlr:v286:bengio25a", "arxiv:2410.12921", "arxiv:2405.04941"]
+      "branch_id": "FR-403",
+      "priority": "medium_monitor",
+      "domain": "Monitor Official Public Code Release of ARED (2612.11038) & TAE/TMLR arXiv Preprints",
+      "description": "Check testbed-benchmark/testbed and author pages for any official ARED code release, and fetch full PDFs for uChoQnR1tj / 4iEUFDVg1I / J2Yg9vJcYb if arXiv versions appear or OpenReview HTTP 403 lifts.",
+      "expected_value": "Ensures zero drift between our verified ARED implementation contract and any future author release.",
+      "seed_ids": ["arxiv:2612.11038", "arxiv:2611.06633", "openreview:uChoQnR1tj"]
     },
     {
-      "branch_id": "FR-304",
-      "priority": "track_b_serendipity_post_icml",
-      "domain": "Menu-Level Rational Inattention & Restricted Le Cam Deficiency",
-      "description": "Explore axiomatic menu-dependent costly information acquisition (de Oliveira et al. 2017; Robson et al. 2023) combined with D-restricted Le Cam deficiency to resolve Scientist AI's consequence-invariance vs. decision-relevance paradox.",
-      "expected_value": "Potential landmark post-ICML theoretical bridge between economics of information and predictive AI safety.",
-      "seed_ids": ["doi:10.1016/j.jet.2017.07.001", "arxiv:2609.24749", "arxiv:2606.29657"]
-    },
-    {
-      "branch_id": "FR-305",
-      "priority": "radar004_meta_evaluation",
-      "domain": "Blinded PI Usefulness Panel & Chronological Feedback Tracking",
-      "description": "Execute the 24-card blinded human-review protocol in results/RADAR-003/exploration_audit.json (12 RADAR-003 vs. 12 keyword-retrieval cards) and track +30/+90-day realized research usefulness.",
-      "expected_value": "Empirically validates Research Radar itself without synthetic feedback.",
-      "seed_ids": ["arxiv:2605.27904"]
+      "branch_id": "FR-404",
+      "priority": "long_term_foundations",
+      "domain": "Active Non-Interfering Epistemic Probing vs. Instrumental Agency & Representation-Rank Safety Ontologies",
+      "description": "Follow Meditations A & G: formalize causal non-interference constraints separating disinterested epistemic inquiry from agency, and characterize compact bounded safety-consequence classes escaping 2602.11399's rank barrier.",
+      "expected_value": "Deep foundational bridge to LawZero / Scientist AI long-horizon research.",
+      "seed_ids": ["arxiv:2502.15657", "openreview:da88i4IpCj", "arxiv:2602.11399"]
     }
   ]
 }

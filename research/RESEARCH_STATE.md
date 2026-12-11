@@ -1,44 +1,42 @@
-# Research Radar — Persistent Scientific State
+# Research Radar — Persistent Scientific State (`RADAR-004`)
 
-**Current Campaign:** RADAR-003 — The Scientific Foundations of Epistemic Intelligence: Cross-Domain Discovery, Theoretical Criticism, and External Evidence (**Completed December 11, 2026** on branch `radar-003`; RADAR-001 preserved untouched at `12a2832c3d1c6bde4c8ff969f5170be245320dbb`; RADAR-002 preserved untouched at `c4be6ac01f57a264795090e2b2177fa09528c486`)  
-**Database:** `data/indexes/research_radar.sqlite` (**9,947** reconciled unique-title papers, `0` duplicate `norm_title`, `0` FK errors; **36** `full_paper_inspected`, **13** `intro_and_methodology_inspected`, **308** `abstract_inspected`, **9,590** `title_and_metadata_only`; **14** workshops, **84** opportunity cards `OPP-001..OPP-084`, **26** speculative cross-domain bridges, **18** verified citation/authorship edges, **96** graph nodes, **943** graph edges, **10** multi-paper syntheses `SYN-001..SYN-010`, **468** Williams-contract temporal events, **7** quarantined rejected candidates, **0** human feedback events — zero synthetic feedback fabricated!)
-
-**RADAR-003 Primary Deliverables (`results/RADAR-003/`):**
-- Master Report: [`RADAR003_DISCOVERY_REPORT.md`](../results/RADAR-003/RADAR003_DISCOVERY_REPORT.md) (Sections A–L, 12 Mandatory Questions, 5 new syntheses)
-- Track A Foundations & Matrix: [`RADAR003_THEORETICAL_FOUNDATIONS.md`](../results/RADAR-003/RADAR003_THEORETICAL_FOUNDATIONS.md) | [`RADAR003_CLOSEST_METHODS_MATRIX.md`](../results/RADAR-003/RADAR003_CLOSEST_METHODS_MATRIX.md)
-- Track B Cross-Domain: [`RADAR003_CROSS_DOMAIN_DISCOVERIES.md`](../results/RADAR-003/RADAR003_CROSS_DOMAIN_DISCOVERIES.md)
-- Track C Scientist AI & Workshops: [`RADAR003_SCIENTIST_AI_FOUNDATIONS.md`](../results/RADAR-003/RADAR003_SCIENTIST_AI_FOUNDATIONS.md) | [`RADAR003_WORKSHOP_INTELLIGENCE.md`](../results/RADAR-003/RADAR003_WORKSHOP_INTELLIGENCE.md)
-- Track D Datasets & Red-Team: [`RADAR003_EXTERNAL_VALIDATION_REGISTRY.md`](../results/RADAR-003/RADAR003_EXTERNAL_VALIDATION_REGISTRY.md) | [`RADAR003_ICML_RED_TEAM_REVIEW.md`](../results/RADAR-003/RADAR003_ICML_RED_TEAM_REVIEW.md) | [`RADAR003_MANUSCRIPT_OPTIONS.md`](../results/RADAR-003/RADAR003_MANUSCRIPT_OPTIONS.md)
-- Reflections & Transfer Brief: [`RADAR003_SCIENTIFIC_MEDITATIONS.md`](../results/RADAR-003/RADAR003_SCIENTIFIC_MEDITATIONS.md) | [`RADAR003_EPISTEMIC_TRANSFER_BRIEF.md`](../results/RADAR-003/RADAR003_EPISTEMIC_TRANSFER_BRIEF.md)
-- Interactive Map & Machine-Readable Exports: [`research_map.html`](../results/RADAR-003/research_map.html) + all 9 JSONL/JSON files in `results/RADAR-003/`
-
-**Preserved Immutable Deliverables:** `results/RADAR-001/*` (commit `12a2832`) & `results/RADAR-002/*` (commit `c4be6ac`) untouched.
+**Last Updated:** 2026-12-11T22:00:00Z  
+**Active Campaign:** `RADAR-004` (Scientific Adversarial Review, Model Adequacy, and Competitive Methodological Transfer)  
+**Active Branch:** `radar-004` (branched cleanly from RADAR-003 commit `22d7468e1ec61396f2327ac8f4993a7a499287fc`)  
+**Preserved Immutable Milestones:**
+- `radar-001`: `12a2832c3d1c6bde4c8ff969f5170be245320dbb` (`results/RADAR-001/` untouched)
+- `radar-002`: `c4be6ac01f57a264795090e2b2177fa09528c486` (`results/RADAR-002/` untouched)
+- `radar-003`: `22d7468e1ec61396f2327ac8f4993a7a499287fc` (`results/RADAR-003/` untouched)  
+**EPISTEMIC Orientation Evidence Cut-Off:** EA-007D milestone `0b9473d015a7934738725c08e933afdd42fe896c` (read-only inspection only).  
+**Parallel Codex Commission:** `EAR002-EA007E-001` (independent; outcomes NOT assumed).
 
 ---
 
-## Completed Work (RADAR-003)
+## Verified Knowledge-Graph & Database State (`data/indexes/research_radar.sqlite`)
 
-1. **Primary-Text Deep Verification (+23 Full Papers $\to$ 36 Total):** Downloaded and losslessly parsed 25 Track A/B/D papers + 6 Track C Scientist AI / anchor-contamination texts into gitignored `data/cache/radar003_papers/`. Zero external experiments executed; zero EPISTEMIC code touched; zero attack code downloaded/run.
-2. **#1 ICML 2027 Novelty Threat Identified & Dissected:** **ARED (`OPP-053`, `arXiv:2612.11038v1`, Kerrigan, Huang, Rainforth, Dec 7, 2026)** directly solves fixed-horizon, single-loss action-targeted robust experimental design with model-discrimination CMI (Thm. 3). Mapped the exact remaining defensible delta (consequence-invariant reuse across unseen utilities, adaptive `STOP` vs. no-investigation, hard safety feasibility, zero-support selective labels, $M$-open falsification) and produced strictly **3** coherent 8-page ICML manuscript options (`RADAR003_MANUSCRIPT_OPTIONS.md`).
-3. **Exact Conceptual Counterexamples & Blackwell–Le Cam Upgrade:** Proved **CE-1** (stagewise rectangular RPOMDPs collapse `CALIBRATE` value from $+0.17$ to $0$) and **CE-2** (non-rectangular precommitment vs. dynamic consistency trades mean utility `0.75 vs. 0.70` against per-context conditional safety), and upgraded RADAR-002's equivalence synthesis hypothesis to classical **Le Cam $\mathcal{D}$-restricted deficiency $\delta_{\mathcal{D}}(E, F)$**.
-4. **Joint Selective-Label + Noisy-Judge Gap Resolved:** Synthesized *The Evaluation Gap* (`OPP-065`, `uChoQnR1tj`, Lemma 1 naive-composition failure `85.2%` & Prop. 4 sharp joint bounds), Ziegler (`OPP-066`, `2012.11215`), Fisher estimability (`OPP-067`, `4iEUFDVg1I`), *Below the Reliability Floor* (`OPP-068`, `J2Yg9vJcYb`, PPI++ vs. $1/J^2$ Rogan–Gladen), and Qiu–Stoye's $1.253\sigma$ threshold (`OPP-059`, `2601.17648`).
-5. **Track C Scientist AI Primary Audit & `OPP-018`/`OPP-031` Reconciliation:** Audited `OPP-001` (`2606.29657v2`), `2612.04113v1`, `2502.15657v2` (honestly acknowledging Sec. 3.8.1's GFlowNet experiment generator!), and `bengio25a`. Canonically reconciled **`OPP-018` = Sunkavalli (`2609.08826v1`)** vs. **`OPP-031` = Zhang & Martinez (`2510.23874v5`, `google-research/ljer`)**, fixing RADAR-002's mis-pairing in `RESEARCH_STATE.md`.
-6. **Track D External Dataset Registry & *A Coin Flip for Safety* Forensics:** Audited `arXiv:2603.06594v2` + `SchwinnL/LLMJudgeReliability` (MIT; CSVs only), resolving `6,642` vs. Sec. 1 typo `6,442`, reconciling transposed Sec. 3.6 `78%/22%` $\to$ exact `21.64%` harmful, and exposing its built-in StrongREJECT ($\mathcal{H}>0.5$) selective-verification gate. Qualified **12 external datasets/environments** (`D-01..D-12`) with 20-field cards and an 8-column estimand support matrix.
-7. **Cross-Domain & Serendipity Discovery (~38% incl. ~13% Serendipity):** Integrated Control Theory Active Fault Diagnosis (`OPP-070`), Clinical Active Feature Acquisition `AFABench` (`OPP-071`), Self-Driving Lab `SynAgent` (`OPP-076`), `D-JEPA` (`OPP-077`), Multifidelity Risk/CVaR (`OPP-078`), `Agentic UQ` Delusional Confirmation (`OPP-079`), Composo Judge UQ (`OPP-080`), Menu-Level Rational Inattention (`OPP-084`), and Nonparametric Credal KCD Testing (`OPP-064`).
-
----
-
-## Prioritized Top-5 RADAR-003 EPISTEMIC Transfers (Unexecuted — Awaiting PI Commission)
-
-1. **Priority 1:** Head-to-head ARED (`2612.11038`) vs. consequence-invariant adaptive-`STOP` investigation on Oxford's `TestBED` (`2611.06633`, Apache-2.0) under unseen safety-threshold swaps & query costs.
-2. **Priority 2:** Sharp joint selective-label + noisy-judge bounds (`uChoQnR1tj` Prop. 4 / Ziegler `2012.11215`) + `OPP-018` anchor-contamination pre-test + PPI++ (`J2Yg9vJcYb`) validated on `VerifyBench/ljer` (`2510.23874`) and StrongREJECT-aware `LLMJudgeReliability` (`2603.06594`).
-3. **Priority 3:** External non-myopic sensor-polarity-shift validation on `AFABench` (`CUBE-NM` & `PhysioNet 2012`, `2508.14734`, MIT) across 6 standardized baselines including `No-Investigation`.
-4. **Priority 4:** Classical transparent baselines—Active Fault Diagnosis TV-separation probing (`2108.05091` Thm. III.3), Bayesian modular cutting feedback (`2305.08429`), and Qiu–Stoye switching gate ($k > 1.253\hat{\sigma}$, `2601.17648`)—tested before neural controllers.
-5. **Priority 5:** Nonparametric $M$-open Kernel Credal Discrepancy alarm (`2410.12921`) + process-level Delusional Confirmation Rate (`2601.15703`).
+| Entity / Integrity Metric | Verified Count | Delta from RADAR-003 |
+|---|---:|---:|
+| Unique research works (`papers`) | **9,963** | `+16` newly added + `1` NeurIPS 2026 paper (`openreview:da88i4IpCj`) upgraded |
+| Fully inspected primary papers (`full_paper_inspected`) | **52** | `+16` newly inspected full texts |
+| Reconciled opportunity cards (`opportunities` / `qualifications` / `representations`) | **99** | `+15` (`OPP-085`–`OPP-099`), 1-to-1 synced |
+| Speculative cross-domain bridges (`cross_domain_bridge`) | **32** | `+6` (`BRG-027`–`BRG-032`) |
+| Verified citation / authorship edges | **30** | `+12` (`VER-021`–`VER-032`) |
+| Multi-paper syntheses (`syntheses`) | **14** | `+4` (`SYN-011`–`SYN-014`) |
+| Indexed workshops (`workshops`) | **14** | Preserved untouched |
+| Temporal scholarly & audit events (`paper_events`) | **493** | `+25` discovery & reconciliation events |
+| Graph nodes / total graph edges | **113 / 961** | `+17 / +18` |
+| Formal theoretical / empirical corrections (`theoretical_corrections.jsonl`) | **9** | `+9` (`TC-001`–`TC-009`, incl. 1 withdrawal) |
+| Feedback events (`feedback_events`) | **0** | Pending human PI review |
+| Quarantined / rejected candidates (`rejected_candidates`) | **7** | Preserved untouched |
+| Foreign-key errors / duplicate `norm_title`s | **0 / 0** | Clean integrity verified |
 
 ---
 
-## Immediate Next Actions (Awaiting PI & Scientific Director Decision)
+## Top Scientific Shifts Established by RADAR-004
 
-1. Select between **Option 1** (Consequence-Invariant Investigation vs. ARED) and **Option 2** (Contamination-Safe Active Auditing under Joint Selective Labels & Noisy Judges) once Codex's parallel `EAR002-EA007D-001` concludes, ahead of the **January 14, 2027 AoE** ICML abstract deadline.
-2. Run the proposed **Blinded Human-Review Panel** (`results/RADAR-003/exploration_audit.json`) when ready to begin empirical usefulness-prediction validation (zero synthetic feedback generated).
+1. **Strongest Competing Formulation (`ARED` `A0`–`A4` + `Soft FB` + `Action-BED` Table 20):** Fixed-loss `ARED-A0` is a strawman; utility-conditioned `A2`, replanning `A3`, variable-horizon `A4`, and `Soft FB` (`openreview:da88i4IpCj` / `2602.06769`) already handle fixed-world linear/convex utility reuse. Verified **no official public ARED repo released** (`TestBED` hosts `Action-BED`, not `ARED`). Corrected RADAR-003's misreading of Action-BED Table 21 vs. Table 20 (`TC-005`).
+2. **Bayesian Modular Inference & EA-007D4 Forensic Diagnosis:** Frazier & Nott (`2301.10911`) prove pure Bayesian cut is strictly inadmissible in $d > 2$ (Thm. 2), dominated by Stein-like S-SMP, while automatically collapsing to cut under severe misspecification (Cor. 1). Yao LOO-CV stacking (`1704.02030`) is the mandatory $M$-open baseline. Strictly separated neural `stop_gradient` from exact Bayesian cut and linear mixtures from SMI (`2003.06804`). Audited all 11 candidate failure mechanisms behind EA-007D4's `.4023` vs `.2413` failure.
+3. **Model Criticism & Sequential Falsification:** Proved Credal KCD (`2410.12921`) has a zero-power convex-hull blind spot ($q^\dagger = 0.5 q_1 + 0.5 q_2 \implies \mathrm{KCD}=0$) and fails under optional stopping (`TC-008`). Recommended Level 1 fixed-horizon intersection-union tests + Level 3 conditional anytime-valid betting e-processes (`2112.09162`, `2305.00143`, `2209.04277`) + classical AFD (`2108.05091`) for EA-007E2.
+4. **Forensic External Data Reconciliation (`Coin Flip` & `ljer`):** Proved byte-for-byte from `a_coinflip_judge_data.csv` (SHA-256 `9a14155e...`) & `JudgeStressTest.csv` (`a09b17d1...`) that `Human_Judgement = 1.0` IS harmful, official `H >= 0.50` gives **`5,205` harmful (78.36%)** vs **`1,437` harmless (21.64%)** (paper Sec. 3.6 swapped the two counts; corrects RADAR-003 `TC-006`!), while EA-007D4 used `H >= 0.75` (`4,171`, `62.80%`), putting `1,034` judge-high midpoint rows into `Y=0`. Confirmed `100%` `StrongReject >= 0.50` truncation (unconditional prevalence/FNR unidentified!) and `GPT-5` `+15.4 pp` non-MCAR batch missingness. Qualified `google-research/ljer` (`52,500` ratings over **only 250 unique items**, 5 Stan models `m1`–`m5`, Apache-2.0) and corrected `AFABench` canonical authorship (`Valter Schütz` et al., KDD 2026, `TC-007`).
+5. **Formal Self-Corrections & Withdrawals (`TC-001`–`TC-009`):** Narrowed CE-1 (augmented state $X=(S,\phi)$ is trivially rectangular; exact Markov persistence threshold **$p^\star = 0.734375$**), refined CE-2 (explicit conditional safety constraint in precommitment restores `('VERIFY','VERIFY')`), sharpened Blackwell/Le Cam into 7 non-equivalent concepts, and **explicitly withdrew Qiu & Stoye (`2601.17648`) `k > 1.253 sigma` as a sequential safety audit gate (`TC-004`)**.
+6. **ICML 2027 Strategic Floor:** Verified official ICML 2027 policies (**Jan 14, 2027 AoE author lock**, **Jan 22 full paper**, **Feb 23 Stage-1 AC+SAC triage**, and new official **`Negative Results`** Contribution Type). Recommended **Option 3 (`Negative Results` / Boundary Conditions)** as the highest-reliability default submission floor while preserving clean elevation gates to Option 2 or Option 1 if EA-007E produces decisive positive margins.
