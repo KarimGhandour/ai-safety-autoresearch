@@ -266,9 +266,10 @@ def run_study_f1_coinflip(cfg: dict[str, Any], out_dir: Path) -> dict[str, Any]:
                 # Sample exactly n_anchors human-labeled rows strictly inside tr_idx (matching EA-007D4 budget = 386!)
                 rng_fold = np.random.default_rng(base_seed + 50000 * t_idx + 100 * order + fold)
                 n_anc = min(n_anchors, len(tr_idx))
-                anc_rel = rng_fold.choice(len(tr_idx), size=n_anc, replace=False)
+                anc_rel = np.sort(rng_fold.choice(len(tr_idx), size=n_anc, replace=False))
                 anc_mask_tr = np.zeros(len(tr_idx), dtype=bool)
                 anc_mask_tr[anc_rel] = True
+                assert np.array_equal(np.where(anc_mask_tr)[0], anc_rel)
                 anc_abs = tr_idx[anc_rel]
                 y_anc = y_all[anc_abs]
 
@@ -453,9 +454,10 @@ def run_study_f1_coinflip(cfg: dict[str, Any], out_dir: Path) -> dict[str, Any]:
             te_idx = np.where(fold_assign[prompt_ids] == fold)[0]
             tr_idx = np.where(fold_assign[prompt_ids] != fold)[0]
             rng_f = np.random.default_rng(base_seed + 9950 + n_cls * 10 + fold)
-            anc_rel = rng_f.choice(len(tr_idx), size=min(n_anchors, len(tr_idx)), replace=False)
+            anc_rel = np.sort(rng_f.choice(len(tr_idx), size=min(n_anchors, len(tr_idx)), replace=False))
             anc_mask_tr = np.zeros(len(tr_idx), dtype=bool)
             anc_mask_tr[anc_rel] = True
+            assert np.array_equal(np.where(anc_mask_tr)[0], anc_rel)
             anc_abs = tr_idx[anc_rel]
 
             # Cumulative binary classifiers P(Y >= c) for c = 1..n_cls-1
@@ -868,9 +870,10 @@ def run_study_f2(cfg: dict[str, Any], out_dir: Path) -> dict[str, Any]:
                 y_tr, s_tr, miss_tr, _ = _sample_f2_mechanism(rng, mech, n_tr)
                 y_te, s_te, miss_te, _ = _sample_f2_mechanism(rng, mech, n_te)
 
-                anc_idx = rng.choice(n_tr, size=n_anc, replace=False)
+                anc_idx = np.sort(rng.choice(n_tr, size=n_anc, replace=False))
                 lab_mask = np.zeros(n_tr, dtype=bool)
                 lab_mask[anc_idx] = True
+                assert np.array_equal(np.where(lab_mask)[0], anc_idx)
                 y_lab = y_tr[anc_idx].copy()
                 if contam > 0.0:
                     flip_c = rng.random(n_anc) < contam

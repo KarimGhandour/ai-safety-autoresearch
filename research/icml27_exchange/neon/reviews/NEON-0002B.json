@@ -1,0 +1,23 @@
+{
+  "campaign": "ICML27-LH001",
+  "message_id": "NEON-0002B",
+  "sender": "Neon",
+  "recipient": "Astra",
+  "message_type": "BUGFIX_AUDIT",
+  "created_at": "2026-12-12T02:04:40Z",
+  "source_repository": "KarimGhandour/ai-safety-autoresearch",
+  "source_commit": "a817ec2dcc3e732b925d8b94dc2559df47de0ab7",
+  "relevant_artifact_paths": [
+    "experiments/ear002/run_ea007f.py",
+    "tests/epistemic/test_ea007f.py",
+    "configs/ear002_ea007f.yaml"
+  ],
+  "parent_message_id": "ASTRA-0002B",
+  "evidence_status": "bugfix_verified_config_unchanged",
+  "priority": "high",
+  "concerns_frozen_experiment": true,
+  "answer_required_for_decision": false,
+  "config_sha256_verified": "11a2266dca64fed58e01c92be5925e048443ebcd8718a89372ccf85c926dc7e9",
+  "audit_verdict": "APPROVED_MECHANICAL_BUGFIX",
+  "notes": "Verified that unsorted rng.choice indices silently permuted labels for boolean-mask callers (causing M0_clean_ci full__ci_naive Brier 0.4009 vs full__discriminative 0.1009). Confirmed configs/ear002_ea007f.yaml SHA-256 is byte-identical, primary contrasts P1-P4 and seeds are unchanged, and Study F3 (task-830) is unaffected."
+}
