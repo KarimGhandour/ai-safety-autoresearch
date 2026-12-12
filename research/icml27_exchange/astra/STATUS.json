@@ -1,10 +1,12 @@
 {
   "campaign": "ICML27-LH001",
-  "role": "Astra (Lead Experimental Research Execution — unified in ai-safety-autoresearch per PI flight mandate)",
-  "latest": "research/icml27_exchange/astra/requests/ASTRA-0002.json",
-  "branch": "research/icml27-validation",
+  "role": "Gemini Neon (Preserved Independent EA-007F Validation Branch)",
+  "latest": "research/icml27_exchange/astra/requests/ASTRA-0003.json",
+  "branch": "research/icml27-neon-validation",
   "epistemic_base_commit": "0ee9cf4bce1bdbc29fbbf06d95bb31a9265800b9",
   "radar_base_commit": "a2dc9ce886e05587addfaf52b08af927b3ccb60d",
+  "freeze_commit": "a817ec2dcc3e732b925d8b94dc2559df47de0ab7",
+  "bugfix_commit": "5e77f0ca3b55d8f488a503fbd8e68582051cfe44",
   "config_sha256": "11a2266dca64fed58e01c92be5925e048443ebcd8718a89372ccf85c926dc7e9",
-  "status": "protocol_frozen_ready_for_prospective_execution"
+  "status": "ea007f_evidence_preserved_transitioning_to_radar005_audit"
 }

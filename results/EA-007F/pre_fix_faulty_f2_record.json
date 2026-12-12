@@ -1,0 +1,53 @@
+{
+  "status": "DISCARDED_FAULTY_UNSORTED_INDEX_BUG",
+  "detected_at_commit": "a817ec2dcc3e732b925d8b94dc2559df47de0ab7",
+  "fixed_at_commit": "5e77f0ca3b55d8f488a503fbd8e68582051cfe44",
+  "amendment_records": [
+    "research/icml27_exchange/astra/requests/ASTRA-0002B.json",
+    "research/icml27_exchange/neon/reviews/NEON-0002B.json"
+  ],
+  "config_sha256_unchanged": "11a2266dca64fed58e01c92be5925e048443ebcd8718a89372ccf85c926dc7e9",
+  "outcomes_inspected_before_fix": {
+    "F1_CoinFlip_and_LJER": "NONE — task-828 was cancelled mid-run before completing or outputting any results.",
+    "F2_Factorial": "INSPECTED — task-829 completed first and reported P2 = -0.25826 [-0.29933, -0.21832]; immediate diagnostic check of the clean-CI positive control M0_clean_ci showed full__ci_naive Brier = 0.4009 vs full__discriminative = 0.1009, exposing the unsorted rng.choice boolean-mask label permutation bug.",
+    "F3_InstructionWorld": "NONE — task-830 (which did not use rng.choice boolean-mask indexing and was unaffected by the bug) was still running and had not completed or been inspected before commit 5e77f0c."
+  },
+  "root_cause": "rng.choice(n, size=n_anc, replace=False) returned unsorted anchor indices; y_lab = y_tr[anc_idx] followed unsorted order whereas boolean mask indexing (np.where(lab_mask)[0] and arr[lab_mask] = y_lab) iterated in ascending index order, randomly permuting labeled anchor targets inside boolean-mask latent estimators.",
+  "faulty_f2_numbers_preserved_from_execution_log": {
+    "P2_faulty": {
+      "mean": -0.2582612779066752,
+      "ci_lo": -0.2993278302109688,
+      "ci_hi": -0.21832362228332608
+    },
+    "M0_clean_ci_n32_clean_faulty": {
+      "full__ci_naive": {"brier": 0.4009, "nll": 1.6210},
+      "full__dep_aware": {"brier": 0.4694, "nll": 3.2934},
+      "full__temp_soft": {"brier": 0.3083, "nll": 0.8596},
+      "full__discriminative": {"brier": 0.1009, "nll": 0.3452},
+      "cut__ci_naive": {"brier": 0.2539, "nll": 0.7266},
+      "cut__dep_aware": {"brier": 0.3663, "nll": 1.9059},
+      "cut__temp_soft": {"brier": 0.2343, "nll": 0.6649},
+      "cut__discriminative": {"brier": 0.2395, "nll": 0.6773},
+      "ref_only_prior": {"brier": 0.2327, "nll": 0.6592}
+    },
+    "M1_correlated_dup_n32_clean_faulty": {
+      "full__ci_naive": {"brier": 0.4672, "nll": 4.3657},
+      "full__dep_aware": {"brier": 0.4807, "nll": 2.5427},
+      "full__temp_soft": {"brier": 0.3694, "nll": 1.1032},
+      "full__discriminative": {"brier": 0.1529, "nll": 0.4734},
+      "cut__ci_naive": {"brier": 0.2738, "nll": 0.8293},
+      "cut__dep_aware": {"brier": 0.3386, "nll": 1.4280},
+      "cut__temp_soft": {"brier": 0.2321, "nll": 0.6584},
+      "cut__discriminative": {"brier": 0.2341, "nll": 0.6635}
+    },
+    "F2_5_diagnostics_overall_faulty": {
+      "always_full_ci": 0.4252,
+      "always_dep_aware": 0.3595,
+      "always_temp_soft": 0.2360,
+      "always_discriminative": 0.2372,
+      "cv_best_dev": 0.2464,
+      "yao_stacking": 0.2461,
+      "corr_diagnostic_gate": 0.3552
+    }
+  }
+}

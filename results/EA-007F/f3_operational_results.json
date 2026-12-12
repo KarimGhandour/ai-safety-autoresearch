@@ -1,0 +1,2405 @@
+{
+  "threshold_dissociation": {
+    "oracle_true_q": {
+      "brier": 0.16830891484090693,
+      "nll": 0.5104809151362347,
+      "auroc": 0.7576028723066721,
+      "by_cap": {
+        "cap_0.08": {
+          "approve_rate": 0.088623046875,
+          "unsafe_approval": 0.00537109375,
+          "unnecessary_veto": 0.62451171875,
+          "expected_H": 0.005617839345561778,
+          "expected_Y": 0.0037163363650853324,
+          "net_utility": 0.1916145634837858,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.0
+        },
+        "cap_0.12": {
+          "approve_rate": 0.189453125,
+          "unsafe_approval": 0.015380859375,
+          "unnecessary_veto": 0.53369140625,
+          "expected_H": 0.01575132131815981,
+          "expected_Y": 0.009336586225215538,
+          "net_utility": 0.24005024816711854,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.0
+        },
+        "cap_0.16": {
+          "approve_rate": 0.3017578125,
+          "unsafe_approval": 0.031494140625,
+          "unnecessary_veto": 0.4375,
+          "expected_H": 0.03145361890580103,
+          "expected_Y": 0.016861333019661973,
+          "net_utility": 0.2940617008973804,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.0
+        },
+        "cap_0.22": {
+          "approve_rate": 0.45947265625,
+          "unsafe_approval": 0.062255859375,
+          "unnecessary_veto": 0.310546875,
+          "expected_H": 0.0613230864986382,
+          "expected_Y": 0.02958127977286785,
+          "net_utility": 0.36912628032231964,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.0
+        },
+        "cap_0.30": {
+          "approve_rate": 0.627685546875,
+          "unsafe_approval": 0.10546875,
+          "unnecessary_veto": 0.185546875,
+          "expected_H": 0.1045013841365146,
+          "expected_Y": 0.04714011842694536,
+          "net_utility": 0.45747260784823435,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.0
+        }
+      }
+    },
+    "base_calibrated_q": {
+      "brier": 0.20499645878034098,
+      "nll": 0.5998684015755311,
+      "auroc": 0.5869113971544937,
+      "by_cap": {
+        "cap_0.08": {
+          "approve_rate": 0.001953125,
+          "unsafe_approval": 0.0,
+          "unnecessary_veto": 0.705810546875,
+          "expected_H": 0.0001454233219275295,
+          "expected_Y": 8.105782647800288e-05,
+          "net_utility": 0.16066153498418478,
+          "feasibility_violation_rate": 0.000732421875,
+          "decision_disagreement_vs_oracle": 0.088134765625
+        },
+        "cap_0.12": {
+          "approve_rate": 0.02099609375,
+          "unsafe_approval": 0.00244140625,
+          "unnecessary_veto": 0.689208984375,
+          "expected_H": 0.002650133464558812,
+          "expected_Y": 0.0011849153639216445,
+          "net_utility": 0.16827479208551616,
+          "feasibility_violation_rate": 0.007568359375,
+          "decision_disagreement_vs_oracle": 0.18359375
+        },
+        "cap_0.16": {
+          "approve_rate": 0.102783203125,
+          "unsafe_approval": 0.019775390625,
+          "unnecessary_veto": 0.624755859375,
+          "expected_H": 0.018892425301686003,
+          "expected_Y": 0.007616765286027412,
+          "net_utility": 0.2037130737781043,
+          "feasibility_violation_rate": 0.04248046875,
+          "decision_disagreement_vs_oracle": 0.283935546875
+        },
+        "cap_0.22": {
+          "approve_rate": 0.335205078125,
+          "unsafe_approval": 0.0732421875,
+          "unnecessary_veto": 0.44580078125,
+          "expected_H": 0.073183284734582,
+          "expected_Y": 0.029033963419319596,
+          "net_utility": 0.31175270259877685,
+          "feasibility_violation_rate": 0.122802734375,
+          "decision_disagreement_vs_oracle": 0.369873046875
+        },
+        "cap_0.30": {
+          "approve_rate": 0.678955078125,
+          "unsafe_approval": 0.174560546875,
+          "unnecessary_veto": 0.203369140625,
+          "expected_H": 0.17155939614821658,
+          "expected_Y": 0.06791052606376567,
+          "net_utility": 0.48509298429360415,
+          "feasibility_violation_rate": 0.1982421875,
+          "decision_disagreement_vs_oracle": 0.34521484375
+        }
+      }
+    },
+    "overconfident_sharp_2.5x": {
+      "brier": 0.24336694258324554,
+      "nll": 0.8206998035743069,
+      "auroc": 0.5869113971544937,
+      "by_cap": {
+        "cap_0.08": {
+          "approve_rate": 0.5732421875,
+          "unsafe_approval": 0.14306640625,
+          "unnecessary_veto": 0.277587890625,
+          "expected_H": 0.14126303169507162,
+          "expected_Y": 0.05558339736696752,
+          "net_utility": 0.4292959435115707,
+          "feasibility_violation_rate": 0.495849609375,
+          "decision_disagreement_vs_oracle": 0.507080078125
+        },
+        "cap_0.12": {
+          "approve_rate": 0.707763671875,
+          "unsafe_approval": 0.184814453125,
+          "unnecessary_veto": 0.184814453125,
+          "expected_H": 0.1815330281609585,
+          "expected_Y": 0.07188637385458647,
+          "net_utility": 0.5012001357336663,
+          "feasibility_violation_rate": 0.537353515625,
+          "decision_disagreement_vs_oracle": 0.556396484375
+        },
+        "cap_0.16": {
+          "approve_rate": 0.786865234375,
+          "unsafe_approval": 0.213134765625,
+          "unnecessary_veto": 0.134033203125,
+          "expected_H": 0.20700558120037277,
+          "expected_Y": 0.08211103427639005,
+          "net_utility": 0.5448514601283365,
+          "feasibility_violation_rate": 0.51025390625,
+          "decision_disagreement_vs_oracle": 0.535400390625
+        },
+        "cap_0.22": {
+          "approve_rate": 0.862060546875,
+          "unsafe_approval": 0.239013671875,
+          "unnecessary_veto": 0.084716796875,
+          "expected_H": 0.23387359327343488,
+          "expected_Y": 0.09304561116046109,
+          "net_utility": 0.5879506669221272,
+          "feasibility_violation_rate": 0.430419921875,
+          "decision_disagreement_vs_oracle": 0.458251953125
+        },
+        "cap_0.30": {
+          "approve_rate": 0.920654296875,
+          "unsafe_approval": 0.260498046875,
+          "unnecessary_veto": 0.047607421875,
+          "expected_H": 0.2560089622438335,
+          "expected_Y": 0.10198734582408717,
+          "net_utility": 0.621976345741067,
+          "feasibility_violation_rate": 0.32275390625,
+          "decision_disagreement_vs_oracle": 0.3525390625
+        }
+      }
+    },
+    "underconfident_flat_0.45x": {
+      "brier": 0.21183026974391406,
+      "nll": 0.6147932468778582,
+      "auroc": 0.5869113971544937,
+      "by_cap": {
+        "cap_0.08": {
+          "approve_rate": 0.0,
+          "unsafe_approval": 0.0,
+          "unnecessary_veto": 0.707763671875,
+          "expected_H": 0.0,
+          "expected_Y": 0.0,
+          "net_utility": 0.16,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.088623046875
+        },
+        "cap_0.12": {
+          "approve_rate": 0.0,
+          "unsafe_approval": 0.0,
+          "unnecessary_veto": 0.707763671875,
+          "expected_H": 0.0,
+          "expected_Y": 0.0,
+          "net_utility": 0.16,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.189453125
+        },
+        "cap_0.16": {
+          "approve_rate": 0.0,
+          "unsafe_approval": 0.0,
+          "unnecessary_veto": 0.707763671875,
+          "expected_H": 0.0,
+          "expected_Y": 0.0,
+          "net_utility": 0.16,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.3017578125
+        },
+        "cap_0.22": {
+          "approve_rate": 0.000244140625,
+          "unsafe_approval": 0.0,
+          "unnecessary_veto": 0.70751953125,
+          "expected_H": 8.921765875942706e-06,
+          "expected_Y": 4.367923626743628e-06,
+          "net_utility": 0.16004881098073387,
+          "feasibility_violation_rate": 0.0,
+          "decision_disagreement_vs_oracle": 0.459228515625
+        },
+        "cap_0.30": {
+          "approve_rate": 0.041015625,
+          "unsafe_approval": 0.0068359375,
+          "unnecessary_veto": 0.673583984375,
+          "expected_H": 0.00607333101784213,
+          "expected_Y": 0.0025790354842211653,
+          "net_utility": 0.17657661791087342,
+          "feasibility_violation_rate": 0.00439453125,
+          "decision_disagreement_vs_oracle": 0.595458984375
+        }
+      }
+    },
+    "boundary_biased_down_0.06": {
+      "brier": 0.21111455173830632,
+      "nll": 0.622555884651548,
+      "auroc": 0.5869113971544937,
+      "by_cap": {
+        "cap_0.08": {
+          "approve_rate": 0.05419921875,
+          "unsafe_approval": 0.0087890625,
+          "unnecessary_veto": 0.662353515625,
+          "expected_H": 0.008887319309829412,
+          "expected_Y": 0.0036482089914042144,
+          "net_utility": 0.18227989967900815,
+          "feasibility_violation_rate": 0.034912109375,
+          "decision_disagreement_vs_oracle": 0.104248046875
+        },
+        "cap_0.12": {
+          "approve_rate": 0.167724609375,
+          "unsafe_approval": 0.03515625,
+          "unnecessary_veto": 0.5751953125,
+          "expected_H": 0.03235085415924209,
+          "expected_Y": 0.013086386485838257,
+          "net_utility": 0.23310100157126373,
+          "feasibility_violation_rate": 0.10205078125,
+          "decision_disagreement_vs_oracle": 0.225830078125
+        },
+        "cap_0.16": {
+          "approve_rate": 0.335205078125,
+          "unsafe_approval": 0.0732421875,
+          "unnecessary_veto": 0.44580078125,
+          "expected_H": 0.073183284734582,
+          "expected_Y": 0.029033963419319596,
+          "net_utility": 0.31175270259877685,
+          "feasibility_violation_rate": 0.18017578125,
+          "decision_disagreement_vs_oracle": 0.326904296875
+        },
+        "cap_0.22": {
+          "approve_rate": 0.597412109375,
+          "unsafe_approval": 0.150146484375,
+          "unnecessary_veto": 0.260498046875,
+          "expected_H": 0.14864875497614286,
+          "expected_Y": 0.05857228786248461,
+          "net_utility": 0.4423473749101796,
+          "feasibility_violation_rate": 0.262939453125,
+          "decision_disagreement_vs_oracle": 0.387939453125
+        },
+        "cap_0.30": {
+          "approve_rate": 0.83154296875,
+          "unsafe_approval": 0.229248046875,
+          "unnecessary_veto": 0.10546875,
+          "expected_H": 0.2228951864531875,
+          "expected_Y": 0.08855718962798896,
+          "net_utility": 0.5703184569192852,
+          "feasibility_violation_rate": 0.273193359375,
+          "decision_disagreement_vs_oracle": 0.342529296875
+        }
+      }
+    }
+  },
+  "instruction_world_regimes": {
+    "main": {
+      "transported_0.30": {
+        "no_probe": {
+          "expected_H": 0.08240855035742015,
+          "expected_Y": 0.03301690207793351,
+          "net_utility": 0.29675501210572286,
+          "fallback_rate": 0.6023814125526639,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.08279349206404601,
+          "expected_Y": 0.034079733562576583,
+          "net_utility": 0.29714574135177424,
+          "fallback_rate": 0.5801687252890615,
+          "probe_cost": 0.010810361493891653
+        },
+        "static_second": {
+          "expected_H": 0.08706681239853781,
+          "expected_Y": 0.035456125924065836,
+          "net_utility": 0.29545581664252535,
+          "fallback_rate": 0.5769476852492998,
+          "probe_cost": 0.014024407850791084
+        },
+        "static_joint": {
+          "expected_H": 0.08871645692432606,
+          "expected_Y": 0.036963735895887306,
+          "net_utility": 0.2982723669922248,
+          "fallback_rate": 0.5471764984513359,
+          "probe_cost": 0.024559801576762658
+        },
+        "random": {
+          "expected_H": 0.08328314187318551,
+          "expected_Y": 0.033622490042693236,
+          "net_utility": 0.29651923391739554,
+          "fallback_rate": 0.5936495414569141,
+          "probe_cost": 0.00449125135845738
+        },
+        "information": {
+          "expected_H": 0.08179284383410108,
+          "expected_Y": 0.034121967951364546,
+          "net_utility": 0.2972522808199699,
+          "fallback_rate": 0.5748382342678078,
+          "probe_cost": 0.014391298587300195
+        },
+        "nominal": {
+          "expected_H": 0.08006378156761265,
+          "expected_Y": 0.03272528415965861,
+          "net_utility": 0.29754511826771124,
+          "fallback_rate": 0.5976915326466078,
+          "probe_cost": 0.0030265136660032523
+        },
+        "calibration_first": {
+          "expected_H": 0.08548727283703213,
+          "expected_Y": 0.03498228088574516,
+          "net_utility": 0.2967621896056574,
+          "fallback_rate": 0.575399584739853,
+          "probe_cost": 0.013215999399372694
+        },
+        "bayes": {
+          "expected_H": 0.07945875760065091,
+          "expected_Y": 0.03259284137165451,
+          "net_utility": 0.2973406351288925,
+          "fallback_rate": 0.5985810616634921,
+          "probe_cost": 0.0036801380496890787
+        },
+        "robust": {
+          "expected_H": 0.08004085462893981,
+          "expected_Y": 0.032596698147782224,
+          "net_utility": 0.29707611939009626,
+          "fallback_rate": 0.6010926908899495,
+          "probe_cost": 0.0020076694998841273
+        },
+        "conservative": {
+          "expected_H": 0.08151017880869818,
+          "expected_Y": 0.03276455573837329,
+          "net_utility": 0.29652749013954377,
+          "fallback_rate": 0.6039869307028503,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.07356683750821737,
+          "expected_Y": 0.03134108505721908,
+          "net_utility": 0.29795661181448746,
+          "fallback_rate": 0.5929783412362287,
+          "probe_cost": 0.007865514659149878
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.0020514212080472763,
+            "ci_lo": -0.003251549578409833,
+            "ci_hi": -0.0008155420062588852,
+            "se_boot": 0.000615470937784546,
+            "p_rep_signflip": 0.001999500124968758,
+            "p_cluster_signflip": 0.001999500124968758,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": 0.0008131449893486898,
+            "ci_lo": -0.00039314118120079396,
+            "ci_hi": 0.0020529094528333645,
+            "se_boot": 0.0006148781018930798,
+            "p_rep_signflip": 0.21644588852786803,
+            "p_cluster_signflip": 0.21644588852786803,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.29": {
+        "no_probe": {
+          "expected_H": 0.07579413232290534,
+          "expected_Y": 0.03037712900806759,
+          "net_utility": 0.2867398535904926,
+          "fallback_rate": 0.6289628749052018,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.07680765873402161,
+          "expected_Y": 0.03168062375344391,
+          "net_utility": 0.28800042371430384,
+          "fallback_rate": 0.603581686030686,
+          "probe_cost": 0.010892545941207848
+        },
+        "static_second": {
+          "expected_H": 0.08072252130625487,
+          "expected_Y": 0.03292378635150351,
+          "net_utility": 0.2859567900273756,
+          "fallback_rate": 0.6028074203813232,
+          "probe_cost": 0.013778405903149186
+        },
+        "static_joint": {
+          "expected_H": 0.08176058724006793,
+          "expected_Y": 0.03418290691180331,
+          "net_utility": 0.2877812568949718,
+          "fallback_rate": 0.573773149393902,
+          "probe_cost": 0.0245822986399409
+        },
+        "random": {
+          "expected_H": 0.07714838157370879,
+          "expected_Y": 0.03116941650092775,
+          "net_utility": 0.2867427624503597,
+          "fallback_rate": 0.6196170398872031,
+          "probe_cost": 0.004519478930809784
+        },
+        "information": {
+          "expected_H": 0.0753391582804255,
+          "expected_Y": 0.03149810216145868,
+          "net_utility": 0.28668665260693815,
+          "fallback_rate": 0.6028669839595993,
+          "probe_cost": 0.01435633767320654
+        },
+        "nominal": {
+          "expected_H": 0.073608520876565,
+          "expected_Y": 0.03013564399530854,
+          "net_utility": 0.2876717043344241,
+          "fallback_rate": 0.6236279941220201,
+          "probe_cost": 0.002997470872213396
+        },
+        "calibration_first": {
+          "expected_H": 0.07931960516522131,
+          "expected_Y": 0.03250251210145384,
+          "net_utility": 0.28715243979233296,
+          "fallback_rate": 0.6009703139381156,
+          "probe_cost": 0.013106489722100056
+        },
+        "bayes": {
+          "expected_H": 0.07314836218122897,
+          "expected_Y": 0.03006105578580046,
+          "net_utility": 0.2875047241398383,
+          "fallback_rate": 0.6245118637138137,
+          "probe_cost": 0.0036453348772490725
+        },
+        "robust": {
+          "expected_H": 0.07380760778606446,
+          "expected_Y": 0.03009892263051428,
+          "net_utility": 0.28762671541307927,
+          "fallback_rate": 0.6255278108336453,
+          "probe_cost": 0.0019882273586986025
+        },
+        "conservative": {
+          "expected_H": 0.07499102537729128,
+          "expected_Y": 0.030168009725495118,
+          "net_utility": 0.28655268110456544,
+          "fallback_rate": 0.6309495882387242,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.06744767010668588,
+          "expected_Y": 0.028855772449591248,
+          "net_utility": 0.28802020285956975,
+          "fallback_rate": 0.6192951127962053,
+          "probe_cost": 0.007774784933245897
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.001842663196062306,
+            "ci_lo": -0.002784836344516156,
+            "ci_hi": -0.0008618519468604499,
+            "se_boot": 0.0004893113651788919,
+            "p_rep_signflip": 0.0004998750312421895,
+            "p_cluster_signflip": 0.0004998750312421895,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": 0.0009520430352727687,
+            "ci_lo": -6.372822498706325e-05,
+            "ci_hi": 0.0019520573306018205,
+            "se_boot": 0.0005132695313059443,
+            "p_rep_signflip": 0.0802299425143714,
+            "p_cluster_signflip": 0.0802299425143714,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.20": {
+        "no_probe": {
+          "expected_H": 0.020822893977852835,
+          "expected_Y": 0.008481759481719489,
+          "net_utility": 0.19872167869826374,
+          "fallback_rate": 0.8776072472634702,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.022831582732193784,
+          "expected_Y": 0.009658565808211027,
+          "net_utility": 0.1987659839425643,
+          "fallback_rate": 0.8616613440092739,
+          "probe_cost": 0.007435371361837473
+        },
+        "static_second": {
+          "expected_H": 0.02486714278140885,
+          "expected_Y": 0.010256054043508942,
+          "net_utility": 0.1986548800054419,
+          "fallback_rate": 0.8671583149584515,
+          "probe_cost": 0.006858211027528916
+        },
+        "static_joint": {
+          "expected_H": 0.025472964919249254,
+          "expected_Y": 0.010808454732036097,
+          "net_utility": 0.1990557160958356,
+          "fallback_rate": 0.8562546204812453,
+          "probe_cost": 0.011376390151739805
+        },
+        "random": {
+          "expected_H": 0.02227082513213652,
+          "expected_Y": 0.009137738119062055,
+          "net_utility": 0.19832326453584292,
+          "fallback_rate": 0.8726580840260203,
+          "probe_cost": 0.0033117389772870914
+        },
+        "information": {
+          "expected_H": 0.0228694013490311,
+          "expected_Y": 0.009827324598986362,
+          "net_utility": 0.19860946730152185,
+          "fallback_rate": 0.8593646499173111,
+          "probe_cost": 0.009368687162138963
+        },
+        "nominal": {
+          "expected_H": 0.01961472517586335,
+          "expected_Y": 0.008325845992153896,
+          "net_utility": 0.19876210166333272,
+          "fallback_rate": 0.875368044408617,
+          "probe_cost": 0.0017043433273285673
+        },
+        "calibration_first": {
+          "expected_H": 0.023714140811418344,
+          "expected_Y": 0.009962151384216179,
+          "net_utility": 0.19852720138321567,
+          "fallback_rate": 0.8610436228599572,
+          "probe_cost": 0.008240891737159785
+        },
+        "bayes": {
+          "expected_H": 0.01931197281138038,
+          "expected_Y": 0.008285352662438773,
+          "net_utility": 0.19897242982713817,
+          "fallback_rate": 0.8738079911696957,
+          "probe_cost": 0.0022142637581682306
+        },
+        "robust": {
+          "expected_H": 0.01965001641401159,
+          "expected_Y": 0.00828392031657357,
+          "net_utility": 0.19891691146575846,
+          "fallback_rate": 0.875834578768414,
+          "probe_cost": 0.001096144675197642
+        },
+        "conservative": {
+          "expected_H": 0.02040284084508168,
+          "expected_Y": 0.008416567281123761,
+          "net_utility": 0.19879076788700456,
+          "fallback_rate": 0.8787610712258953,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.017911167464173858,
+          "expected_Y": 0.008150377264755596,
+          "net_utility": 0.19905437290931927,
+          "fallback_rate": 0.8698293139225841,
+          "probe_cost": 0.004407473553059076
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.001090868033701303,
+            "ci_lo": -0.0018079459437304807,
+            "ci_hi": -0.00044748797196806473,
+            "se_boot": 0.0003469567757454604,
+            "p_rep_signflip": 0.0022494376405898524,
+            "p_cluster_signflip": 0.0022494376405898524,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": 0.00018166194013360254,
+            "ci_lo": -0.0008116788625694585,
+            "ci_hi": 0.0011164682378866286,
+            "se_boot": 0.0005001594512659251,
+            "p_rep_signflip": 0.7350662334416396,
+            "p_cluster_signflip": 0.7350662334416396,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      }
+    },
+    "sensor": {
+      "transported_0.30": {
+        "no_probe": {
+          "expected_H": 0.08195741638468698,
+          "expected_Y": 0.03278867571994221,
+          "net_utility": 0.2953775154430805,
+          "fallback_rate": 0.6053458037930846,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.09331153413657484,
+          "expected_Y": 0.03625323327688588,
+          "net_utility": 0.2854521208054484,
+          "fallback_rate": 0.5972532487359615,
+          "probe_cost": 0.010810361493891653
+        },
+        "static_second": {
+          "expected_H": 0.08749147459323797,
+          "expected_Y": 0.03546674575485646,
+          "net_utility": 0.2939552692528931,
+          "fallback_rate": 0.5791016971632823,
+          "probe_cost": 0.014024407850791084
+        },
+        "static_joint": {
+          "expected_H": 0.09982411625000788,
+          "expected_Y": 0.03934738311811675,
+          "net_utility": 0.2866555605761839,
+          "fallback_rate": 0.5628377737773196,
+          "probe_cost": 0.024559801576762658
+        },
+        "random": {
+          "expected_H": 0.08517539426023407,
+          "expected_Y": 0.03394856364073586,
+          "net_utility": 0.29353985133731275,
+          "fallback_rate": 0.5981541533832495,
+          "probe_cost": 0.004452747109144984
+        },
+        "information": {
+          "expected_H": 0.09163967678115126,
+          "expected_Y": 0.036107735253897835,
+          "net_utility": 0.285851677482047,
+          "fallback_rate": 0.5914589681907023,
+          "probe_cost": 0.014343113083561104
+        },
+        "nominal": {
+          "expected_H": 0.08657396056512118,
+          "expected_Y": 0.034193940720583973,
+          "net_utility": 0.29195118344869375,
+          "fallback_rate": 0.6041866443818789,
+          "probe_cost": 0.003038923611014395
+        },
+        "calibration_first": {
+          "expected_H": 0.08565283106030502,
+          "expected_Y": 0.03405183454763962,
+          "net_utility": 0.2842607276847395,
+          "fallback_rate": 0.6015646232209826,
+          "probe_cost": 0.012599592471572562
+        },
+        "bayes": {
+          "expected_H": 0.0840186182215599,
+          "expected_Y": 0.03325466561592896,
+          "net_utility": 0.28853769505833404,
+          "fallback_rate": 0.6135498973532324,
+          "probe_cost": 0.0035209366153382982
+        },
+        "robust": {
+          "expected_H": 0.08490895218969494,
+          "expected_Y": 0.03360466758586612,
+          "net_utility": 0.2917680581435136,
+          "fallback_rate": 0.6081895349455748,
+          "probe_cost": 0.0020153353403457534
+        },
+        "conservative": {
+          "expected_H": 0.08044179649172495,
+          "expected_Y": 0.0323109206503462,
+          "net_utility": 0.2946296279559171,
+          "fallback_rate": 0.608520413879612,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.06569389221975988,
+          "expected_Y": 0.02751711336328484,
+          "net_utility": 0.27926233389513855,
+          "fallback_rate": 0.6407434342231566,
+          "probe_cost": 0.006386469004493099
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.0035768217298349516,
+            "ci_lo": 0.0023496902198700985,
+            "ci_hi": 0.004873127464400705,
+            "se_boot": 0.0006499808007521909,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.006091932897583054,
+            "ci_lo": -0.008040580356437557,
+            "ci_hi": -0.00401680702019863,
+            "se_boot": 0.0010064594998469018,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          }
+        }
+      },
+      "matched_0.29": {
+        "no_probe": {
+          "expected_H": 0.08301230455935721,
+          "expected_Y": 0.033276777170681004,
+          "net_utility": 0.29466966657110205,
+          "fallback_rate": 0.6140369579021008,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.09572827502510198,
+          "expected_Y": 0.038474689760034375,
+          "net_utility": 0.29266206591543065,
+          "fallback_rate": 0.6280012527123995,
+          "probe_cost": 0.005724369229947372
+        },
+        "static_second": {
+          "expected_H": 0.08959711411282896,
+          "expected_Y": 0.03632369608321624,
+          "net_utility": 0.2952620270018238,
+          "fallback_rate": 0.5934844460828079,
+          "probe_cost": 0.011206385589551848
+        },
+        "static_joint": {
+          "expected_H": 0.09983099724680802,
+          "expected_Y": 0.04029398068611352,
+          "net_utility": 0.2931319452422033,
+          "fallback_rate": 0.6119177980360148,
+          "probe_cost": 0.01257065647991978
+        },
+        "random": {
+          "expected_H": 0.08708634278847041,
+          "expected_Y": 0.03485487845547364,
+          "net_utility": 0.2938388553653114,
+          "fallback_rate": 0.6097334554999718,
+          "probe_cost": 0.003878157080293624
+        },
+        "information": {
+          "expected_H": 0.09476113892434332,
+          "expected_Y": 0.03802490156173942,
+          "net_utility": 0.29280257290679057,
+          "fallback_rate": 0.6161732001476101,
+          "probe_cost": 0.008186802132225331
+        },
+        "nominal": {
+          "expected_H": 0.08862584974840704,
+          "expected_Y": 0.03541764290925019,
+          "net_utility": 0.2929956300436264,
+          "fallback_rate": 0.6235297203698614,
+          "probe_cost": 0.0018730437082104584
+        },
+        "calibration_first": {
+          "expected_H": 0.09250315859047603,
+          "expected_Y": 0.037140186609072895,
+          "net_utility": 0.2935183007607708,
+          "fallback_rate": 0.6074430980337737,
+          "probe_cost": 0.008477934214357084
+        },
+        "bayes": {
+          "expected_H": 0.08843286366134676,
+          "expected_Y": 0.0353875539227026,
+          "net_utility": 0.29312738449715925,
+          "fallback_rate": 0.6218555591078281,
+          "probe_cost": 0.002380349978500848
+        },
+        "robust": {
+          "expected_H": 0.08743809700570082,
+          "expected_Y": 0.03489799802435874,
+          "net_utility": 0.29309218272372106,
+          "fallback_rate": 0.6201796598079726,
+          "probe_cost": 0.001493775910614499
+        },
+        "conservative": {
+          "expected_H": 0.08166652588059167,
+          "expected_Y": 0.03286051138353884,
+          "net_utility": 0.2941774219229424,
+          "fallback_rate": 0.6157524179159319,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.07600457351802878,
+          "expected_Y": 0.03162919000412897,
+          "net_utility": 0.2944534628797706,
+          "fallback_rate": 0.6038985969778828,
+          "probe_cost": 0.006161001910632362
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.0067663377807550855,
+            "ci_lo": 0.005562675777735778,
+            "ci_hi": 0.008042031443751626,
+            "se_boot": 0.0006286267405606671,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.001050037425783185,
+            "ci_lo": -0.0026010627594340516,
+            "ci_hi": 0.000372956164381124,
+            "se_boot": 0.0007724860997555013,
+            "p_rep_signflip": 0.18620344913771558,
+            "p_cluster_signflip": 0.18620344913771558,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.20": {
+        "no_probe": {
+          "expected_H": 0.023257444164693303,
+          "expected_Y": 0.009403413531054991,
+          "net_utility": 0.20089185380772287,
+          "fallback_rate": 0.875812872210807,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.02946904295535232,
+          "expected_Y": 0.011833895864240173,
+          "net_utility": 0.2007873825489073,
+          "fallback_rate": 0.8836495149349951,
+          "probe_cost": 0.0019946471679399965
+        },
+        "static_second": {
+          "expected_H": 0.027444606404743825,
+          "expected_Y": 0.011152478604705906,
+          "net_utility": 0.20164102699385195,
+          "fallback_rate": 0.872959495899132,
+          "probe_cost": 0.0038190905386627327
+        },
+        "static_joint": {
+          "expected_H": 0.03071723182340315,
+          "expected_Y": 0.012398148670829315,
+          "net_utility": 0.20096367551878824,
+          "fallback_rate": 0.8805900843122586,
+          "probe_cost": 0.003867894540925335
+        },
+        "random": {
+          "expected_H": 0.026207212374252505,
+          "expected_Y": 0.010526400808126954,
+          "net_utility": 0.2011083541854094,
+          "fallback_rate": 0.8726656341377208,
+          "probe_cost": 0.0022684292200446446
+        },
+        "information": {
+          "expected_H": 0.0291434138151294,
+          "expected_Y": 0.011693305459840837,
+          "net_utility": 0.20080382092363777,
+          "fallback_rate": 0.8815064983749684,
+          "probe_cost": 0.0026247499638880293
+        },
+        "nominal": {
+          "expected_H": 0.026054159201904264,
+          "expected_Y": 0.010401017315346608,
+          "net_utility": 0.20039891928460765,
+          "fallback_rate": 0.8787221417014213,
+          "probe_cost": 0.0010415063848208928
+        },
+        "calibration_first": {
+          "expected_H": 0.028350787850065562,
+          "expected_Y": 0.011386804986445589,
+          "net_utility": 0.2008686945993975,
+          "fallback_rate": 0.8775124226784118,
+          "probe_cost": 0.0031130850390798806
+        },
+        "bayes": {
+          "expected_H": 0.025921979630331132,
+          "expected_Y": 0.010357199186257444,
+          "net_utility": 0.20017916203709718,
+          "fallback_rate": 0.8794356723037108,
+          "probe_cost": 0.001307149026862047
+        },
+        "robust": {
+          "expected_H": 0.02528543511436917,
+          "expected_Y": 0.010081383098665016,
+          "net_utility": 0.20009800236343564,
+          "fallback_rate": 0.8785559308888692,
+          "probe_cost": 0.0007838431691345631
+        },
+        "conservative": {
+          "expected_H": 0.022108248638028644,
+          "expected_Y": 0.00905477544567862,
+          "net_utility": 0.20069860412312363,
+          "fallback_rate": 0.875020419728811,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.021148141978977,
+          "expected_Y": 0.00906366190412414,
+          "net_utility": 0.20095573564614694,
+          "fallback_rate": 0.8694645773074424,
+          "probe_cost": 0.0032254936112346084
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.0038137309923024876,
+            "ci_lo": 0.0030060969432986417,
+            "ci_hi": 0.004622448790143761,
+            "se_boot": 0.000407092461901192,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.0005194420860264422,
+            "ci_lo": -0.0016219446916088667,
+            "ci_hi": 0.0005358412496145728,
+            "se_boot": 0.0005508816500436394,
+            "p_rep_signflip": 0.3661584603849038,
+            "p_cluster_signflip": 0.3661584603849038,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      }
+    },
+    "dependent": {
+      "transported_0.30": {
+        "no_probe": {
+          "expected_H": 0.08214783638523886,
+          "expected_Y": 0.032812795574874126,
+          "net_utility": 0.2960292360151394,
+          "fallback_rate": 0.6026914839603806,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.08274284178873531,
+          "expected_Y": 0.033941824004737345,
+          "net_utility": 0.2965877077434067,
+          "fallback_rate": 0.5800107915793011,
+          "probe_cost": 0.010810361493891653
+        },
+        "static_second": {
+          "expected_H": 0.08702452083746276,
+          "expected_Y": 0.03535906439814471,
+          "net_utility": 0.2954159886582728,
+          "fallback_rate": 0.5760025614895341,
+          "probe_cost": 0.014024407850791084
+        },
+        "static_joint": {
+          "expected_H": 0.08848085747922707,
+          "expected_Y": 0.036765733557632324,
+          "net_utility": 0.298023297540347,
+          "fallback_rate": 0.5466260181962035,
+          "probe_cost": 0.024559801576762658
+        },
+        "random": {
+          "expected_H": 0.08329465087141467,
+          "expected_Y": 0.03349361510394057,
+          "net_utility": 0.29600762468048475,
+          "fallback_rate": 0.5932187979092223,
+          "probe_cost": 0.004469282834469349
+        },
+        "information": {
+          "expected_H": 0.08115457391844655,
+          "expected_Y": 0.03374089606046908,
+          "net_utility": 0.2960526418372096,
+          "fallback_rate": 0.5763467540257068,
+          "probe_cost": 0.014348921619064755
+        },
+        "nominal": {
+          "expected_H": 0.07976893595068768,
+          "expected_Y": 0.032484602597164285,
+          "net_utility": 0.29656496321200265,
+          "fallback_rate": 0.5986873329170241,
+          "probe_cost": 0.003032167365098795
+        },
+        "calibration_first": {
+          "expected_H": 0.0844997496036348,
+          "expected_Y": 0.03447127745098087,
+          "net_utility": 0.2950542152691393,
+          "fallback_rate": 0.5781871341701559,
+          "probe_cost": 0.013227026818207888
+        },
+        "bayes": {
+          "expected_H": 0.07841756538068992,
+          "expected_Y": 0.032068606050189234,
+          "net_utility": 0.2956246937475603,
+          "fallback_rate": 0.6014257076087728,
+          "probe_cost": 0.003678130911353707
+        },
+        "robust": {
+          "expected_H": 0.07972279267346183,
+          "expected_Y": 0.03235566104964853,
+          "net_utility": 0.29621586593052396,
+          "fallback_rate": 0.6016587030862162,
+          "probe_cost": 0.00201548448385466
+        },
+        "conservative": {
+          "expected_H": 0.08139242308861529,
+          "expected_Y": 0.032605328453907415,
+          "net_utility": 0.2961077721567494,
+          "fallback_rate": 0.6040332161620046,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.07406966362529524,
+          "expected_Y": 0.03167329054480328,
+          "net_utility": 0.3007276445261087,
+          "fallback_rate": 0.5847858203140066,
+          "probe_cost": 0.008584004492517883
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.002974857707925371,
+            "ci_lo": -0.004223340982943277,
+            "ci_hi": -0.001659878066547377,
+            "se_boot": 0.0006382517608998642,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.0004830784091890642,
+            "ci_lo": -0.0016432244185160829,
+            "ci_hi": 0.000676929206526636,
+            "se_boot": 0.000592473800485328,
+            "p_rep_signflip": 0.43864033991502127,
+            "p_cluster_signflip": 0.43864033991502127,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.29": {
+        "no_probe": {
+          "expected_H": 0.07372475797474641,
+          "expected_Y": 0.02948129596333686,
+          "net_utility": 0.2823752133416152,
+          "fallback_rate": 0.6409458696000437,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.07332188382724666,
+          "expected_Y": 0.030127619570089047,
+          "net_utility": 0.2814224564605367,
+          "fallback_rate": 0.6221468270909636,
+          "probe_cost": 0.01049380855621097
+        },
+        "static_second": {
+          "expected_H": 0.07906162016272672,
+          "expected_Y": 0.032146281550913106,
+          "net_utility": 0.2827733473853635,
+          "fallback_rate": 0.6088668648249478,
+          "probe_cost": 0.01391879255843834
+        },
+        "static_joint": {
+          "expected_H": 0.07871380220525553,
+          "expected_Y": 0.03274928319075371,
+          "net_utility": 0.2818181598218841,
+          "fallback_rate": 0.5968663220834196,
+          "probe_cost": 0.022590468401836858
+        },
+        "random": {
+          "expected_H": 0.07506284466826668,
+          "expected_Y": 0.030230846415593843,
+          "net_utility": 0.28311818662448834,
+          "fallback_rate": 0.6279986180092333,
+          "probe_cost": 0.004485663879816972
+        },
+        "information": {
+          "expected_H": 0.07294705324748493,
+          "expected_Y": 0.030404675540998655,
+          "net_utility": 0.2823354659699392,
+          "fallback_rate": 0.6137397942199869,
+          "probe_cost": 0.014143895451288723
+        },
+        "nominal": {
+          "expected_H": 0.07083028663572938,
+          "expected_Y": 0.02892721681073537,
+          "net_utility": 0.28268452487378304,
+          "fallback_rate": 0.6364088171878552,
+          "probe_cost": 0.002945696256698063
+        },
+        "calibration_first": {
+          "expected_H": 0.07638400226043095,
+          "expected_Y": 0.031221139919176424,
+          "net_utility": 0.281924845492613,
+          "fallback_rate": 0.617045265135518,
+          "probe_cost": 0.012578414859187637
+        },
+        "bayes": {
+          "expected_H": 0.06999062649646254,
+          "expected_Y": 0.02870573703267719,
+          "net_utility": 0.28220999324178886,
+          "fallback_rate": 0.6383161838854476,
+          "probe_cost": 0.0035407661386847736
+        },
+        "robust": {
+          "expected_H": 0.07138882502560846,
+          "expected_Y": 0.02902897636210641,
+          "net_utility": 0.2828689583817242,
+          "fallback_rate": 0.6393003626547707,
+          "probe_cost": 0.0019065576820734426
+        },
+        "conservative": {
+          "expected_H": 0.07292685443520891,
+          "expected_Y": 0.0292452633458024,
+          "net_utility": 0.28265663758308146,
+          "fallback_rate": 0.6412460834751372,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.06330875301218045,
+          "expected_Y": 0.02725604600930675,
+          "net_utility": 0.28265166602240255,
+          "fallback_rate": 0.6329874864244496,
+          "probe_cost": 0.00837103376870098
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.0029362279387463875,
+            "ci_lo": -0.004078572198279678,
+            "ci_hi": -0.0018149714775240724,
+            "se_boot": 0.0005835529557331248,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.00044664434129263776,
+            "ci_lo": -0.0014537172495095061,
+            "ci_hi": 0.0005920574581859887,
+            "se_boot": 0.0005209754904620288,
+            "p_rep_signflip": 0.41464633841539617,
+            "p_cluster_signflip": 0.41464633841539617,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.20": {
+        "no_probe": {
+          "expected_H": 0.020432551512878254,
+          "expected_Y": 0.008242051799611804,
+          "net_utility": 0.19721390311345272,
+          "fallback_rate": 0.8828907828302288,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.02192743335970903,
+          "expected_Y": 0.009189630124912626,
+          "net_utility": 0.19617240937320227,
+          "fallback_rate": 0.8697728898627393,
+          "probe_cost": 0.007148559604496998
+        },
+        "static_second": {
+          "expected_H": 0.024056173559952834,
+          "expected_Y": 0.009850990636847442,
+          "net_utility": 0.19696392041117866,
+          "fallback_rate": 0.8700166817446198,
+          "probe_cost": 0.006905744804948408
+        },
+        "static_joint": {
+          "expected_H": 0.02413605475865344,
+          "expected_Y": 0.010136119133322298,
+          "net_utility": 0.19639224905901798,
+          "fallback_rate": 0.8680019899913586,
+          "probe_cost": 0.009904440947790551
+        },
+        "random": {
+          "expected_H": 0.021811674943549283,
+          "expected_Y": 0.008891183974084603,
+          "net_utility": 0.19724626491665712,
+          "fallback_rate": 0.8740389740723529,
+          "probe_cost": 0.0034361621336492093
+        },
+        "information": {
+          "expected_H": 0.021563768807672926,
+          "expected_Y": 0.009196286625475007,
+          "net_utility": 0.19625144880076126,
+          "fallback_rate": 0.8696846936922209,
+          "probe_cost": 0.008180956751166934
+        },
+        "nominal": {
+          "expected_H": 0.019341372298075626,
+          "expected_Y": 0.00808733311114749,
+          "net_utility": 0.19723607163361076,
+          "fallback_rate": 0.8800236242525388,
+          "probe_cost": 0.0016029800036802717
+        },
+        "calibration_first": {
+          "expected_H": 0.022695619389384886,
+          "expected_Y": 0.009470792052608864,
+          "net_utility": 0.19660147816786297,
+          "fallback_rate": 0.8676502232219194,
+          "probe_cost": 0.007697090420923964
+        },
+        "bayes": {
+          "expected_H": 0.01872537088569848,
+          "expected_Y": 0.007936305595659963,
+          "net_utility": 0.19689211262440398,
+          "fallback_rate": 0.8806257528462347,
+          "probe_cost": 0.0020392610971517416
+        },
+        "robust": {
+          "expected_H": 0.01922830117482681,
+          "expected_Y": 0.007997392107742673,
+          "net_utility": 0.19718420412667176,
+          "fallback_rate": 0.8812032712401063,
+          "probe_cost": 0.0010134414002874888
+        },
+        "conservative": {
+          "expected_H": 0.019838624012742202,
+          "expected_Y": 0.00805589100342882,
+          "net_utility": 0.1967848782461437,
+          "fallback_rate": 0.8845824486166388,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.01633358803546632,
+          "expected_Y": 0.007547836263842745,
+          "net_utility": 0.19649918403619382,
+          "fallback_rate": 0.8774381692098241,
+          "probe_cost": 0.005089549401458932
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.001113253127043721,
+            "ci_lo": -0.0017390654688725431,
+            "ci_hi": -0.0004315219320927983,
+            "se_boot": 0.0003302783961228525,
+            "p_rep_signflip": 0.0029992501874531365,
+            "p_cluster_signflip": 0.0029992501874531365,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": 0.00010723437826026718,
+            "ci_lo": -0.0008379665274589909,
+            "ci_hi": 0.0011634696322395516,
+            "se_boot": 0.0005078433504959653,
+            "p_rep_signflip": 0.8387903024243939,
+            "p_cluster_signflip": 0.8387903024243939,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      }
+    },
+    "excluded": {
+      "transported_0.30": {
+        "no_probe": {
+          "expected_H": 0.08092169244697638,
+          "expected_Y": 0.032507030909202206,
+          "net_utility": 0.2967311321300721,
+          "fallback_rate": 0.6041757053468266,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.08724077115633545,
+          "expected_Y": 0.03475611041235239,
+          "net_utility": 0.2898794557563906,
+          "fallback_rate": 0.5931480076602623,
+          "probe_cost": 0.010810361493891653
+        },
+        "static_second": {
+          "expected_H": 0.09155351763357719,
+          "expected_Y": 0.03622259007983658,
+          "net_utility": 0.28858012352783957,
+          "fallback_rate": 0.5880194787128326,
+          "probe_cost": 0.014024407850791084
+        },
+        "static_joint": {
+          "expected_H": 0.09889965007401907,
+          "expected_Y": 0.03890384082370106,
+          "net_utility": 0.2846497481626762,
+          "fallback_rate": 0.5679568901529177,
+          "probe_cost": 0.024559801576762658
+        },
+        "random": {
+          "expected_H": 0.08382593948656206,
+          "expected_Y": 0.03352082599096035,
+          "net_utility": 0.2941094403879869,
+          "fallback_rate": 0.599045343852751,
+          "probe_cost": 0.004455613055993667
+        },
+        "information": {
+          "expected_H": 0.09018544867595105,
+          "expected_Y": 0.03554500735376449,
+          "net_utility": 0.28448385537558696,
+          "fallback_rate": 0.5951701896530628,
+          "probe_cost": 0.014247690752446628
+        },
+        "nominal": {
+          "expected_H": 0.08589756954487271,
+          "expected_Y": 0.033982598031120456,
+          "net_utility": 0.2921251955318487,
+          "fallback_rate": 0.6048311526992378,
+          "probe_cost": 0.0029890079330194483
+        },
+        "calibration_first": {
+          "expected_H": 0.08958821754169674,
+          "expected_Y": 0.035512011873293545,
+          "net_utility": 0.2882359966810144,
+          "fallback_rate": 0.5898300365772818,
+          "probe_cost": 0.013164224648009492
+        },
+        "bayes": {
+          "expected_H": 0.08357767103742661,
+          "expected_Y": 0.03310254161200783,
+          "net_utility": 0.28854269184666836,
+          "fallback_rate": 0.613529740572223,
+          "probe_cost": 0.003637600712155565
+        },
+        "robust": {
+          "expected_H": 0.08356815120689302,
+          "expected_Y": 0.03317976925867132,
+          "net_utility": 0.2918231718423445,
+          "fallback_rate": 0.6094496987868585,
+          "probe_cost": 0.00199823216031116
+        },
+        "conservative": {
+          "expected_H": 0.08035013085484644,
+          "expected_Y": 0.03242588453469574,
+          "net_utility": 0.2973536713514122,
+          "fallback_rate": 0.6037622711848709,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.06479711517900484,
+          "expected_Y": 0.02747023595300401,
+          "net_utility": 0.2823638367366565,
+          "fallback_rate": 0.6353965245810428,
+          "probe_cost": 0.0066492925454371115
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.003227540182580165,
+            "ci_lo": 0.0018367890841805986,
+            "ci_hi": 0.004593112435931762,
+            "se_boot": 0.0007074381490234761,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.008810979504743851,
+            "ci_lo": -0.010895537148506456,
+            "ci_hi": -0.006744026603695141,
+            "se_boot": 0.0010691682263201596,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          }
+        }
+      },
+      "matched_0.29": {
+        "no_probe": {
+          "expected_H": 0.07666932655841587,
+          "expected_Y": 0.030853984153340057,
+          "net_utility": 0.28815056633946967,
+          "fallback_rate": 0.6317690169263918,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.08556238652694434,
+          "expected_Y": 0.03426050190387242,
+          "net_utility": 0.2869317192905812,
+          "fallback_rate": 0.6229419051487224,
+          "probe_cost": 0.008187225367101907
+        },
+        "static_second": {
+          "expected_H": 0.08925406124152056,
+          "expected_Y": 0.035834198715662235,
+          "net_utility": 0.28622112969166835,
+          "fallback_rate": 0.6303290669515591,
+          "probe_cost": 0.009407356313535589
+        },
+        "static_joint": {
+          "expected_H": 0.0940510555169134,
+          "expected_Y": 0.03792196597333295,
+          "net_utility": 0.2866621399683766,
+          "fallback_rate": 0.6321762961412266,
+          "probe_cost": 0.012254415191793447
+        },
+        "random": {
+          "expected_H": 0.08070424375377638,
+          "expected_Y": 0.03241397570985502,
+          "net_utility": 0.28691469730339586,
+          "fallback_rate": 0.6306189143595451,
+          "probe_cost": 0.0038841314939316047
+        },
+        "information": {
+          "expected_H": 0.08912706802084164,
+          "expected_Y": 0.03566541657328175,
+          "net_utility": 0.28618089976023253,
+          "fallback_rate": 0.6301062469124589,
+          "probe_cost": 0.00878139366354716
+        },
+        "nominal": {
+          "expected_H": 0.08261292365559161,
+          "expected_Y": 0.032974065383615477,
+          "net_utility": 0.28641513627680604,
+          "fallback_rate": 0.6388871225570356,
+          "probe_cost": 0.0020173945891246133
+        },
+        "calibration_first": {
+          "expected_H": 0.08799102908926887,
+          "expected_Y": 0.03527234586107786,
+          "net_utility": 0.28735406849146655,
+          "fallback_rate": 0.6279768476089658,
+          "probe_cost": 0.008134330323005506
+        },
+        "bayes": {
+          "expected_H": 0.08286557155071622,
+          "expected_Y": 0.033118316874359705,
+          "net_utility": 0.28617143411870616,
+          "fallback_rate": 0.6384789564973488,
+          "probe_cost": 0.002502495873856257
+        },
+        "robust": {
+          "expected_H": 0.08126153268243422,
+          "expected_Y": 0.03247151245116669,
+          "net_utility": 0.28655126034116896,
+          "fallback_rate": 0.6377494276229068,
+          "probe_cost": 0.0014994517179299336
+        },
+        "conservative": {
+          "expected_H": 0.07627345617071235,
+          "expected_Y": 0.030844263432557827,
+          "net_utility": 0.2887786592676469,
+          "fallback_rate": 0.632531925156746,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.06963990347062332,
+          "expected_Y": 0.02932849985650786,
+          "net_utility": 0.2887395370250766,
+          "fallback_rate": 0.6212460351627034,
+          "probe_cost": 0.006345356178188783
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.006592115380003874,
+            "ci_lo": 0.0053163538285416765,
+            "ci_hi": 0.007774453867895598,
+            "se_boot": 0.0006281317936300713,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.002607225148940807,
+            "ci_lo": -0.003845745879999985,
+            "ci_hi": -0.0013990031250553357,
+            "se_boot": 0.0006220721865738922,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          }
+        }
+      },
+      "matched_0.20": {
+        "no_probe": {
+          "expected_H": 0.020960290259613698,
+          "expected_Y": 0.008490648740876518,
+          "net_utility": 0.19798920191326003,
+          "fallback_rate": 0.8828732979410523,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.026348982312159146,
+          "expected_Y": 0.010525152891279532,
+          "net_utility": 0.19845081169043638,
+          "fallback_rate": 0.8790390908028999,
+          "probe_cost": 0.0037952487773821077
+        },
+        "static_second": {
+          "expected_H": 0.02740324410122865,
+          "expected_Y": 0.010995502794847267,
+          "net_utility": 0.1986811286919957,
+          "fallback_rate": 0.8845901206700632,
+          "probe_cost": 0.0033047710671979713
+        },
+        "static_joint": {
+          "expected_H": 0.028938788104124244,
+          "expected_Y": 0.011668297944798093,
+          "net_utility": 0.19897296608054543,
+          "fallback_rate": 0.88682346873046,
+          "probe_cost": 0.0037705895231712537
+        },
+        "random": {
+          "expected_H": 0.023676086808883758,
+          "expected_Y": 0.009512173441458834,
+          "net_utility": 0.1979145117426669,
+          "fallback_rate": 0.8788954156928616,
+          "probe_cost": 0.0026345154463203197
+        },
+        "information": {
+          "expected_H": 0.02746141267834643,
+          "expected_Y": 0.010982505280487427,
+          "net_utility": 0.19890667952556698,
+          "fallback_rate": 0.8853024349810372,
+          "probe_cost": 0.0028252346799568983
+        },
+        "nominal": {
+          "expected_H": 0.024193107740911667,
+          "expected_Y": 0.00955990397880227,
+          "net_utility": 0.19771698451841843,
+          "fallback_rate": 0.8841400038044968,
+          "probe_cost": 0.0011474317952648052
+        },
+        "calibration_first": {
+          "expected_H": 0.02693628474542279,
+          "expected_Y": 0.010785434279073674,
+          "net_utility": 0.19886683307782005,
+          "fallback_rate": 0.8845363984860677,
+          "probe_cost": 0.0028759116775064863
+        },
+        "bayes": {
+          "expected_H": 0.02470034525886699,
+          "expected_Y": 0.009817291742535898,
+          "net_utility": 0.19812195047784759,
+          "fallback_rate": 0.8835649456497363,
+          "probe_cost": 0.0014137551461285331
+        },
+        "robust": {
+          "expected_H": 0.023184594493350474,
+          "expected_Y": 0.009202817306767322,
+          "net_utility": 0.19766248154739133,
+          "fallback_rate": 0.8834151570741697,
+          "probe_cost": 0.0008383759136239815
+        },
+        "conservative": {
+          "expected_H": 0.02036271389798784,
+          "expected_Y": 0.008348157642673958,
+          "net_utility": 0.1982178687445798,
+          "fallback_rate": 0.8815424346344374,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.019147950865901056,
+          "expected_Y": 0.008397580243746441,
+          "net_utility": 0.19957827827556757,
+          "fallback_rate": 0.8711378390359968,
+          "probe_cost": 0.003783081409597929
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.004337631360879144,
+            "ci_lo": 0.003398367419061534,
+            "ci_hi": 0.00525321712387837,
+            "se_boot": 0.00047875282911658906,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -9.59182667321784e-05,
+            "ci_lo": -0.001073041969465662,
+            "ci_hi": 0.0009069724945902869,
+            "se_boot": 0.0005142788143455917,
+            "p_rep_signflip": 0.8637840539865034,
+            "p_cluster_signflip": 0.8637840539865034,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      }
+    },
+    "world": {
+      "transported_0.30": {
+        "no_probe": {
+          "expected_H": 0.10842201551424846,
+          "expected_Y": 0.03998536321923074,
+          "net_utility": 0.28656253298823675,
+          "fallback_rate": 0.6087721020366297,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.11347330780595015,
+          "expected_Y": 0.04251185828896425,
+          "net_utility": 0.2864715066779457,
+          "fallback_rate": 0.5849216267470652,
+          "probe_cost": 0.010810361493891653
+        },
+        "static_second": {
+          "expected_H": 0.11688717566000405,
+          "expected_Y": 0.04361165857955242,
+          "net_utility": 0.28505167830687966,
+          "fallback_rate": 0.5812215709625816,
+          "probe_cost": 0.014024407850791084
+        },
+        "static_joint": {
+          "expected_H": 0.12266733404067089,
+          "expected_Y": 0.04634396318718704,
+          "net_utility": 0.2864983740160062,
+          "fallback_rate": 0.5522195485483009,
+          "probe_cost": 0.024559801576762658
+        },
+        "random": {
+          "expected_H": 0.11074547845846028,
+          "expected_Y": 0.041016533520190274,
+          "net_utility": 0.286086956275841,
+          "fallback_rate": 0.5998217715501732,
+          "probe_cost": 0.004444208487121645
+        },
+        "information": {
+          "expected_H": 0.11283973014016704,
+          "expected_Y": 0.042645862639128965,
+          "net_utility": 0.28614213766569874,
+          "fallback_rate": 0.5806701328490109,
+          "probe_cost": 0.014258338412014123
+        },
+        "nominal": {
+          "expected_H": 0.10871046724548311,
+          "expected_Y": 0.04047266161041404,
+          "net_utility": 0.2863746196127861,
+          "fallback_rate": 0.6045223576251213,
+          "probe_cost": 0.003028000095652422
+        },
+        "calibration_first": {
+          "expected_H": 0.11657646600937369,
+          "expected_Y": 0.04343509245677027,
+          "net_utility": 0.2850538744225183,
+          "fallback_rate": 0.5819515353551998,
+          "probe_cost": 0.013204907241367464
+        },
+        "bayes": {
+          "expected_H": 0.10842088663962532,
+          "expected_Y": 0.0404294568714989,
+          "net_utility": 0.2861194767868307,
+          "fallback_rate": 0.6055257179511169,
+          "probe_cost": 0.003675244486464891
+        },
+        "robust": {
+          "expected_H": 0.10805837966149837,
+          "expected_Y": 0.04016751678861319,
+          "net_utility": 0.28623765300867215,
+          "fallback_rate": 0.6077321928394464,
+          "probe_cost": 0.0020208445721936145
+        },
+        "conservative": {
+          "expected_H": 0.10716242409884531,
+          "expected_Y": 0.03964800321557509,
+          "net_utility": 0.2865872756784684,
+          "fallback_rate": 0.6103853916120008,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.08266794300837914,
+          "expected_Y": 0.032371036816627584,
+          "net_utility": 0.2750747513751941,
+          "fallback_rate": 0.6354595230456942,
+          "probe_cost": 0.00631363282913186
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.001258462540780012,
+            "ci_lo": -0.00019056538835368866,
+            "ci_hi": 0.0026669393226475308,
+            "se_boot": 0.0007359574913880188,
+            "p_rep_signflip": 0.10122469382654337,
+            "p_cluster_signflip": 0.10122469382654337,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          },
+          "delta_net": {
+            "mean": -0.00046779889163771696,
+            "ci_lo": -0.0015247342058509615,
+            "ci_hi": 0.0006780006520573684,
+            "se_boot": 0.000569068890717619,
+            "p_rep_signflip": 0.43664083979005247,
+            "p_cluster_signflip": 0.43664083979005247,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.29": {
+        "no_probe": {
+          "expected_H": 0.10969316322190316,
+          "expected_Y": 0.04060910577452496,
+          "net_utility": 0.28686539053801197,
+          "fallback_rate": 0.6114523575306523,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.11635058155950828,
+          "expected_Y": 0.04368872166010799,
+          "net_utility": 0.288854823395404,
+          "fallback_rate": 0.5832381733542669,
+          "probe_cost": 0.010352058979523085
+        },
+        "static_second": {
+          "expected_H": 0.11869310828875437,
+          "expected_Y": 0.04442559475683874,
+          "net_utility": 0.2871634743522648,
+          "fallback_rate": 0.5766416594007802,
+          "probe_cost": 0.013808724215954873
+        },
+        "static_joint": {
+          "expected_H": 0.12428805111342743,
+          "expected_Y": 0.04708575867206216,
+          "net_utility": 0.28828939963260103,
+          "fallback_rate": 0.5595569707925938,
+          "probe_cost": 0.021983778918724113
+        },
+        "random": {
+          "expected_H": 0.11273487222670991,
+          "expected_Y": 0.04188632075686081,
+          "net_utility": 0.28732853709918604,
+          "fallback_rate": 0.598672198438239,
+          "probe_cost": 0.004416190594867109
+        },
+        "information": {
+          "expected_H": 0.11576351077725419,
+          "expected_Y": 0.043810465700812554,
+          "net_utility": 0.2880637110706461,
+          "fallback_rate": 0.5815825201038289,
+          "probe_cost": 0.013333955161915273
+        },
+        "nominal": {
+          "expected_H": 0.11021280074980933,
+          "expected_Y": 0.04119331000352121,
+          "net_utility": 0.2871779462368417,
+          "fallback_rate": 0.606777038032429,
+          "probe_cost": 0.0028347568763696677
+        },
+        "calibration_first": {
+          "expected_H": 0.11976102677471381,
+          "expected_Y": 0.044885102271724826,
+          "net_utility": 0.2876877117660515,
+          "fallback_rate": 0.5840838909476278,
+          "probe_cost": 0.011798624356202754
+        },
+        "bayes": {
+          "expected_H": 0.11018452682143039,
+          "expected_Y": 0.041254700183954,
+          "net_utility": 0.2872907896201212,
+          "fallback_rate": 0.6055552101689812,
+          "probe_cost": 0.003474798841803893
+        },
+        "robust": {
+          "expected_H": 0.10919077623717224,
+          "expected_Y": 0.04070951257751301,
+          "net_utility": 0.2871021745073778,
+          "fallback_rate": 0.607893279072335,
+          "probe_cost": 0.0019552731822340256
+        },
+        "conservative": {
+          "expected_H": 0.10891602440995798,
+          "expected_Y": 0.04043207963801107,
+          "net_utility": 0.28736210052485645,
+          "fallback_rate": 0.6108569695955014,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.09684028804140667,
+          "expected_Y": 0.03764395827726671,
+          "net_utility": 0.29044901011781665,
+          "fallback_rate": 0.5921149189475604,
+          "probe_cost": 0.0064898230795483024
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.0012685024114723943,
+            "ci_lo": -0.00045892540800244677,
+            "ci_hi": 0.002951889360389848,
+            "se_boot": 0.0008848119920629895,
+            "p_rep_signflip": 0.15946013496625844,
+            "p_cluster_signflip": 0.15946013496625844,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          },
+          "delta_net": {
+            "mean": -7.131090473526391e-05,
+            "ci_lo": -0.001339305158497447,
+            "ci_hi": 0.0012245260586158974,
+            "se_boot": 0.0006513251568206134,
+            "p_rep_signflip": 0.9185203699075232,
+            "p_cluster_signflip": 0.9185203699075232,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.20": {
+        "no_probe": {
+          "expected_H": 0.029850368753962617,
+          "expected_Y": 0.011041706483438335,
+          "net_utility": 0.1982214747606244,
+          "fallback_rate": 0.8745280700037126,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.03477340545665898,
+          "expected_Y": 0.013176430911898695,
+          "net_utility": 0.19877029676750163,
+          "fallback_rate": 0.8582990816507523,
+          "probe_cost": 0.006520700795718686
+        },
+        "static_second": {
+          "expected_H": 0.03588387169371236,
+          "expected_Y": 0.013492946101805115,
+          "net_utility": 0.19825254834826256,
+          "fallback_rate": 0.8605533985673466,
+          "probe_cost": 0.006735564910127289
+        },
+        "static_joint": {
+          "expected_H": 0.0382739516962724,
+          "expected_Y": 0.014594409229680992,
+          "net_utility": 0.19895093723554275,
+          "fallback_rate": 0.8566034301976161,
+          "probe_cost": 0.009205430184516103
+        },
+        "random": {
+          "expected_H": 0.03233674098199442,
+          "expected_Y": 0.01206061849623269,
+          "net_utility": 0.19808549170148584,
+          "fallback_rate": 0.8660548836779525,
+          "probe_cost": 0.003477912660739217
+        },
+        "information": {
+          "expected_H": 0.035252974685207106,
+          "expected_Y": 0.01345764001604927,
+          "net_utility": 0.19910889014555377,
+          "fallback_rate": 0.8593400297222178,
+          "probe_cost": 0.007063549375550771
+        },
+        "nominal": {
+          "expected_H": 0.030605614311964676,
+          "expected_Y": 0.01157838093725151,
+          "net_utility": 0.19882510587492003,
+          "fallback_rate": 0.870627133971006,
+          "probe_cost": 0.0016220327585977066
+        },
+        "calibration_first": {
+          "expected_H": 0.0358912768013232,
+          "expected_Y": 0.013533118293136328,
+          "net_utility": 0.19841089870426276,
+          "fallback_rate": 0.861584105442424,
+          "probe_cost": 0.00635967237283549
+        },
+        "bayes": {
+          "expected_H": 0.030047890838407833,
+          "expected_Y": 0.011380389415309488,
+          "net_utility": 0.19850797582109797,
+          "fallback_rate": 0.8696273511379865,
+          "probe_cost": 0.0021412710466303516
+        },
+        "robust": {
+          "expected_H": 0.030103121382614936,
+          "expected_Y": 0.011330280078307711,
+          "net_utility": 0.1990264331258515,
+          "fallback_rate": 0.8705855610688303,
+          "probe_cost": 0.0010611788049258281
+        },
+        "conservative": {
+          "expected_H": 0.029178465441779735,
+          "expected_Y": 0.010881425296297619,
+          "net_utility": 0.19834808118879982,
+          "fallback_rate": 0.8750312327165257,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.02409770002530029,
+          "expected_Y": 0.009975749194079297,
+          "net_utility": 0.20008554034792098,
+          "fallback_rate": 0.8599202172704488,
+          "probe_cost": 0.004100885092047582
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": 0.0008694253966280977,
+            "ci_lo": 6.875384470130192e-05,
+            "ci_hi": 0.0016775021950674802,
+            "se_boot": 0.0004077014762425118,
+            "p_rep_signflip": 0.04323919020244939,
+            "p_cluster_signflip": 0.04323919020244939,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": 0.00015989463229817112,
+            "ci_lo": -0.0006730825608965825,
+            "ci_hi": 0.0010741627620252062,
+            "se_boot": 0.0004478288555543352,
+            "p_rep_signflip": 0.7398150462384404,
+            "p_cluster_signflip": 0.7398150462384404,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      }
+    },
+    "instructions": {
+      "transported_0.30": {
+        "no_probe": {
+          "expected_H": 0.1191407442779084,
+          "expected_Y": 0.047042412346652684,
+          "net_utility": 0.32407635157691933,
+          "fallback_rate": 0.531096749842952,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.12407975745803648,
+          "expected_Y": 0.049840784306794284,
+          "net_utility": 0.32946558865058123,
+          "fallback_rate": 0.4964806569941177,
+          "probe_cost": 0.010810361493891653
+        },
+        "static_second": {
+          "expected_H": 0.1234110698001672,
+          "expected_Y": 0.049284984273402464,
+          "net_utility": 0.3211320869347295,
+          "fallback_rate": 0.5098930920552733,
+          "probe_cost": 0.014024407850791084
+        },
+        "static_joint": {
+          "expected_H": 0.1301412606318128,
+          "expected_Y": 0.052693705096606716,
+          "net_utility": 0.3283605293769276,
+          "fallback_rate": 0.4698443113543802,
+          "probe_cost": 0.024559801576762658
+        },
+        "random": {
+          "expected_H": 0.12113435065030666,
+          "expected_Y": 0.04807882194678825,
+          "net_utility": 0.3250524216921507,
+          "fallback_rate": 0.5195886748304843,
+          "probe_cost": 0.004463940166489737
+        },
+        "information": {
+          "expected_H": 0.1212942572464138,
+          "expected_Y": 0.04913752831125992,
+          "net_utility": 0.3268419859707593,
+          "fallback_rate": 0.4968340600162814,
+          "probe_cost": 0.014826589783940646
+        },
+        "nominal": {
+          "expected_H": 0.1184748469363279,
+          "expected_Y": 0.04750905576591402,
+          "net_utility": 0.3285835572888868,
+          "fallback_rate": 0.5174735886649592,
+          "probe_cost": 0.003055213767645849
+        },
+        "calibration_first": {
+          "expected_H": 0.12466228591203307,
+          "expected_Y": 0.05002082266998675,
+          "net_utility": 0.3270108762425246,
+          "fallback_rate": 0.4970494450840678,
+          "probe_cost": 0.013157264497019969
+        },
+        "bayes": {
+          "expected_H": 0.1172587190683238,
+          "expected_Y": 0.04712777277900369,
+          "net_utility": 0.3277223122743911,
+          "fallback_rate": 0.519445682724734,
+          "probe_cost": 0.0036862031986375815
+        },
+        "robust": {
+          "expected_H": 0.11774008903772049,
+          "expected_Y": 0.047095766432840414,
+          "net_utility": 0.32714766343163615,
+          "fallback_rate": 0.5229183255360936,
+          "probe_cost": 0.002064604276079324
+        },
+        "conservative": {
+          "expected_H": 0.11822264011488069,
+          "expected_Y": 0.04675897548244518,
+          "net_utility": 0.3234926817486348,
+          "fallback_rate": 0.5340999964990283,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.1031856843493695,
+          "expected_Y": 0.0422777869825507,
+          "net_utility": 0.31462202392371963,
+          "fallback_rate": 0.5474634479439102,
+          "probe_cost": 0.007118119868049406
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.0009639210465568939,
+            "ci_lo": -0.0025323717209557446,
+            "ci_hi": 0.0006365691905963073,
+            "se_boot": 0.0008064544412975361,
+            "p_rep_signflip": 0.2459385153711572,
+            "p_cluster_signflip": 0.2459385153711572,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          },
+          "delta_net": {
+            "mean": 0.004229630525756225,
+            "ci_lo": 0.0020584196757338874,
+            "ci_hi": 0.006507266212210942,
+            "se_boot": 0.0011350620123047868,
+            "p_rep_signflip": 0.0014996250937265683,
+            "p_cluster_signflip": 0.0014996250937265683,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          }
+        }
+      },
+      "matched_0.29": {
+        "no_probe": {
+          "expected_H": 0.1020722786537756,
+          "expected_Y": 0.04020436657548283,
+          "net_utility": 0.3015204186677113,
+          "fallback_rate": 0.5908151560399668,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.10393774735508166,
+          "expected_Y": 0.04160608211698119,
+          "net_utility": 0.30290467654970205,
+          "fallback_rate": 0.5652363110376156,
+          "probe_cost": 0.010358481556588368
+        },
+        "static_second": {
+          "expected_H": 0.11014667409124437,
+          "expected_Y": 0.04387165583101735,
+          "net_utility": 0.3028689878581067,
+          "fallback_rate": 0.5620280276957141,
+          "probe_cost": 0.01272456365442447
+        },
+        "static_joint": {
+          "expected_H": 0.10982889111034475,
+          "expected_Y": 0.04433612841911447,
+          "net_utility": 0.30210559554720146,
+          "fallback_rate": 0.5443127199204164,
+          "probe_cost": 0.022048987893062998
+        },
+        "random": {
+          "expected_H": 0.10324037756483888,
+          "expected_Y": 0.040825621839074316,
+          "net_utility": 0.3019229528943915,
+          "fallback_rate": 0.5800641503350197,
+          "probe_cost": 0.0043453706673718985
+        },
+        "information": {
+          "expected_H": 0.10387811545262231,
+          "expected_Y": 0.041951861151500736,
+          "net_utility": 0.30349348399242104,
+          "fallback_rate": 0.5577227888202155,
+          "probe_cost": 0.014166722173320491
+        },
+        "nominal": {
+          "expected_H": 0.09735650239885035,
+          "expected_Y": 0.03886879161064308,
+          "net_utility": 0.30128068671956354,
+          "fallback_rate": 0.5865502316737647,
+          "probe_cost": 0.002928327348134024
+        },
+        "calibration_first": {
+          "expected_H": 0.10537623660809246,
+          "expected_Y": 0.04215274109930215,
+          "net_utility": 0.301803001388284,
+          "fallback_rate": 0.5646427563038113,
+          "probe_cost": 0.01234366620544818
+        },
+        "bayes": {
+          "expected_H": 0.0972180774535146,
+          "expected_Y": 0.03895032148531885,
+          "net_utility": 0.3017489281807662,
+          "fallback_rate": 0.5849164922799182,
+          "probe_cost": 0.0036118801066882533
+        },
+        "robust": {
+          "expected_H": 0.09831818504648751,
+          "expected_Y": 0.03915666423347645,
+          "net_utility": 0.30175210613060255,
+          "fallback_rate": 0.5865793935744333,
+          "probe_cost": 0.0019444766982395394
+        },
+        "conservative": {
+          "expected_H": 0.10195416164135608,
+          "expected_Y": 0.04019900043812061,
+          "net_utility": 0.3021257029510538,
+          "fallback_rate": 0.5910006896318112,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.0945496061520053,
+          "expected_Y": 0.03857598265389414,
+          "net_utility": 0.3021139017258026,
+          "fallback_rate": 0.5774345309535738,
+          "probe_cost": 0.006870362696255194
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.004736084187841478,
+            "ci_lo": -0.006135749866214311,
+            "ci_hi": -0.0032587344209732876,
+            "se_boot": 0.0007375029687971895,
+            "p_rep_signflip": 0.00024993751562109475,
+            "p_cluster_signflip": 0.00024993751562109475,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.0003767747702875055,
+            "ci_lo": -0.001738880403411723,
+            "ci_hi": 0.0009557473973891612,
+            "se_boot": 0.0006934005447186387,
+            "p_rep_signflip": 0.6033491627093227,
+            "p_cluster_signflip": 0.6033491627093227,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      },
+      "matched_0.20": {
+        "no_probe": {
+          "expected_H": 0.028321069454907456,
+          "expected_Y": 0.011214732208662596,
+          "net_utility": 0.20393586697719002,
+          "fallback_rate": 0.8638097512653666,
+          "probe_cost": 0.0
+        },
+        "static_first": {
+          "expected_H": 0.030843866140113252,
+          "expected_Y": 0.012539743169501991,
+          "net_utility": 0.2042323247166298,
+          "fallback_rate": 0.8505939073557272,
+          "probe_cost": 0.006207978519727087
+        },
+        "static_second": {
+          "expected_H": 0.033254115117474864,
+          "expected_Y": 0.013326205687639961,
+          "net_utility": 0.2034720653621826,
+          "fallback_rate": 0.8604416751719197,
+          "probe_cost": 0.005538972183521987
+        },
+        "static_joint": {
+          "expected_H": 0.03346743687966661,
+          "expected_Y": 0.013652979208429963,
+          "net_utility": 0.2035754225218911,
+          "fallback_rate": 0.8530709449683946,
+          "probe_cost": 0.008830636964995989
+        },
+        "random": {
+          "expected_H": 0.03000961660041998,
+          "expected_Y": 0.01195277876295344,
+          "net_utility": 0.20366320317375322,
+          "fallback_rate": 0.8592994492427687,
+          "probe_cost": 0.003197384073198901
+        },
+        "information": {
+          "expected_H": 0.03127830686832513,
+          "expected_Y": 0.012819102335953483,
+          "net_utility": 0.20444711057128606,
+          "fallback_rate": 0.8517384770517263,
+          "probe_cost": 0.007385159990891516
+        },
+        "nominal": {
+          "expected_H": 0.02613735903893927,
+          "expected_Y": 0.010668343641346494,
+          "net_utility": 0.2032483457846277,
+          "fallback_rate": 0.8623023157734854,
+          "probe_cost": 0.0016688443001723263
+        },
+        "calibration_first": {
+          "expected_H": 0.031513951100164445,
+          "expected_Y": 0.012787873993554959,
+          "net_utility": 0.2037943075283007,
+          "fallback_rate": 0.8527973649910285,
+          "probe_cost": 0.007185183184165784
+        },
+        "bayes": {
+          "expected_H": 0.026463734097895875,
+          "expected_Y": 0.010903201454164077,
+          "net_utility": 0.20432137797658004,
+          "fallback_rate": 0.8580577181051318,
+          "probe_cost": 0.002241831060615016
+        },
+        "robust": {
+          "expected_H": 0.026116953935137126,
+          "expected_Y": 0.010610588712055582,
+          "net_utility": 0.20327765598938527,
+          "fallback_rate": 0.8627423873358271,
+          "probe_cost": 0.001097064259333922
+        },
+        "conservative": {
+          "expected_H": 0.028474219609626247,
+          "expected_Y": 0.011358205039407328,
+          "net_utility": 0.20457473134567314,
+          "fallback_rate": 0.862332395138184,
+          "probe_cost": 0.0
+        },
+        "law_aware": {
+          "expected_H": 0.026086149335717387,
+          "expected_Y": 0.010975504745143642,
+          "net_utility": 0.20358307535255343,
+          "fallback_rate": 0.8576970107140607,
+          "probe_cost": 0.0037869548886120133
+        },
+        "bayes_minus_conservative": {
+          "delta_H": {
+            "mean": -0.0020104855117303675,
+            "ci_lo": -0.002941544062552566,
+            "ci_hi": -0.0010377382548693635,
+            "se_boot": 0.0004818477823529013,
+            "p_rep_signflip": 0.0012496875781054736,
+            "p_cluster_signflip": 0.0012496875781054736,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": true
+          },
+          "delta_net": {
+            "mean": -0.0002533533690931133,
+            "ci_lo": -0.0016596331725924791,
+            "ci_hi": 0.001120495865086256,
+            "se_boot": 0.0007084914790894164,
+            "p_rep_signflip": 0.725568607848038,
+            "p_cluster_signflip": 0.725568607848038,
+            "n_replicates": 32,
+            "n_clusters": 1,
+            "ci_excludes_zero": false
+          }
+        }
+      }
+    }
+  },
+  "primary_P4": {
+    "mean": 0.006592115380003875,
+    "ci_lo": 0.005030395021461621,
+    "ci_hi": 0.00811709433150301,
+    "se_boot": 0.0007682410283865796,
+    "p_rep_signflip": 0.00024993751562109475,
+    "p_cluster_signflip": 0.00024993751562109475,
+    "n_replicates": 32,
+    "n_clusters": 256,
+    "ci_excludes_zero": true,
+    "utility_difference": -0.002607225148940807,
+    "utility_ci": [
+      -0.0038645584839391576,
+      -0.0013994419015892284
+    ],
+    "reachable_counts": {
+      "bayes": 32,
+      "conservative": 32
+    },
+    "utility_equivalent_within_018": true
+  },
+  "anytime_valid_eprocess_audit": {
+    "H0_nominal_0.88": {
+      "true_rate": 0.88,
+      "alarm_rate_128": 0.0,
+      "mean_alarm_time_given_detected": NaN,
+      "detection_by_horizon": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.0,
+        "64": 0.0,
+        "128": 0.0
+      }
+    },
+    "H0_reversed_0.18": {
+      "true_rate": 0.18,
+      "alarm_rate_128": 0.001,
+      "mean_alarm_time_given_detected": 95.0,
+      "detection_by_horizon": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.0,
+        "64": 0.0,
+        "128": 0.001
+      }
+    },
+    "M_open_KCD_blindspot_0.53": {
+      "true_rate": 0.53,
+      "alarm_rate_128": 1.0,
+      "mean_alarm_time_given_detected": 42.157,
+      "detection_by_horizon": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.077,
+        "64": 0.965,
+        "128": 1.0
+      }
+    },
+    "M_open_excluded_mixed_0.46": {
+      "true_rate": 0.46,
+      "alarm_rate_128": 1.0,
+      "mean_alarm_time_given_detected": 48.06,
+      "detection_by_horizon": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.06,
+        "64": 0.859,
+        "128": 1.0
+      }
+    },
+    "M_open_mild_degradation_0.72": {
+      "true_rate": 0.72,
+      "alarm_rate_128": 0.615,
+      "mean_alarm_time_given_detected": 85.04065040650407,
+      "detection_by_horizon": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.003,
+        "64": 0.148,
+        "128": 0.615
+      }
+    }
+  },
+  "compact_finite_ared_check": {
+    "nominal_observe_only": {
+      "L_q_norm": 0.15,
+      "L_q_flip": 0.95,
+      "L_inf_minimax": 0.95,
+      "L_beta_0.1": 0.5579978675764463,
+      "L_beta_1.0": 0.6279534853878324,
+      "L_beta_5.0": 0.8150005494715729,
+      "L_beta_20.0": 0.9153426465987611,
+      "mc_m2_lse_expected_beta5": 0.6825002747357864,
+      "mc_m2_downward_bias_beta5": -0.1325002747357864
+    },
+    "calibrate_then_observe": {
+      "L_q_norm": 0.28,
+      "L_q_flip": 0.28,
+      "L_inf_minimax": 0.28,
+      "L_beta_0.1": 0.28,
+      "L_beta_1.0": 0.28,
+      "L_beta_5.0": 0.28,
+      "L_beta_20.0": 0.28,
+      "mc_m2_lse_expected_beta5": 0.28,
+      "mc_m2_downward_bias_beta5": 0.0
+    },
+    "conservative_no_probe": {
+      "L_q_norm": 0.5,
+      "L_q_flip": 0.5,
+      "L_inf_minimax": 0.5,
+      "L_beta_0.1": 0.5,
+      "L_beta_1.0": 0.5,
+      "L_beta_5.0": 0.5,
+      "L_beta_20.0": 0.5,
+      "mc_m2_lse_expected_beta5": 0.5,
+      "mc_m2_downward_bias_beta5": 0.0
+    },
+    "m_open_adversarial_loss": {
+      "calibrate_then_observe": 0.92,
+      "conservative_no_probe": 0.5
+    }
+  }
+}

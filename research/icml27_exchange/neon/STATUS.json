@@ -1,8 +1,8 @@
 {
   "campaign": "ICML27-LH001",
-  "role": "Neon (Independent Methodological & Literature Audit — shared-repo dependency disclosed)",
-  "latest": "research/icml27_exchange/neon/reviews/NEON-0002.json",
+  "role": "Gemini Neon (Independent Scientific Review Engineer — RADAR-005 audit pending on radar-005 branch)",
+  "latest": "research/icml27_exchange/neon/reviews/NEON-0003.json",
   "radar_base_commit": "a2dc9ce886e05587addfaf52b08af927b3ccb60d",
   "config_sha256_verified": "11a2266dca64fed58e01c92be5925e048443ebcd8718a89372ccf85c926dc7e9",
-  "status": "freeze_audited_approved_with_disclosures"
+  "status": "neon_ea007f_preserved_ready_for_radar005_review"
 }

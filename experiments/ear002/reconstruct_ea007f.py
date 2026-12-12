@@ -9,7 +9,10 @@ It does NOT constitute independent external replication on new human data.
 from __future__ import annotations
 
 import json
+import os
 import shutil
+import subprocess
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -26,10 +29,6 @@ from experiments.ear002.run_ea007f import (
     OUT_ROOT,
     analyze_prospective_family,
     load_cfg,
-    run_study_f1_coinflip,
-    run_study_f1_ljer,
-    run_study_f2,
-    run_study_f3,
     sha256_file,
 )
 
@@ -68,11 +67,24 @@ def main() -> None:
     ref_ared = verify_finite_ared_objective()
     checks.append(_compare_scalar("F3_ared_mc_bias_beta5", orig_f3["compact_finite_ared_check"]["nominal_observe_only"]["mc_m2_downward_bias_beta5"], ref_ared["nominal_observe_only"]["mc_m2_downward_bias_beta5"]))
 
-    # 2. Re-run ALL FOUR frozen prospective studies into clean directory from scratch
-    run_study_f1_coinflip(cfg, recon_dir)
-    run_study_f1_ljer(cfg, recon_dir)
-    run_study_f2(cfg, recon_dir)
-    run_study_f3(cfg, recon_dir)
+    # 2. Re-run f1, f2, f3 in parallel isolated subprocesses with OMP_NUM_THREADS=1 for fast deterministic replay
+    env = os.environ.copy()
+    env.update({"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"})
+    procs = {}
+    for stage in ("f1", "f2", "f3"):
+        sdir = recon_dir / f"stage_{stage}"
+        sdir.mkdir(parents=True, exist_ok=True)
+        procs[stage] = subprocess.Popen(
+            [sys.executable, "-W", "ignore", "-m", "experiments.ear002.run_ea007f", stage, "--out", str(sdir)],
+            env=env,
+        )
+    for stage, proc in procs.items():
+        if proc.wait() != 0:
+            raise RuntimeError(f"Reconstruction stage {stage} failed with exit code {proc.returncode}")
+        for p in (recon_dir / f"stage_{stage}").iterdir():
+            if p.name != "resources.json":
+                shutil.move(str(p), str(recon_dir / p.name))
+
     recon_summary = analyze_prospective_family(recon_dir)
 
     for pid in ("P1", "P2", "P3", "P4"):
@@ -82,6 +94,17 @@ def main() -> None:
         checks.append(_compare_scalar(f"{pid}_ci_lo", o["ci_lo"], r["ci_lo"]))
         checks.append(_compare_scalar(f"{pid}_ci_hi", o["ci_hi"], r["ci_hi"]))
         checks.append(_compare_scalar(f"{pid}_holm_p", o["holm_p"], r["holm_p"]))
+
+    for fname, key in [
+        ("f1_coinflip_p1_matrix.npz", "p1_diff_matrix"),
+        ("f2_p2_vector.npz", "p2_diff_vec"),
+        ("f1_ljer_p3_matrix.npz", "p3_nll_diff_matrix"),
+        ("f3_p4_matrix.npz", "p4_fit_diff_h"),
+        ("f3_p4_matrix.npz", "p4_fit_diff_net"),
+    ]:
+        a = np.load(OUT_ROOT / fname)[key]
+        b = np.load(recon_dir / fname)[key]
+        checks.append(_compare_scalar(f"npz_{fname}_{key}_max_diff", 0.0, float(np.max(np.abs(a - b)))))
 
     # 3. Verify e-process audit deterministic match on KCD blindspot
     rng_ep = np.random.default_rng(int(cfg["study_f3_operational"]["base_seed"]) + 77000)

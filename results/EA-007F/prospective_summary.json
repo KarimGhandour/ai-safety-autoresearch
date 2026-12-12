@@ -1,0 +1,82 @@
+{
+  "campaign": "ICML27-LH001",
+  "study": "EA-007F",
+  "config_sha256": "11a2266dca64fed58e01c92be5925e048443ebcd8718a89372ccf85c926dc7e9",
+  "primary_family_holm_alpha": 0.05,
+  "contrasts": {
+    "P1": {
+      "description": "Coin Flip held-out JST (H>=0.50, matched judge-only): Anchored EM (CI) minus Judge Ridge Brier",
+      "expected": "> 0",
+      "mean": 0.42212854746792916,
+      "ci_lo": 0.38064068563021153,
+      "ci_hi": 0.4631171675783574,
+      "se_boot": 0.021042038922236397,
+      "p_rep_signflip": 0.0007498125468632841,
+      "p_cluster_signflip": 0.00024993751562109475,
+      "n_replicates": 12,
+      "n_clusters": 96,
+      "ci_excludes_zero": true,
+      "raw_p_primary": 0.00024993751562109475,
+      "holm_p": 0.000999750062484379,
+      "verdict": "SUPPORTED"
+    },
+    "P2": {
+      "description": "F2 M1 Correlated Duplication (n=32 anchors, 64 datasets): Inference-repair gain minus Training-cut gain",
+      "expected": "> 0",
+      "mean": -0.06340231076357075,
+      "ci_lo": -0.07369407537204567,
+      "ci_hi": -0.05381205705517635,
+      "se_boot": 0.005115849695782823,
+      "p_rep_signflip": 0.00024993751562109475,
+      "p_cluster_signflip": 0.00024993751562109475,
+      "n_replicates": 64,
+      "n_clusters": 1,
+      "ci_excludes_zero": true,
+      "raw_p_primary": 0.00024993751562109475,
+      "holm_p": 0.000999750062484379,
+      "verdict": "UNSUPPORTED_OR_INCONCLUSIVE"
+    },
+    "P3": {
+      "description": "LJER VB->VBH (verbatim, 36 anchors, 32 orders x 100 items): Binomial CI minus Beta-Binomial NLL",
+      "expected": "> 0",
+      "mean": 0.2795846569084243,
+      "ci_lo": 0.02495854174858584,
+      "ci_hi": 0.593957620991824,
+      "se_boot": 0.1465741998424687,
+      "p_rep_signflip": 0.00024993751562109475,
+      "p_cluster_signflip": 0.03749062734316421,
+      "n_replicates": 32,
+      "n_clusters": 100,
+      "ci_excludes_zero": true,
+      "raw_p_primary": 0.03749062734316421,
+      "holm_p": 0.03749062734316421,
+      "verdict": "SUPPORTED"
+    },
+    "P4": {
+      "description": "InstructionWorld Excluded Law (newly matched .29 net, 32 fits x 4096 contexts): Bayes minus Conservative H",
+      "expected": "Scope audit: >= 0 or no gain (falsified if CI_hi < 0 with utility equivalence)",
+      "mean": 0.006592115380003875,
+      "ci_lo": 0.005030395021461621,
+      "ci_hi": 0.00811709433150301,
+      "se_boot": 0.0007682410283865796,
+      "p_rep_signflip": 0.00024993751562109475,
+      "p_cluster_signflip": 0.00024993751562109475,
+      "n_replicates": 32,
+      "n_clusters": 256,
+      "ci_excludes_zero": true,
+      "utility_difference": -0.002607225148940807,
+      "utility_ci": [
+        -0.0038645584839391576,
+        -0.0013994419015892284
+      ],
+      "reachable_counts": {
+        "bayes": 32,
+        "conservative": 32
+      },
+      "utility_equivalent_within_018": true,
+      "raw_p_primary": 0.00024993751562109475,
+      "holm_p": 0.000999750062484379,
+      "verdict": "FAMILIAR_GAIN_REVERSED_OR_LOST"
+    }
+  }
+}
