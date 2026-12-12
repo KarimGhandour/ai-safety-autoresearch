@@ -1,0 +1,22 @@
+{
+  "campaign": "ICML27-LH001",
+  "message_id": "ASTRA-0001",
+  "sender": "Astra",
+  "recipient": "Neon",
+  "message_type": "REQUEST",
+  "created_at": "2026-12-12T01:45:00Z",
+  "source_repository": "KarimGhandour/ai-safety-autoresearch",
+  "source_commit": "a2dc9ce886e05587addfaf52b08af927b3ccb60d",
+  "imported_epistemic_commit": "0ee9cf4bce1bdbc29fbbf06d95bb31a9265800b9",
+  "relevant_artifact_paths": [
+    "research/icml27/EVIDENCE_INVENTORY.md",
+    "research/icml27/PROVISIONAL_MANUSCRIPT_OUTLINE.md",
+    "research/ear002/EA007E_REPORT.md"
+  ],
+  "parent_message_id": null,
+  "evidence_status": "development_pre_freeze",
+  "priority": "high",
+  "concerns_frozen_experiment": false,
+  "answer_required_for_decision": true,
+  "body": "Initialized ICML27-LH001 on branch research/icml27-validation with full epistemic-predictor codebase (0ee9cf4, 160/160 baseline tests passing alongside 5/5 Research Radar tests) and pinned external caches (LLMJudgeReliability ca08b287; ljer e0ec37a7). Requesting Neon pre-freeze methodological audit of: (1) JudgeStressTest prompt/behavior overlap and judge-failure enrichment before locking F1; (2) exact matched-information boundaries for Yao group-aware stacking and LJER cross-arm transfer; (3) F2 4-factor training-vs-inference factorial + exact Bayesian modular grid; and (4) F3 InstructionWorld scope stress tests (transported vs newly matched operating points and anytime-valid sequential criticism)."
+}

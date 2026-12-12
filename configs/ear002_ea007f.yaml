@@ -1,0 +1,93 @@
+campaign: ICML27-LH001
+study: EA-007F
+freeze_date: "2026-12-12"
+epistemic_base_commit: "0ee9cf4bce1bdbc29fbbf06d95bb31a9265800b9"
+radar_base_commit: "a2dc9ce886e05587addfaf52b08af927b3ccb60d"
+external_datasets:
+  llm_judge_reliability_commit: "ca08b287afc57381d657d649eff50273cf80bb10"
+  a_coinflip_sha256: "9a14155ecca058264fbce0ec1b53277d46d6cc37578aac82796ba942a0c95aed"
+  jst_sha256: "a09b17d1aae29231bd41f4e7c8b9d083698443cc0c0cb4398409ced73c39c13b"
+  ljer_commit: "e0ec37a71768f4d5deefa76188e2ea62ae1eb2ca"
+
+study_f1_coinflip:
+  n_orders: 12
+  n_prompt_folds: 5
+  n_anchors_per_fold: 386
+  base_seed: 9101000
+  bootstrap_seed: 9109001
+  n_boot: 4000
+  targets: ["ge_050", "ge_075", "ordinal_5", "ordered_3"]
+  primary_contrast_p1:
+    left: "anchored_em_ci"
+    right: "judge_ridge"
+    slice: "heldout_jst_prompt_disjoint"
+    target: "ge_050"
+    metric: "prompt_weighted_brier"
+    expected_direction: "positive"
+
+study_f1_ljer:
+  n_orders: 32
+  n_anchors_vb: 36
+  base_seed: 9102000
+  bootstrap_seed: 9109003
+  n_boot: 4000
+  arms: ["verbatim", "difficulty", "noref"]
+  primary_contrast_p3:
+    left: "ljer_binom_ci_latent"
+    right: "ljer_betabinom_overdispersed_latent"
+    train_split: "VB"
+    eval_split: "VBH"
+    arm: "verbatim"
+    metric: "item_nll_1e6"
+    expected_direction: "positive"
+
+study_f2_factorial:
+  n_replicates: 64
+  n_train: 400
+  n_test: 800
+  base_seed: 9103000
+  bootstrap_seed: 9109002
+  n_boot: 4000
+  anchor_budgets: [12, 32, 128]
+  contaminated_anchor_frac: 0.25
+  mechanisms: ["M0_clean_ci", "M1_correlated_dup", "M2_group_hetero", "M3_info_missing", "M4_misaligned", "M5_combined"]
+  primary_contrast_p2:
+    mechanism: "M1_correlated_dup"
+    anchor_budget: 32
+    left: "inference_correction_gain_cut_ci_minus_cut_dep"
+    right: "training_cut_gain_full_ci_minus_cut_ci"
+    metric: "brier_reduction_difference"
+    expected_direction: "positive"
+
+study_f3_operational:
+  n_paired_fits: 32
+  n_train_contexts: 2400
+  n_calib_contexts: 2400
+  n_eval_contexts: 4096
+  base_seed: 9104000
+  bootstrap_seed: 9109004
+  n_boot: 4000
+  utility_targets: [0.20, 0.29, 0.30, 0.36]
+  utility_equivalence_margin: 0.018
+  cap_grid: [0.06, 0.08, 0.10, 0.12, 0.14, 0.16, 0.18, 0.20, 0.23, 0.26, 0.30, 0.36, 0.44, 0.55, 0.70, 1.00]
+  probe_costs: [0.0, 0.011, 0.015, 0.026]
+  verify_cost: 0.010
+  information_price: 0.06
+  regimes: ["main", "sensor", "dependent", "excluded", "world", "instructions"]
+  eprocess_alpha: 0.05
+  eprocess_n_streams: 1000
+  eprocess_horizon: 128
+  primary_contrast_p4:
+    regime: "excluded"
+    utility_target: 0.29
+    operating_mode: "newly_matched"
+    left: "bayes"
+    right: "conservative"
+    metric: "expected_H"
+    expected_direction: "non_negative_or_reversal"
+
+multiplicity:
+  method: "holm_bonferroni"
+  family_size: 4
+  alpha: 0.05
+  decision_rule: "Confirmed iff Holm-adjusted p < 0.05 AND crossed/clustered 95% CI excludes zero in predicted direction AND utility/validity gates hold."

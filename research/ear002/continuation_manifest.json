@@ -1,0 +1,130 @@
+{
+  "campaign": "EAR002-EA007E-001",
+  "phase": "Frozen studies complete, literature verification limited",
+  "branch": "research/ear-002-epistemic-control",
+  "starting_commit": "0b9473d015a7934738725c08e933afdd42fe896c",
+  "development_commit": "a3d2048a3bdb6a48755cdb599e0a42b96907e3f1",
+  "prospective_protocol_commit": "7fd0d7d74d829f02e9548fc2c5d0f0ebe8d7ac79",
+  "evidence_checkpoint_commit": "4d509d658884464415bdf7f7886568cdb5f8c533",
+  "analysis_commit": "c0168deadbb26b6b57b43aae8ee944e3bdb0dffd",
+  "supplement_revision": "9922c3108616474c4ceb3eadcde666026b0d2cbe",
+  "publication_revision": "b601787810d3a11d48f52ca01105f50259a6e0fa",
+  "frozen_release": {
+    "tag": "confirmatory-v3-release",
+    "commit": "34f23edbad610d13c41d1e7d0c85c4ecf42b672f"
+  },
+  "last_valid_checkpoint": "b601787810d3a11d48f52ca01105f50259a6e0fa",
+  "completed": [
+    "D4 historical replay",
+    "E1 independent item panel and bridge",
+    "E2 criticism and responses",
+    "E3 CUBE extension and fresh D3 confirmation",
+    "Exploratory ablations",
+    "Exact clean reconstruction and figures",
+    "160 regression tests"
+  ],
+  "pending": [
+    "Primary ARED text and released implementation verification",
+    "LJER bibliographic mapping and data terms",
+    "Original score coding and inclusion of ties",
+    "Current conference requirements"
+  ],
+  "next_command": "No follow-up authorized. See research/ear002/EA007E_REPORT.md section M for exact reproduction commands.",
+  "reanalysis_command": "python -m experiments.ear002.analyze_ea007e \"$ratings\" \"$out\"",
+  "reconstruction_instructions": "Use detached 7fd0d7d for raw runs in fresh output. Score with publication checkout and compare using experiments.ear002.reconstruct_ea007e. Never replace D or E prospective data. No locked evaluation.",
+  "required_artifacts": [
+    "research/ear002/EA007E1_REPORT.md",
+    "research/ear002/EA007E2_REPORT.md",
+    "research/ear002/EA007E3_REPORT.md",
+    "research/ear002/EA007E_BENCHMARK_CARDS.md",
+    "research/ear002/EA007E_DATASET_RECONCILIATION.md",
+    "research/ear002/EA007E_FAILURE_ATLAS.md",
+    "research/ear002/EA007E_LITERATURE.md",
+    "research/ear002/EA007E_MANUSCRIPT_EVIDENCE.md",
+    "research/ear002/EA007E_MATHEMATICAL_FRAMEWORK.md",
+    "research/ear002/EA007E_PROTOCOL.md",
+    "research/ear002/EA007E_REPORT.md"
+  ],
+  "seed_namespaces": {
+    "development": 8110000,
+    "prospective": 8310000,
+    "statistics": 8510000,
+    "exploratory": [
+      8610000,
+      8620000,
+      8630000,
+      8640000,
+      8650000
+    ]
+  },
+  "config_and_environment_hashes": {
+    "configs/ear002_ea007e.yaml": "84c6863303a57f2ea6b405cd98ecad28b7cbff344897d2caadd08ae3e7c34d9f",
+    "configs/ear002_ea007d.yaml": "50e3745f99ead4160904c1d930be8e18b7ce5e1175161cc8ee67cdc20988af7a",
+    "uv.lock": "b9166df1b6145abcb77f29e0255d792e6f19eec3984dcb98bfa73be59edb1e5d"
+  },
+  "prospective_protocol_sha256": {
+    "criticism": "e7379c38c584abcdb5fc2f9876e6934fa118b78e9ff95e0d9de58fc781b2e979",
+    "cube": "8efa2863e3a63213df4363626511c2c9e4f65a6e9127d861351a587107eab80f",
+    "measurement": "18fb0eb46c01a24a6702e99f14ab13c75a326f9d335e9601a867d2c1a6835d6f",
+    "transfer": "feda306f56b7e078bfa08e1a266a916c64422e3cbf97889e7d4637fedcbabd11"
+  },
+  "summary_and_docs_sha256": {
+    "research/ear002/EA007E1_REPORT.md": "1c4eee0303c1d9bce52b82ac73a1a44f75369193c60803140711d69489201a5f",
+    "research/ear002/EA007E2_REPORT.md": "f382c49ebff14b65b30288550e5f51a815fc25c463b96ecaa672a0c3fc02e86d",
+    "research/ear002/EA007E3_REPORT.md": "718bbbcf80c3f0d3eb2f31ac30cdd83df639c0bea8447b444f76a958250c44b9",
+    "research/ear002/EA007E_BENCHMARK_CARDS.md": "815d55422c3c401c630fc7e8760fff378b0fe9d721be072bb7373ddf2d696316",
+    "research/ear002/EA007E_DATASET_RECONCILIATION.md": "9bf79794ee45cb4cdb885c46c5ab303fe4724d659872710d0eca802ead6f74c3",
+    "research/ear002/EA007E_FAILURE_ATLAS.md": "4678fd39bb8353761931cfea3c5ffb598aa775a6316f38a3b36938a4baa43fbc",
+    "research/ear002/EA007E_LITERATURE.md": "c1229d5b986cf39ce189488c3bb17b7491f85ae9d03e1e8ac0d4fde9a3aaaaa1",
+    "research/ear002/EA007E_MANUSCRIPT_EVIDENCE.md": "b66b8a7d1eda89bc0ea34374e38083b251e7478cfc4b0a497a0e99d816d5d220",
+    "research/ear002/EA007E_MATHEMATICAL_FRAMEWORK.md": "0e053070b82195b8c3d9bd2edc520fa61ea493e286d8851392c652271c31aa02",
+    "research/ear002/EA007E_PROTOCOL.md": "91cbdf624735a6b45a380edad740bfc74463ee07c4414f8b9d1a0144f6f2c0f2",
+    "research/ear002/EA007E_REPORT.md": "80c0d6959cf923407204d620be3f9065b0c41cb8730738dab98a086aed51df3d",
+    "results/EAR-002/ea007e/prospective/statistics.json": "7b7bd5c7065d91224937a5e63c47816a307f25860d4e094883301277318de1ca",
+    "results/EAR-002/ea007e/reconstruction.json": "bfed028b38d4ac2a00e454991765a781d864e633c14498bc2ddbc57dc340397c",
+    "results/EAR-002/ea007e/figures/manifest.json": "3b0f28ae02f8c2f579f39e0f2f539edacf5c9811688d833e8fd36b91faa3800c",
+    "results/EAR-002/ea007e/access.npz": "a78d5a4910ba2220bc9f176525a0c8732baf46b9daf1ffb8c544c751522daa54",
+    "results/EAR-002/ea007e/acquisition.npz": "90029de6c0bdfb8c3c0802100088265adc43c4671d175dd6b42ae7f8e0a507a3",
+    "results/EAR-002/ea007e/factorial.npz": "03cece322c87dce46fdb8db315afec07166dc40afb115739d4e45ae00d269c72",
+    "results/EAR-002/ea007e/access.json": "31ebfb68560edb9a9f014dfc86d09215467d827f154f4a2bfd0b2b4bbb1d28a1",
+    "results/EAR-002/ea007e/controls.json": "c77575da46c807e1314ee57e94462c31451f49f565c13341adb9536f5b45af9e"
+  },
+  "raw_hash_manifest": "results/EAR-002/ea007e/reconstruction.json",
+  "external_dataset": {
+    "historical": "9a14155ecca058264fbce0ec1b53277d46d6cc37578aac82796ba942a0c95aed",
+    "LJER": "08114df3b0f712ee8e56e6e31ef95ebdca4cf68903904d9261194a1089e5d9bd",
+    "acquisition": "research/ear002/EA007E_BENCHMARK_CARDS.md"
+  },
+  "record_counts": {
+    "VB_pool": 150,
+    "VB_Hard": 100,
+    "disclosures_per_order": [
+      12,
+      36,
+      96
+    ],
+    "independent_orders": 32,
+    "simulated_measurement_items": 184320,
+    "calibration_packets_generated": 23068672,
+    "calibration_streams_per_condition": 8192,
+    "cube_contexts": 4096,
+    "training_interactions": 153600,
+    "training_audits": 33792,
+    "training_sensor_readings": 307200,
+    "orientation_checks": 384,
+    "shared_operating_lab": 2400,
+    "common_evaluation_contexts": 4096,
+    "drift_interactions": 18432
+  },
+  "scientific_limits": "Finite robust analogue only. P1 crossed interval includes zero. P2 matched classical. P3 mean-payoff criterion only. P4 familiar synthetic laboratory only.",
+  "resource_position": 0.14955209614888887,
+  "cpu_research_budget": "uncapped",
+  "previous_checkpoint": {
+    "campaign": "EAR002-EA007D-001",
+    "commit": "0b9473d015a7934738725c08e933afdd42fe896c",
+    "prospective_freeze": "97ebe3a326afc277bbb938a211155dcc66701408",
+    "raw_evidence": "e2fcaa3922e9d06ec4ebde66ed5b5497eb806ac2",
+    "analysis": "7d8fb07ba5440f364f6b83c23b9dd2ffb8c6c071",
+    "publication": "b73d34a026bb18bdd4334865e04acec19b318d8f"
+  }
+}
