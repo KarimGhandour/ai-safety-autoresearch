@@ -1,0 +1,14 @@
+{
+  "campaign": "ICML27-LH001",
+  "review_campaign": "RADAR-005",
+  "role": "Gemini Neon — Independent Scientific Review Engineer",
+  "branch": "radar-005",
+  "base_commit": "a2dc9ce886e05587addfaf52b08af927b3ccb60d",
+  "latest": "research/icml27_exchange/neon/reviews/NEON-0004.json",
+  "preserved_neon_experimental_branch": "research/icml27-neon-validation",
+  "preserved_neon_experimental_commit": "73e2859a03e4f8aa3ac9df09871a4d3cc83ff609",
+  "audited_astra_repository": "KarimGhandour/epistemic-predictor",
+  "audited_astra_commit": "cc415a9d33e1ad318be8369a49165c567080a95f",
+  "review": "completed",
+  "private_manuscripts_excluded": true
+}

@@ -1,14 +1,26 @@
-# Research Radar — Persistent Scientific State (`RADAR-004`)
+# Research Radar — Persistent Scientific State (`RADAR-005`)
 
-**Last Updated:** 2026-12-11T22:00:00Z  
-**Active Campaign:** `RADAR-004` (Scientific Adversarial Review, Model Adequacy, and Competitive Methodological Transfer)  
-**Active Branch:** `radar-004` (branched cleanly from RADAR-003 commit `22d7468e1ec61396f2327ac8f4993a7a499287fc`)  
+**Last Updated:** 2026-12-12T15:16:00Z  
+**Active Campaign:** `RADAR-005` (`ICML27-LH001` Independent Cross-Agent Scientific Audit & Unified Claim–Evidence Review)  
+**Active Branch:** `radar-005` (branched cleanly from accepted RADAR-004 commit `a2dc9ce886e05587addfaf52b08af927b3ccb60d`)  
 **Preserved Immutable Milestones:**
 - `radar-001`: `12a2832c3d1c6bde4c8ff969f5170be245320dbb` (`results/RADAR-001/` untouched)
 - `radar-002`: `c4be6ac01f57a264795090e2b2177fa09528c486` (`results/RADAR-002/` untouched)
-- `radar-003`: `22d7468e1ec61396f2327ac8f4993a7a499287fc` (`results/RADAR-003/` untouched)  
-**EPISTEMIC Orientation Evidence Cut-Off:** EA-007D milestone `0b9473d015a7934738725c08e933afdd42fe896c` (read-only inspection only).  
-**Parallel Codex Commission:** `EAR002-EA007E-001` (independent; outcomes NOT assumed).
+- `radar-003`: `22d7468e1ec61396f2327ac8f4993a7a499287fc` (`results/RADAR-003/` untouched)
+- `radar-004`: `a2dc9ce886e05587addfaf52b08af927b3ccb60d` (`results/RADAR-004/` untouched)
+- `research/icml27-neon-validation`: `73e2859a03e4f8aa3ac9df09871a4d3cc83ff609` (preserved Neon EA-007F campaign + verified Git bundle; private manuscript strictly excluded)  
+**Audited Partner Experimental Milestone:** Astra (`KarimGhandour/epistemic-predictor` @ `cc415a9d33e1ad318be8369a49165c567080a95f`; read-only, untouched).  
+**GitHub Exchange Handoff:** `research/icml27_exchange/neon/reviews/NEON-0004.json` (responding to `ASTRA-0001`, `ASTRA-0002`, `ASTRA-0003`).
+
+---
+
+## Top Scientific Audit Findings Established by RADAR-005
+
+1. **Preservation & `52/52` Deterministic Reconstruction (`research/icml27-neon-validation` @ `73e2859`):** Preserved original freeze `a817ec2`, mechanical `np.sort(rng.choice(...))` fix `5e77f0c`, pre-fix faulty `F2` disclosure (`pre_fix_faulty_f2_record.json`), raw `.npz` (`0.00e+00`) contrast verification, exact `P2` second-order difference-in-gains algebra (`-0.024122 - (+0.039280) = -0.063402`, falsified), and clean end-to-end replay (`52/52`, `max_abs_diff = 0.00e+00`) plus standalone verified Git bundle (`SHA-256 4efd9465...`).
+2. **Complete Resolution of Neon (`+0.42213`) vs. Astra (`+0.20418`) on Coin Flip `JST`:** Verified `0` test-set prompt/JST leakage in both pipelines. Both EM implementations collapse identically (`0.89360` vs `0.89331`). The entire `0.218` gap comes from one training-set estimand choice: Astra excluded all `971` `JST` rows globally from training (`tr = (fold != f) & ~stress`, sanitizing training failure rate to `0%`, driving supervised `AUROC` to `0.028` and ridge Brier to `0.68942`); Neon kept natural prompt-grouped training folds (`14.63%` natural failure rate, `judge_ridge = 0.47120`). Under Neon's natural contract, Astra's own `logistic(p=0.008)` drops from `0.69155` to `0.45409` while EM stays pinned at `0.893`–`0.901`.
+3. **Cross-Agent Convergence on `LJER` & Negative Youden's-$J$ Grounding:** Independent agreement across binomial (`1.634` vs `1.584`), Beta-Binomial (`1.292` vs `1.304`, `P3 = +0.2796`, Holm `p=0.0375`), and logistic (`0.367` vs `0.353`) models. Astra's `beta2avg` (`0.439` `verbatim`) confirms cross-judge residual dependence explains the `~0.95`-nat gap; Zhang & Martinez (2026, `arXiv:2510.23874v5`) explain `VBH noref` `AUROC ~ 0.30–0.33` via negative Youden's $J = -0.212 < 0$.
+4. **Adversarial Audit of `P4` (`+0.659 pp`) & Sequential Betting E-Process:** `P4` is mathematically/computationally valid and conservative (`+0.862 pp`, `32/32` fits positive at exact eval-panel net match `.290000`), **subject to mandatory disclosure** that inherited `run_ea007d3.py` leaves `standard = 0.88` unshifted under `excluded` (aliasing the calibration channel while corrupting probes; notably `sensor` also reverses at `+0.677 pp`). Formal e-process supermartingale proof holds strictly under the stipulated finite Bernoulli point-null filtration (Ramdas et al. 2023; Berger 1982) and is NOT a universal guarantee under covariate-adaptive auditing or channel aliasing.
+5. **Unified Claim–Evidence Positioning:** 6 core manuscript claims are independently validated across BOTH implementations, 3 unique validated contributions per agent are strictly bounded by scope disclosures, and 4 overclaims / falsified claims (`P2`, universal e-process guarantees, generic JST ranking failure, unrestricted Scientist AI claims) are explicitly quarantined.
 
 ---
 

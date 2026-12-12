@@ -276,7 +276,44 @@ class TestResearchRadarCore(unittest.TestCase):
         self.assertEqual(db_totals["opportunities"], 99)
         self.assertEqual(db_totals["syntheses"], 14)
 
+    def test_radar005_deliverables_and_exchange(self):
+        import json
+
+        repo_root = Path(__file__).resolve().parent.parent
+        r5_dir = repo_root / "results" / "RADAR-005"
+        self.assertTrue(r5_dir.exists(), "Missing results/RADAR-005 directory")
+
+        expected_r5 = [
+            "RADAR005_PRESERVATION_AND_REPRODUCIBILITY_AUDIT.md",
+            "RADAR005_CROSS_AGENT_COMPARISON.md",
+            "RADAR005_OPERATIONAL_AND_EPROCESS_AUDIT.md",
+            "RADAR005_PRIMARY_LITERATURE_REVIEW.md",
+            "RADAR005_UNIFIED_CLAIM_EVIDENCE_REVIEW.md",
+        ]
+        for fn in expected_r5:
+            path = r5_dir / fn
+            self.assertTrue(path.exists(), f"Missing RADAR-005 deliverable: {fn}")
+            self.assertGreater(path.stat().st_size, 2000, f"Suspiciously small RADAR-005 deliverable: {fn}")
+
+        ex_dir = repo_root / "research" / "icml27_exchange" / "neon"
+        status = json.loads((ex_dir / "STATUS.json").read_text(encoding="utf-8"))
+        self.assertEqual(status["campaign"], "ICML27-LH001")
+        self.assertEqual(status["review_campaign"], "RADAR-005")
+        self.assertEqual(status["review"], "completed")
+        self.assertTrue(status["private_manuscripts_excluded"])
+
+        review = json.loads((ex_dir / "reviews" / "NEON-0004.json").read_text(encoding="utf-8"))
+        self.assertEqual(review["message_id"], "NEON-0004")
+        self.assertEqual(set(review["in_response_to"]), {"ASTRA-0001", "ASTRA-0002", "ASTRA-0003"})
+        self.assertEqual(review["audited_astra_commit"], "cc415a9d33e1ad318be8369a49165c567080a95f")
+        self.assertEqual(review["preserved_neon_experimental_commit"], "73e2859a03e4f8aa3ac9df09871a4d3cc83ff609")
+
+        idx_lines = (ex_dir / "INDEX.jsonl").read_text(encoding="utf-8").strip().splitlines()
+        self.assertEqual(len(idx_lines), 1)
+        self.assertEqual(json.loads(idx_lines[0])["message_id"], "NEON-0004")
+
 
 if __name__ == "__main__":
     unittest.main()
+
 
